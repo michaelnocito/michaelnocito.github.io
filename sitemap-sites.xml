@@ -20,6 +20,36 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://michaelnocito.github.io/references/learning/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://michaelnocito.github.io/references/excel/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://michaelnocito.github.io/references/sql/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://michaelnocito.github.io/references/guides/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://michaelnocito.github.io/references/by-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://michaelnocito.github.io/art/</loc>
     <lastmod>2026-07-10</lastmod>
     <changefreq>monthly</changefreq>
