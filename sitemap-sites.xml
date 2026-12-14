@@ -129,26 +129,6 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Analyst Sprint (practice apps) -->
-  <url>
-    <loc>https://michaelnocito.github.io/prep-companion-apps/</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://michaelnocito.github.io/prep-companion-apps/excel/</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://michaelnocito.github.io/prep-companion-apps/sql/</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- Practice arcade (Analyst Prep Kit drills) -->
   <url>
     <loc>https://michaelnocito.github.io/analyst-prep-kit/drill/</loc>
