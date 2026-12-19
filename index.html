@@ -281,7 +281,8 @@ a.tilebtn{text-decoration:none}
   .brand{flex:none;font-size:26px}
   .top #pb{display:none}
   .top>.palette,.top>.palette[hidden]{display:flex!important;order:2;flex:none;width:auto;margin:0 auto 0 16px;padding:0 4px 0 10px;background:var(--chipbg);box-shadow:none;gap:0}
-  .top>.palette .fname{flex:none;overflow:visible;margin:0 4px 0 6px}
+  .top>.palette .fname{flex:none;overflow:visible;margin:0 10px 0 6px}
+  .top>.pill,.hdlink,.hdcta{white-space:nowrap}
   .top>.palette .xbtn{background:var(--card)}
   .top>.pill{order:3;height:48px;padding:0 18px;font-size:14px;background:var(--chipbg);box-shadow:none}
   .deskonly{display:inline-flex}
@@ -315,6 +316,12 @@ a.tilebtn{text-decoration:none}
   .sitefoot ul{grid-template-columns:repeat(6,minmax(0,1fr))}
   .sitefoot .wide{grid-column:auto}
   .sitefoot .choices{max-width:640px}
+}
+@media (min-width:1024px) and (max-width:1199px){
+  .top>.palette .fname{display:none}
+  .top>.palette .xbtn{margin-left:4px}
+  .band>a.tool,.band>a.tool:nth-of-type(n+4){grid-column:span 3}
+  .band>a.tool:last-of-type{grid-column:1/-1}
 }
 }
 </style><noscript><style>.rowbody[hidden]{display:flex!important}</style></noscript></head><body>
