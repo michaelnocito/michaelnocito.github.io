@@ -84,49 +84,86 @@
     .sn-head,.sn-pagefoot{max-width:760px;margin:0 auto;padding:8px 22px 0}
     .sn-pagefoot{padding-bottom:40px;font-size:14px}
     .sn-pagefoot a{display:inline-flex;align-items:center;min-height:44px}
+/* desktop layout v02 (2026-12-19): rules apply only at 1024px and wider; the phone layout above is unchanged */
+.deskonly{display:none}
+.phead,.pbody{display:contents}
+@media (min-width:1024px){
+  body{background:linear-gradient(var(--clay-50),var(--bg) 320px) no-repeat;background-color:var(--bg)}
+  .sn-head{display:flex;align-items:center;gap:12px;max-width:1176px;margin:20px auto 6px;padding:8px 12px 8px 24px;background:var(--panel);border-radius:24px;box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 22%,var(--line)),0 6px 20px rgba(20,50,80,.10)}
+  .sn-head .sn-crumb{margin-right:auto}
+  .sn-head .sn-crumb ol{font-size:15px}
+  .deskonly{display:inline-flex}
+  .hdlink,.hdcta{align-items:center;min-height:48px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+  .hdlink{background:var(--stone-100);color:var(--ink)}
+  .hdcta{background:var(--accent);color:#fff}
+  .hdlink:hover,.hdcta:hover{filter:brightness(1.06)}
+  main{max-width:1240px;display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:28px;align-items:start;padding:24px 32px 56px}
+  /* title panel: deep color, stays in view while you read */
+  .phead{display:block;position:sticky;top:20px;padding:32px 30px;border-radius:20px;background:var(--accent);color:#fff;box-shadow:0 10px 28px color-mix(in srgb,var(--accent) 35%,transparent)}
+  .phead h1{font-size:38px;line-height:1.15;margin:0 0 10px}
+  .phead .meta{color:#fff;opacity:.88}
+  .phead .note{background:rgba(255,255,255,.14);border-color:transparent;color:#fff}
+  .ptoc{display:block;margin-top:18px}
+  .ptoc p{margin:0 0 6px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+  .ptoc ul{list-style:none;margin:0;padding:0}
+  .ptoc a{display:flex;align-items:center;min-height:36px;color:#fff;font-weight:600;text-decoration:none}
+  .ptoc a:hover{text-decoration:underline}
+  /* policy text: a white card, lines kept to a readable length */
+  .pbody{display:block;padding:12px 48px 40px;border-radius:20px;background:var(--panel);border:1px solid var(--line);box-shadow:0 2px 8px rgba(20,50,80,.06)}
+  .pbody p{max-width:72ch}
+  .pbody h2{color:var(--accent);font-size:21px;scroll-margin-top:24px}
+  .sn-pagefoot{max-width:1240px;padding:8px 32px 40px}
+  .sn-foot ul{display:flex;flex-wrap:wrap;gap:0 18px}
+  .sn-foot li a,.sn-foot li button{width:auto}
+  .sn-choices{max-width:640px}
+}
 </style>
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
-<header class="sn-head"><div data-site-crumb></div></header>
+<header class="sn-head"><div data-site-crumb></div><a class="hdlink deskonly" href="https://michaelnocito.github.io/michael-nocito-resume.pdf" target="_blank" rel="noopener">View resume</a><a class="hdcta deskonly" href="mailto:hello.michaelnocito@gmail.com">Email me</a></header>
 <main id="main" tabindex="-1">
+<div class="phead">
   <h1>Privacy Policy</h1>
   <p class="meta">michaelnocito.github.io · Last updated December 1, 2026</p>
   <div class="note">This covers every page on michaelnocito.github.io, including the portfolio, the Analyst Prep Kit, the guides, and the tools. It is written in plain language for transparency and is not legal advice.</div>
-
-  <h2>The short version</h2>
+  <nav class="ptoc deskonly" aria-label="On this page"><p>On this page</p><ul><li><a href="#sec-the-short-version">The short version</a></li><li><a href="#sec-what-is-collected">What is collected</a></li><li><a href="#sec-cookies">Cookies</a></li><li><a href="#sec-advertising">Advertising</a></li><li><a href="#sec-what-is-never-done-here">What is never done here</a></li><li><a href="#sec-your-choices">Your choices</a></li><li><a href="#sec-children">Children</a></li><li><a href="#sec-changes">Changes</a></li><li><a href="#sec-contact">Contact</a></li></ul></nav>
+</div>
+<div class="pbody">
+  <h2 id="sec-the-short-version">The short version</h2>
   <p>This site does not require an account, does not ask you for personal details, and does not sell anything about you. It uses privacy-respecting analytics to count visits, and some pages carry a single advertisement. Everything on the site works whether or not you allow either.</p>
 
-  <h2>What is collected</h2>
+  <h2 id="sec-what-is-collected">What is collected</h2>
   <p><strong>Anonymous usage analytics.</strong> Google Analytics 4 records aggregate, anonymised information such as which pages were visited, general location at country or region level, and device type. This is used to see which guides are worth writing more of. It is not used to identify you.</p>
   <p><strong>Nothing else, by default.</strong> No contact form, no newsletter signup, and no account is required to read anything here. If you email me, I have your email address because you sent it, and I use it only to reply.</p>
   <p><strong>Learning progress, on your own device.</strong> Some interactive tools on this site save your progress in your browser's local storage so you can pick up where you left off. That stays on your device. Clearing your browser data removes it. Some kits offer an optional account for syncing progress across devices; that is covered in the <a href="analyst-prep-kit/privacy.html">Analyst Prep Kit privacy policy</a>.</p>
 
-  <h2>Cookies</h2>
+  <h2 id="sec-cookies">Cookies</h2>
   <p>Google Analytics sets cookies to measure usage. You can block them in your browser settings or with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out add-on</a>. Advertising cookies are covered next. Every page works fully with all of these blocked.</p>
 
-  <h2>Advertising</h2>
+  <h2 id="sec-advertising">Advertising</h2>
   <p><strong>Where ads appear.</strong> Advertising appears only on written guide pages. It never appears on the homepage, the art pages, the portfolio, the games, or inside any lesson or interactive tool. Where an ad appears it is labelled, it sits below the article rather than inside the text, and there are no pop-ups or sticky banners.</p>
   <p><strong>Who serves it.</strong> Ads may be served by Google AdSense. Google and its partners may use cookies to serve and measure those ads. I never receive or have access to that data. You can review or switch off personalised advertising at <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">My Ad Center</a>, which applies everywhere you browse, not only here.</p>
   <p><strong>Third-party vendors,</strong> including Google, use cookies to serve ads based on your prior visits to this or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to this site and other sites on the internet. You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p>
   <p><strong>If you are in the EEA, the UK, or Switzerland,</strong> a consent prompt appears before any personalised advertising cookie is set, and you can decline it. Declining restricts nothing on this site.</p>
 
-  <h2>What is never done here</h2>
+  <h2 id="sec-what-is-never-done-here">What is never done here</h2>
   <p>Your data is not sold. No personal profile of you is built by me. Nothing is shared except with the analytics and advertising providers named above, strictly so the site can run.</p>
 
-  <h2>Your choices</h2>
+  <h2 id="sec-your-choices">Your choices</h2>
   <p>Every page has a <strong>Privacy choices</strong> button at the bottom. Its "Count my visits" switch turns analytics off or on for this device, the same as <code>?ga=off</code> and <code>?ga=on</code>. Visitors from the EEA, the UK and Switzerland are not counted with analytics cookies by default: Google receives only cookieless signals.</p>
   <p>Opt out of analytics using the add-on above, or by loading any page on this site with <code>?ga=off</code> added to the address, which also opts you out of advertising cookies on this site. Block cookies in your browser. Use an ad blocker. None of these limit access to any content here.</p>
 
-  <h2>Children</h2>
+  <h2 id="sec-children">Children</h2>
   <p>This site is aimed at working adults and students learning data analysis. It is not directed at children under 13 and does not knowingly collect information from them.</p>
 
-  <h2>Changes</h2>
+  <h2 id="sec-changes">Changes</h2>
   <p>If this policy changes, the date at the top of this page changes with it.</p>
 
-  <h2>Contact</h2>
+  <h2 id="sec-contact">Contact</h2>
   <p>Questions about anything above, or about what is held: email <a href="mailto:hello.michaelnocito@gmail.com">hello.michaelnocito@gmail.com</a>. One person reads that inbox.</p>
 
+</div>
 </main>
 <footer class="sn-pagefoot">
     <a href="./">← Back to michaelnocito.github.io</a> ·
