@@ -249,7 +249,7 @@ blockquote{border-left:4px solid var(--line);margin:0;padding:4px 14px;color:var
   };
   window.siteFooter = function () {
     var links = cfg.only ? cfg.links : (cfg.links || []).concat([['All kits', HUB], ['Guides', HUB + 'guides/'], ['About', HUB + 'about.html'], ['Contact', HUB + 'contact.html'], ['Privacy', HUB + 'privacy.html'], ['Terms', HUB + 'terms.html'], ['References', (function (p) { var R = 'https://michaelnocito.github.io/references/', m = p.match(/\/guides\/([^\/]+)\//); if (/\/excel\//.test(p)) return R + 'by-guide/#kit-excel'; if (/\/sql\//.test(p)) return R + 'by-guide/#kit-sql'; if (/\/drill\//.test(p)) return R + 'by-guide/#kit-drill'; return m ? R + 'by-guide/#' + m[1] : R; })(location.pathname)]]);
-    return '<footer class="sitefoot" aria-labeledby="sitefoot-h"><h2 id="sitefoot-h">' + esc(cfg.title || 'Skill by Skill') + '</h2><nav aria-label="Site"><ul>' +
+    return '<footer class="sitefoot" aria-labelledby="sitefoot-h"><h2 id="sitefoot-h">' + esc(cfg.title || 'Skill by Skill') + '</h2><nav aria-label="Site"><ul>' +
       links.map(function (l) { return '<li><a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a></li>'; }).join('') +
       '<li class="wide"><button type="button" data-site="choices" aria-expanded="' + open + '" aria-controls="site-choices">Privacy choices</button></li></ul></nav>' +
       '<div class="choices" id="site-choices"' + (open ? '' : ' hidden') + '><h3>Privacy choices</h3>' +
