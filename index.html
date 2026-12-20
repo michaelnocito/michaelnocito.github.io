@@ -322,7 +322,7 @@ a.tilebtn{text-decoration:none}
   .band>a.tool,.band>a.tool:nth-of-type(n+4){grid-column:span 3}
   .band>a.tool:last-of-type{grid-column:1/-1}
 }
-/* soft modern v01 (2026-12-20): calm color fields. Same layout; new type, color, corners, borders and buttons.
+/* soft modern v02 (2026-12-20): calm color fields. Same layout; new type, color, corners, borders and buttons.
    Put this block LAST in the page CSS, after the desktop layout and before [hidden]. Matrix keeps its own colors. */
 html{--round:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
 html:not([data-flavor="matrix"]){--bg:#ffffff;--card:#ffffff;--line:#e3e7ec;--sep:#eef1f4;--chipbg:#f2f4f6;--field:#f4f5f7;--shadow:none}
@@ -365,6 +365,7 @@ html .hero .chip{background:var(--card)}
   html .hero .chip{background:var(--card);color:var(--tdeep)}
   html .band{border-radius:32px;background:var(--field);padding:32px 28px}
   html .band>a.tool{border-color:transparent}
+  html .band>h2.label,html .storycard .eyebrow{font-weight:600;letter-spacing:-.01em}
 }
 [hidden]{display:none!important}
 </style><noscript><style>.rowbody[hidden]{display:flex!important}</style></noscript></head><body>
