@@ -299,7 +299,7 @@ a.tilebtn{text-decoration:none}
   .band>a.tool,.band>a.tool:nth-of-type(n+4){grid-column:span 3}
   .band>a.tool:last-of-type{grid-column:1/-1}
 }
-/* soft modern looks v01 (2026-12-20): three directions for the Candy look. Layout unchanged; only type, color, corners, shadows and buttons.
+/* soft modern looks v02 (2026-12-20; v02: B dock, pills and Matrix borders): three directions for the Candy look. Layout unchanged; only type, color, corners, shadows and buttons.
    html.m = any modern look. html[data-look=a|b|c] = one direction. Matrix keeps its own colors. */
 
 /* ---------- shared: drop the 90s candy details ---------- */
@@ -361,6 +361,11 @@ html[data-look="b"] .ttext b,html[data-look="b"] .tilebtn b,html[data-look="b"] 
 html[data-look="b"] .go,html[data-look="b"] .arrow{background:linear-gradient(135deg,var(--fb),var(--fc));box-shadow:0 8px 22px color-mix(in srgb,var(--fb) 30%,transparent);font-weight:700}
 html[data-look="b"] .rowicon,html[data-look="b"] .spot,html[data-look="b"] .chip{background:color-mix(in srgb,var(--fsoft) 80%,transparent)}
 html[data-look="b"][data-theme="dark"] .rowicon,html[data-look="b"][data-theme="dark"] .spot,html[data-look="b"][data-theme="dark"] .chip{background:var(--tile)}
+html[data-look="b"] .dock{background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);box-shadow:0 -8px 30px rgba(30,40,70,.08)}
+html[data-look="b"] .soft,html[data-look="b"] .top>.pill,html[data-look="b"] .hdlink{background:color-mix(in srgb,var(--fsoft) 75%,transparent)}
+html[data-look="b"][data-theme="dark"] .soft,html[data-look="b"][data-theme="dark"] .top>.pill,html[data-look="b"][data-theme="dark"] .hdlink{background:rgba(255,255,255,.1)}
+html[data-look="b"][data-flavor="matrix"] .card,html[data-look="b"][data-flavor="matrix"] .palette,html[data-look="b"][data-flavor="matrix"] .pill,html[data-look="b"][data-flavor="matrix"] .xbtn{border-color:var(--line)}
+html[data-look="b"][data-flavor="matrix"] .soft,html[data-look="b"][data-flavor="matrix"] .top>.pill,html[data-look="b"][data-flavor="matrix"] .hdlink{background:var(--chipbg)}
 html[data-look="b"] .tilebtn{border-radius:20px;background:color-mix(in srgb,var(--tile) 80%,transparent)}
 
 /* ---------- C: Calm color fields ---------- */
