@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!-- index.html | v4.3 | 2026-12-19: desktop layout added above 1024px wide (top bar, color hero, tinted tools band; phone layout unchanged). v4.2 | 2026-12-14: Analyst Sprint tile and footer link removed (Sprints retired). v4.1 | 2026-11-29: Analyst Sprint tile added. v4.0 | 2026-11-27: Candy design, Blueberry default. Copy and tags carried from the previous homepage. -->
 <html lang="en"><head>
+<script>{const k=location.hash.slice(1),o={today:1,a:1,b:1,c:1};const v=o[k]?k:"a";document.documentElement.dataset.look=v;if(v!=="today")document.documentElement.classList.add("m")}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Soft modern looks preview</title>
@@ -297,7 +298,6 @@ a.tilebtn{text-decoration:none}
   .top>.palette .xbtn{margin-left:4px}
   .band>a.tool,.band>a.tool:nth-of-type(n+4){grid-column:span 3}
   .band>a.tool:last-of-type{grid-column:1/-1}
-}
 }
 /* soft modern looks v01 (2026-12-20): three directions for the Candy look. Layout unchanged; only type, color, corners, shadows and buttons.
    html.m = any modern look. html[data-look=a|b|c] = one direction. Matrix keeps its own colors. */
