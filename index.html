@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- index.html | v4.7 | 2026-12-20: plain page background (no tint gradient or drifting glows) so sections stand apart. v4.6 | 2026-12-20: 3D art (Fluent Emoji 3D, MIT) in assets/art, bold headline, scroll reveal, floating art, card tilt, drifting color glows; color tip removed; color picker closed by default; default color Aqua. v4.5 | 2026-12-20: Phosphor duotone icons (MIT, phosphoricons.com) replace the drawn icons, softer color gradients, small sparkle burst on press. v4.4 | 2026-12-20: soft modern look (calm color fields: Figtree, flat borders, soft tint hero and tools band; layout unchanged). v4.3 | 2026-12-19: desktop layout added above 1024px wide (top bar, color hero, tinted tools band; phone layout unchanged). v4.2 | 2026-12-14: Analyst Sprint tile and footer link removed (Sprints retired). v4.1 | 2026-11-29: Analyst Sprint tile added. v4.0 | 2026-11-27: Candy design, Blueberry default. Copy and tags carried from the previous homepage. -->
+<!-- index.html | v4.8 | 2026-12-20: calmer desktop sizes for common PC screens (1366, 1536 = 1920 at 125% scale, 1920); phone unchanged. v4.7 | 2026-12-20: plain page background (no tint gradient or drifting glows) so sections stand apart. v4.6 | 2026-12-20: 3D art (Fluent Emoji 3D, MIT) in assets/art, bold headline, scroll reveal, floating art, card tilt, drifting color glows; color tip removed; color picker closed by default; default color Aqua. v4.5 | 2026-12-20: Phosphor duotone icons (MIT, phosphoricons.com) replace the drawn icons, softer color gradients, small sparkle burst on press. v4.4 | 2026-12-20: soft modern look (calm color fields: Figtree, flat borders, soft tint hero and tools band; layout unchanged). v4.3 | 2026-12-19: desktop layout added above 1024px wide (top bar, color hero, tinted tools band; phone layout unchanged). v4.2 | 2026-12-14: Analyst Sprint tile and footer link removed (Sprints retired). v4.1 | 2026-11-29: Analyst Sprint tile added. v4.0 | 2026-11-27: Candy design, Blueberry default. Copy and tags carried from the previous homepage. -->
 <html lang="en"><head>
 <script>
   (function () {
@@ -431,6 +431,39 @@ html a.tool{transform-style:preserve-3d}
   html .top>.palette[hidden]{display:none!important}
   html .top>.palette{margin-left:8px}
 }
+/* desktop fit v01 (2026-12-20): calmer sizes on common PC screens (1366, 1536 = 1920 at 125%, 1920). Phone layout unchanged. */
+@media (min-width:1024px){
+  html .app{max-width:1180px}
+  html .top{margin:14px 8px 4px;padding:8px 10px 8px 20px;gap:10px}
+  html .brand{font-size:22px}
+  html .top>.pill,html .hdlink{height:auto;min-height:44px;padding:0 16px;font-size:13.5px}
+  html .hdcta.go{min-height:44px;padding:0 20px;font-size:14px}
+  html .top .xbtn{width:44px;height:44px}
+  html main{gap:16px;padding:14px 8px 28px}
+  html .hero{padding:28px 30px 26px;gap:10px;border-radius:28px}
+  html .hero h1{font-size:clamp(40px,3.3vw,56px)}
+  html .hero .intro{font-size:16.5px;line-height:1.45}
+  html .hero .where{font-size:15px}
+  html .storycard{padding:20px 22px 18px;gap:12px;border-radius:28px}
+  html .storycard .eyebrow{font-size:21px}
+  html .stepart span{aspect-ratio:1/.72;border-radius:16px}
+  html .stepart .art3d{width:50%}
+  html .caps{font-size:12.5px}
+  html .band{padding:24px 22px 24px;gap:14px;border-radius:28px}
+  html .band>h2.label{font-size:26px}
+  html .band>.where{font-size:14.5px;margin:-8px 2px 2px}
+  html .band>a.tool{padding:14px 16px}
+  html .ttext b{font-size:16.5px}
+  html .ttext span{font-size:13px}
+  html .spot,html[data-art] .spot{width:60px;height:60px}
+  html .spot .art3d{width:56px;height:56px}
+  html .rowbtn{min-height:48px;padding:8px 14px}
+}
+@media (min-width:1600px){
+  html .app{max-width:1240px}
+  html .hero .intro{font-size:17.5px}
+  html .ttext b{font-size:17.5px}
+}
 [hidden]{display:none!important}
 </style><noscript><style>.rowbody[hidden]{display:flex!important}</style></noscript></head><body>
 <a class="skip" href="#main">Skip to content</a><div class="app">
@@ -449,7 +482,7 @@ html a.tool{transform-style:preserve-3d}
 <a class="tilebtn" href="https://github.com/michaelnocito" target="_blank" rel="noopener"><b>GitHub</b><span>Code</span></a>
 <a class="tilebtn" href="https://michaelnocito.github.io/privacy.html"><b>Privacy</b><span>Site policy</span></a>
 <a class="tilebtn wide" href="https://michaelnocito.github.io/art/" target="_blank" rel="noopener"><b>Charcoal portraits</b><span>Outside of work</span></a></div>
-<p class="ver">Free learning resources are designed and tested by me and built with Claude Code.<br>Art: <a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji 3D by Microsoft</a> (MIT license). Icons: <a href="https://phosphoricons.com/">Phosphor Icons</a> (MIT license).<br>Version 4.7</p></div></div>
+<p class="ver">Free learning resources are designed and tested by me and built with Claude Code.<br>Art: <a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji 3D by Microsoft</a> (MIT license). Icons: <a href="https://phosphoricons.com/">Phosphor Icons</a> (MIT license).<br>Version 4.8</p></div></div>
 <div data-site-footer></div>
 </main>
 <div class="dock"><a class="go gloss" href="mailto:hello.michaelnocito@gmail.com"><span>Email me</span></a><a class="soft" href="https://michaelnocito.github.io/michael-nocito-resume.pdf" target="_blank" rel="noopener">View resume</a></div>
