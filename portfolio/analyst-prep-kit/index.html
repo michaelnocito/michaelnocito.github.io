@@ -29,12 +29,12 @@
 <script defer src="../../assets/ga-guard_v01.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Analyst Prep Kit — Michael Nocito</title>
+<title>Skill by Skill — Michael Nocito</title>
 <link rel="canonical" href="https://michaelnocito.github.io/portfolio/analyst-prep-kit/">
-<meta name="description" content="Skill kits and 46 standalone how-to guides teaching the analyst tools, written for people new to the work. Built as evidence of explaining technical work to people who do not do it.">
+<meta name="description" content="Skill kits and 34 standalone how-to guides teaching everyday data tools, written for people new to the work. Built as evidence of explaining technical work to people who do not do it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <style>
     /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
@@ -73,13 +73,15 @@
     .foot-inner{flex-wrap:wrap}
     footer .sn-foot{flex-basis:100%;width:100%}
 </style>
+<script>/* soft-modern theme v01: paint the saved color and light/dark choice before first paint (key candy.theme.v1, same as the homepage) */(function(){var r=document.documentElement,t={};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var f=['aqua','tangerine','grape','lime','strawberry','blueberry','black','slate','matrix'];r.dataset.flavor=f.indexOf(t.flavor)>-1?t.flavor:'aqua';r.dataset.theme=(t.mode==='dark'||t.mode==='light')?t.mode:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
+<link rel="stylesheet" href="../../assets/soft-modern-skin_v01.css">
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
 
 <header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/portfolio/">Michael Nocito <span>/ Analyst Portfolio</span></a>
+  <div class="wrap" data-sm-top>
+    <a class="brand" href="/portfolio/">Michael Nocito <span>/ Portfolio</span></a>
     <nav class="nav">
       <a href="/portfolio/">All projects</a>
       <a href="/">Personal site</a>
@@ -89,25 +91,26 @@
 </header>
 
 <main id="main" tabindex="-1" class="wrap">
-  <div class="crumb"><a href="/portfolio/">Portfolio</a> / Analyst Prep Kit</div>
+  <div class="crumb"><a href="/portfolio/">Portfolio</a> / Skill by Skill</div>
 
-  <h1>Analyst Prep Kit</h1>
+  <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../../assets/art/books_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
+  <h1>Skill by Skill</h1>
 
   <div class="meta">
-    <div><b>What it is</b> &nbsp; Skill kits and how-to guides for the analyst tools</div>
+    <div><b>What it is</b> &nbsp; Skill kits and how-to guides for everyday data tools</div>
     <div><b>Why it is here</b> &nbsp; Evidence of explaining the work, not only doing it</div>
     <div><b>Built with</b> &nbsp; HTML, CSS, JavaScript, and a lot of editing</div>
   </div>
 
   <div class="claim">
     Skill kits across Excel, SQL, Tableau, Power BI, Python and statistics, plus
-    46 standalone how-to guides. Written for people who are new to the work,
+    34 standalone how-to guides. Written for people who are new to the work,
     because that is what I needed and could not find.
   </div>
 
   <h2>Why this belongs in an analysis portfolio</h2>
   <p>
-    Half of an analyst's job is producing a number. The other half is explaining
+    Half of data work is producing a number. The other half is explaining
     it to someone who will act on it and does not do this for a living.
   </p>
   <p>
@@ -241,5 +244,6 @@ border-left:4px solid var(--accent,#0ea5e9);border-radius:12px;font-size:15px;li
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
 })();
 </script>
+<script src="../../assets/soft-modern_v01.js"></script>
 </body>
 </html>

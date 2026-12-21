@@ -29,16 +29,16 @@
 <script defer src="../assets/ga-guard_v01.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Michael Nocito — Analyst Portfolio</title>
+<title>Michael Nocito — Portfolio</title>
 <link rel="canonical" href="https://michaelnocito.github.io/portfolio/">
 <meta name="description" content="Data analysis work by Michael Nocito: Excel and Tableau dashboards, SQL analyses on datasets from 7,000 to 12.6 million rows, and the documentation behind each one. Every project shows the finding, the method, and the reasoning behind the design.">
-<meta property="og:title" content="Michael Nocito — Analyst Portfolio">
+<meta property="og:title" content="Michael Nocito — Portfolio">
 <meta property="og:description" content="Excel and Tableau dashboards, SQL analyses, and the reasoning behind every design choice.">
 <meta property="og:url" content="https://michaelnocito.github.io/portfolio/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
     /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
@@ -77,13 +77,15 @@
     .foot-inner{flex-wrap:wrap}
     footer .sn-foot{flex-basis:100%;width:100%}
 </style>
+<script>/* soft-modern theme v01: paint the saved color and light/dark choice before first paint (key candy.theme.v1, same as the homepage) */(function(){var r=document.documentElement,t={};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var f=['aqua','tangerine','grape','lime','strawberry','blueberry','black','slate','matrix'];r.dataset.flavor=f.indexOf(t.flavor)>-1?t.flavor:'aqua';r.dataset.theme=(t.mode==='dark'||t.mode==='light')?t.mode:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
+<link rel="stylesheet" href="../assets/soft-modern-skin_v01.css">
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
 
 <header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/portfolio/">Michael Nocito <span>/ Analyst Portfolio</span></a>
+  <div class="wrap" data-sm-top>
+    <a class="brand" href="/portfolio/">Michael Nocito <span>/ Portfolio</span></a>
     <nav class="nav">
       <a href="/">Personal site</a>
       <a href="https://github.com/michaelnocito" target="_blank" rel="noopener">GitHub</a>
@@ -96,6 +98,7 @@
 <main id="main" tabindex="-1" class="wrap">
 
   <section class="hero">
+    <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../assets/art/bar_chart_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
     <h1>Analysis work, start to finish</h1>
     <p class="lede">
       Six projects built on real data. Each one states a finding, shows the work
@@ -109,6 +112,7 @@
   <div class="cards">
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/mobile_phone_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">Tableau &middot; Python &middot; pandas</div>
       <h3><a href="telco-churn/">Telco Customer Churn</a></h3>
       <p class="finding">Nearly half of everyone the company acquires is gone within a year.</p>
@@ -121,6 +125,7 @@
     </article>
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/video_game_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">Excel &middot; SQL</div>
       <h3><a href="steam-hidden-gems/">Steam Hidden Gems</a></h3>
       <p class="finding">175 games are rated as highly as the famous ones and reach one twenty-first of the players.</p>
@@ -138,6 +143,7 @@
   <div class="cards">
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/clapper_board_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">SQL &middot; SQLite</div>
       <h3><a href="hidden-gem-movies/">Hidden Gem Movies</a></h3>
       <p class="finding">581 films out of 12.6 million titles clear every bar.</p>
@@ -149,6 +155,7 @@
     </article>
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/musical_notes_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">SQL &middot; Python &middot; API</div>
       <h3><a href="music-hidden-gems/">Music Hidden Gems</a></h3>
       <p class="finding">7,574 songs that listeners replay and radio never played.</p>
@@ -165,6 +172,7 @@
   <div class="cards">
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/card_file_box_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">Excel &middot; Python</div>
       <h3><a href="data-migration-toolkit/">Data Migration Toolkit</a></h3>
       <p class="finding">A 56-task migration plan where no date is ever typed twice.</p>
@@ -177,8 +185,9 @@
     </article>
 
     <article class="card">
+      <span class="sm-spot" aria-hidden="true"><img class="art3d" src="../assets/art/books_3d_v01.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
       <div class="kicker">Teaching &middot; Documentation</div>
-      <h3><a href="analyst-prep-kit/">Analyst Prep Kit</a></h3>
+      <h3><a href="analyst-prep-kit/">Skill by Skill</a></h3>
       <p class="finding">Eleven skill kits and forty-plus how-to guides, written for people new to the work.</p>
       <p>
         Built to answer the questions I had when I started. It is here as
@@ -290,5 +299,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
 })();
 </script>
+<script src="../assets/soft-modern_v01.js"></script>
 </body>
 </html>
