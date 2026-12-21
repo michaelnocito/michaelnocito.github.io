@@ -44,7 +44,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Varela+Round&family=Nunito:wght@600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -225,7 +225,7 @@
     footer .sn-foot{grid-column:1/-1;width:100%}
     .foot{flex-wrap:wrap}
 /* candy skin v01 (2026-12-19): Candy look for this landing page (palette, fonts, cards, dock). Desktop rules are in the 1024px block below. */
-:root{--fa:#94b8f5;--fb:#3f7be0;--fc:#2a5fc0;--fink:#fff;--fsoft:#e3ecfc;--fdeep:#1d4590;
+:root{--fa:#6fd3ee;--fb:#1aa3c7;--fc:#0f86a8;--fink:#fff;--fsoft:#dff3fa;--fdeep:#0a5f78;
   --bg:#ffffff;--card:#ffffff;--ink:#203040;--muted:#5a6b7a;--line:#d7e3ea;--sep:#eef3f6;--chipbg:#eef5f8;--pe:#e3e9ee;
   --tile:var(--fsoft);--tdeep:var(--fdeep);--warm:#fff3dc;--warm-ink:#8a5a00;
   --cshadow:0 2px 8px rgba(20,50,80,.08);
@@ -370,6 +370,53 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
   .nav-links a:first-child{border-top:0!important}
 }
 </style>
+<link rel="stylesheet" href="../assets/soft-modern-candy_v01.css">
+<style>
+/* soft modern v01 (2026-12-21): this page on the homepage look (v4.8). Loads after soft-modern-candy_v01.css and wins over the older candy skin above. */
+html h1,html h2,html h3,html h4,html .sec-label,html .card .meta .name,html .quote p,html .price-anchor{font-family:var(--round)!important}
+html h1{font-weight:800!important;letter-spacing:-.035em!important;line-height:1.05}
+html h2{font-weight:800!important;letter-spacing:-.025em!important}
+html h3,html h4,html .card .meta .name,html .price-anchor{font-weight:700!important;letter-spacing:-.015em!important}
+html .mono-label,html .sec-label{text-transform:none!important;letter-spacing:0!important;font-size:13px!important}
+html .sec-label{display:flex;align-items:center;gap:10px}
+html .btn-primary::before,html .go::before{display:none}
+html .btn-primary,html .go{background:linear-gradient(135deg,color-mix(in srgb,var(--tdeep) 78%,var(--fb)),var(--tdeep));color:var(--card)!important;box-shadow:none}
+html .btn-primary:hover{background:linear-gradient(135deg,color-mix(in srgb,var(--tdeep) 70%,var(--fb)),var(--tdeep))}
+html .btn{font-weight:700}
+@media (hover:hover){html .btn:hover{transform:translateY(-2px)}}
+html .xbtn,html .nav-toggle{box-shadow:none!important;border:1px solid var(--line)!important}
+html .mn{background:var(--grad)!important;font-weight:800!important}
+html .hero .wrap{background:linear-gradient(140deg,var(--fsoft),color-mix(in srgb,var(--fa) 30%,var(--fsoft)));background-size:220% 220%;animation:sm-drift 14s ease-in-out infinite alternate;border:0;border-radius:28px;box-shadow:none}
+html[data-theme="dark"] .hero .wrap{background:linear-gradient(140deg,var(--tile),color-mix(in srgb,var(--fb) 30%,var(--card)));background-size:220% 220%}
+html[data-flavor="matrix"] .hero .wrap{background:var(--tile)}
+html .hero h1,html .hero h1 .dot{color:var(--tdeep)}
+html .hero p{color:var(--ink)}
+html .card img,html .ph,html .split img{box-shadow:none;border:1px solid var(--line)!important;border-radius:20px!important}
+html .quote,html .price-card{box-shadow:none;border:1px solid var(--line);border-radius:24px}
+html .num{background:var(--grad);color:var(--tdeep)}
+html .status{background:var(--tile)}
+html #sketchbook,html #process,html #kind-words{background:linear-gradient(180deg,var(--field),color-mix(in srgb,var(--fsoft) 50%,var(--field)))}
+html[data-theme="dark"] #sketchbook,html[data-theme="dark"] #process,html[data-theme="dark"] #kind-words{background:linear-gradient(180deg,var(--field),color-mix(in srgb,var(--fb) 10%,var(--field)))}
+html .nav-links.open{box-shadow:none;border:1px solid var(--line)!important}
+html .gal .card{transition:transform .25s cubic-bezier(.2,.8,.3,1)}
+@media (hover:hover){html .gal .card:hover{transform:translateY(-3px)}}
+@media (min-width:1024px){
+  html header .nav{box-shadow:none;border:1px solid var(--line);border-radius:20px;max-width:1180px;margin:14px auto 4px;padding:8px 10px 8px 20px}
+  html header .nav #pal{display:flex!important;order:4;margin-left:auto}
+  html header .nav>.palette{order:5;margin:0 0 0 8px}
+  html .wrap{max-width:1180px}
+  html .hero .wrap{max-width:1180px;padding:40px 44px 38px;color:var(--ink)}
+  html .hero .mono-label{color:var(--tdeep)!important;opacity:1}
+  html .hero h1{font-size:clamp(48px,4.4vw,68px)}
+  html .hero p{color:var(--muted);opacity:1}
+  html .hero .btn{background:var(--card);color:var(--tdeep)}
+  html .hero .btn-primary{background:linear-gradient(135deg,color-mix(in srgb,var(--tdeep) 78%,var(--fb)),var(--tdeep));color:var(--card)!important}
+  html #sketchbook,html #process,html #kind-words{background:none}
+  html #sketchbook>.wrap,html #process>.wrap,html #kind-words>.wrap{max-width:1180px;background:linear-gradient(180deg,var(--field),color-mix(in srgb,var(--fsoft) 50%,var(--field)))}
+  html[data-theme="dark"] #sketchbook>.wrap,html[data-theme="dark"] #process>.wrap,html[data-theme="dark"] #kind-words>.wrap{background:linear-gradient(180deg,var(--field),color-mix(in srgb,var(--fb) 10%,var(--field)))}
+}
+@media (prefers-reduced-motion:reduce){html .hero .wrap{animation:none}html .gal .card:hover,html .btn:hover{transform:none}}
+</style>
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
@@ -387,9 +434,8 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
       <a href="#commissions" onclick="closeNav()">Commissions</a>
       <a href="#contact" onclick="closeNav()">Contact</a>
     </nav>
-    <button class="xbtn" id="pal" type="button" aria-label="Colors" aria-expanded="true" aria-controls="palette"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-1 .8-1.7 1.9-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg></button><a class="btn btn-primary hdcta deskonly" href="#commissions"><span>Commission a portrait</span></a>
-<div class="palette" id="palette" role="group" aria-label="Colors and light mode"></div>
-<div class="palhint" id="palhint" data-for="palette" role="note" hidden><span><b>New here?</b> Tap a color to make it yours. It follows you to every page.</span><button type="button" aria-label="Got it, hide the color tip">Got it</button></div>
+    <button class="xbtn" id="pal" type="button" aria-label="Colors" aria-expanded="false" aria-controls="palette"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-1 .8-1.7 1.9-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg></button><a class="btn btn-primary hdcta deskonly" href="#commissions"><span>Commission a portrait</span></a>
+<div class="palette" id="palette" role="group" aria-label="Colors and light mode" hidden></div>
   </div>
 </header>
 <main id="main" tabindex="-1">
@@ -399,6 +445,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <a id="top"></a>
 <section class="hero">
   <div class="wrap">
+    <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../assets/art/artist_palette_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
     <p class="mono-label reveal">Charcoal Artist · Glassboro, NJ</p>
     <h1 class="reveal">Charcoal portraits of the<br>animals you love<span class="dot">.</span></h1>
     <p class="reveal">Hand-drawn from a single photograph, one piece at a time. Self-taught, ten years in, mostly dogs — occasionally whoever else you love.</p>
@@ -415,7 +462,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="work">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label">Selected work</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/framed_picture_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Selected work</p>
       <h2>The gallery</h2>
       <p>Mostly dogs and cats, occasionally other animals — each drawn in charcoal, sometimes with a touch of colored pencil or chalk.</p>
     </div>
@@ -441,7 +488,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="sketchbook">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label">Sketchbook</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/pencil_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Sketchbook</p>
       <h2>Other work</h2>
       <p>Occasional experiments in pen, landscape, and letting the weird in.</p>
     </div>
@@ -481,7 +528,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="about">
   <div class="wrap split">
     <div class="reveal">
-      <p class="sec-label">About</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/dog_face_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>About</p>
       <h2 style="margin-bottom:20px">Draw what you see</h2>
       <div class="prose">
         <p>My father could do almost anything — paintings, carvings, things built by hand. Clearly the creative gene was in there somewhere, lying low.</p>
@@ -504,7 +551,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="process">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label">How it works</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/light_bulb_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>How it works</p>
       <h2>Your photo is everything</h2>
     </div>
     <div class="cols">
@@ -538,7 +585,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="commissions">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label">Commissions</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/envelope_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Commissions</p>
       <h2>Have one made</h2>
     </div>
     <div class="price-wrap">
@@ -569,7 +616,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <section id="kind-words">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="sec-label">Kind words</p>
+      <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/speech_balloon_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Kind words</p>
       <h2>From people who have one</h2>
     </div>
     <div class="quotes">
@@ -585,7 +632,7 @@ html[data-flavor="matrix"] h1,html[data-flavor="matrix"] header .brand{font-fami
 <!-- ===================== CONTACT ===================== -->
 <section id="contact" class="contact">
   <div class="wrap reveal">
-    <p class="sec-label">Get in touch</p>
+    <p class="sec-label"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../assets/art/link_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Get in touch</p>
     <h2>Let's draw your animal.</h2>
     <p>Tell me a little about your pet and attach your best photo. I read every message and reply personally — no bots, no auto-replies, just me.</p>
     <div class="hero-cta">
@@ -684,7 +731,7 @@ const F=[['aqua','Aqua','#6fd3ee','#1aa3c7','#0f86a8','#fff','#dff3fa','#0a5f78'
 const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 let t={};try{t=JSON.parse(get('candy.theme.v1'))||{}}catch(e){}
 const isM=m=>m==='light'||m==='dark';
-let fl=F.some(f=>f[0]===t.flavor)?t.flavor:'blueberry',cm=isM(t.mode)?t.mode:null;
+let fl=F.some(f=>f[0]===t.flavor)?t.flavor:'aqua',cm=isM(t.mode)?t.mode:null;
 let mode=cm||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 const save=()=>put('candy.theme.v1',JSON.stringify(cm?{flavor:fl,mode:cm}:{flavor:fl}));
 function paint(){const f=F.find(x=>x[0]===fl),r=document.documentElement;r.dataset.theme=mode;r.dataset.flavor=fl;['--fa','--fb','--fc','--fink','--fsoft','--fdeep'].forEach((k,i)=>r.style.setProperty(k,f[i+2]));
@@ -709,5 +756,6 @@ paint();
   sync();
 })();
 </script>
+<script src="../assets/soft-modern_v01.js"></script>
 </body>
 </html>

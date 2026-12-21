@@ -41,7 +41,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../garden.css">
 <style>
     /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
@@ -78,12 +78,14 @@
     footer .sn-foot{grid-column:1/-1;width:100%}
     .foot{flex-wrap:wrap}
 </style>
+<script>/* soft-modern theme v01: paint the saved color and light/dark choice before first paint (key candy.theme.v1, same as the homepage) */(function(){var r=document.documentElement,t={};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var f=['aqua','tangerine','grape','lime','strawberry','blueberry','black','slate','matrix'];r.dataset.flavor=f.indexOf(t.flavor)>-1?t.flavor:'aqua';r.dataset.theme=(t.mode==='dark'||t.mode==='light')?t.mode:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
+<link rel="stylesheet" href="../../assets/soft-modern-skin_v01.css">
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
 
 <header>
-  <div class="wrap nav">
+  <div class="wrap nav" data-sm-top>
     <a class="mn" href="../../">MN</a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="this.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))">&#9776;</button>
     <nav class="nav-links" id="nav">
@@ -101,6 +103,7 @@
 
 <section class="hero">
   <div class="wrap">
+    <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../../assets/art/hot_pepper_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
     <p class="mono-label reveal">Seed saving &middot; Peppers &middot; Capsicum annuum</p>
     <h1 class="reveal">How to harvest<br>pepper seeds<span class="dot">.</span></h1>
     <p class="lede reveal">A green pepper is an unfinished pepper, and the seeds inside it are unfinished too. Scrape them onto a plate tonight and close to none of them will come up. Leave that same pepper whole on the counter for two weeks and most of them will. The waiting is the whole job.</p>
@@ -512,5 +515,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
 })();
 </script>
+<script src="../../assets/soft-modern_v01.js"></script>
 </body>
 </html>

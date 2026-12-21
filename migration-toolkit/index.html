@@ -35,7 +35,7 @@
 <meta name="description" content="The working paperwork for a data migration, designed once: eight stage gates, a field map, an exception sheet, and a reconciliation that catches a silent multiply before the client does.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --stone-50:#FBFCFD; --stone-100:#F5F7F8; --stone-200:#E4E7EA; --stone-300:#C3C7CE;
@@ -167,13 +167,16 @@
     footer a{display:inline-flex;align-items:center;min-height:44px}
     @media (prefers-color-scheme:dark){.btn,.btn:hover{color:var(--stone-900)}}
 </style>
+<script>/* soft-modern theme v01: paint the saved color and light/dark choice before first paint (key candy.theme.v1, same as the homepage) */(function(){var r=document.documentElement,t={};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var f=['aqua','tangerine','grape','lime','strawberry','blueberry','black','slate','matrix'];r.dataset.flavor=f.indexOf(t.flavor)>-1?t.flavor:'aqua';r.dataset.theme=(t.mode==='dark'||t.mode==='light')?t.mode:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
+<link rel="stylesheet" href="../assets/soft-modern-skin_v01.css">
 </head>
 <body>
 <a class="sn-skip" href="#main">Skip to content</a>
 <div class="wrap">
-<header><div data-site-crumb></div></header>
+<header data-sm-top><div data-site-crumb></div></header>
 <main id="main" tabindex="-1">
 
+  <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../assets/art/card_file_box_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
   <h1>The Data Migration Toolkit</h1>
   <p class="lede">
     You start the migration with the paperwork already designed, and the
@@ -246,7 +249,7 @@
   <h2>Who made it</h2>
   <p>
     I am Michael Nocito. I spent about ten years as an implementation and data
-    migration analyst, most recently as an Implementation Analyst at
+    migration specialist, most recently as an Implementation Analyst at
     RLDatix, moving client data onto contract and compliance platforms. This is
     the set of sheets I kept rebuilding from scratch on every engagement, built
     once and properly.
@@ -255,7 +258,7 @@
     More of my work is at
     <a href="https://michaelnocito.github.io/">michaelnocito.github.io</a>,
     and the eight stages are each written up in full in the
-    <a href="https://michaelnocito.github.io/analyst-prep-kit/">Analyst Prep Kit</a>.
+    <a href="https://michaelnocito.github.io/analyst-prep-kit/">Skill by Skill</a>.
   </p>
 
   <h2>See the whole thing</h2>
@@ -359,5 +362,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
 })();
 </script>
+<script src="../assets/soft-modern_v01.js"></script>
 </body>
 </html>
