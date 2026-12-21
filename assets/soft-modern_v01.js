@@ -67,6 +67,7 @@
   if (!rm.matches && matchMedia('(hover:hover) and (min-width:1024px)').matches) {
     var sel = 'main article.card,main a.card,main .post-card,main .kpi,main .vcard';
     document.addEventListener('pointermove', function (e) {
+      if (rm.matches) return;
       var c = e.target.closest && e.target.closest(sel);
       document.querySelectorAll('[data-sm-tilt]').forEach(function (x) { if (x !== c) { x.style.transform = ''; x.removeAttribute('data-sm-tilt'); } });
       if (!c) return;
