@@ -68,3 +68,5 @@ html .rv.in{opacity:1;transform:none}
 .sm-mark .art3d{width:26px;height:26px;filter:drop-shadow(0 3px 4px rgba(20,40,70,.16))}
 @media (prefers-reduced-motion:reduce){.sm-heroart .art3d{animation:none!important}}
 [hidden]{display:none!important}
+/* reduced motion v01 (2026-12-21): no card tilt and no 3D art hover motion when the visitor asks for less motion, even if the setting changes after the page loads. */
+@media (prefers-reduced-motion:reduce){html [data-tilt],html [data-sm-tilt],html a.tool[style*="perspective"],html .art3d{transform:none!important}}
