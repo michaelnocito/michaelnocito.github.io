@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- index.html | v4.10 | 2026-12-21: card for the small business guides and tools added to Training & tools (six cards, an even grid). v4.9.1 | 2026-12-21: "Free" dropped from the Skill by Skill card (no-free rule). v4.9 | 2026-12-20: kit named Skill by Skill in visible text (path unchanged). v4.8 | 2026-12-20: calmer desktop sizes for common PC screens (1366, 1536 = 1920 at 125% scale, 1920); phone unchanged. v4.7 | 2026-12-20: plain page background (no tint gradient or drifting glows) so sections stand apart. v4.6 | 2026-12-20: 3D art (Fluent Emoji 3D, MIT) in assets/art, bold headline, scroll reveal, floating art, card tilt, drifting color glows; color tip removed; color picker closed by default; default color Aqua. v4.5 | 2026-12-20: Phosphor duotone icons (MIT, phosphoricons.com) replace the drawn icons, softer color gradients, small sparkle burst on press. v4.4 | 2026-12-20: soft modern look (calm color fields: Figtree, flat borders, soft tint hero and tools band; layout unchanged). v4.3 | 2026-12-19: desktop layout added above 1024px wide (top bar, color hero, tinted tools band; phone layout unchanged). v4.2 | 2026-12-14: Analyst Sprint tile and footer link removed (Sprints retired). v4.1 | 2026-11-29: Analyst Sprint tile added. v4.0 | 2026-11-27: Candy design, Blueberry default. Copy and tags carried from the previous homepage. -->
+<!-- index.html | v4.11 | 2026-12-24: small "More on this site" row above the footer, so search engines can reach the practice games, guide references and garden. v4.10 | 2026-12-21: card for the small business guides and tools added to Training & tools (six cards, an even grid). v4.9.1 | 2026-12-21: "Free" dropped from the Skill by Skill card (no-free rule). v4.9 | 2026-12-20: kit named Skill by Skill in visible text (path unchanged). v4.8 | 2026-12-20: calmer desktop sizes for common PC screens (1366, 1536 = 1920 at 125% scale, 1920); phone unchanged. v4.7 | 2026-12-20: plain page background (no tint gradient or drifting glows) so sections stand apart. v4.6 | 2026-12-20: 3D art (Fluent Emoji 3D, MIT) in assets/art, bold headline, scroll reveal, floating art, card tilt, drifting color glows; color tip removed; color picker closed by default; default color Aqua. v4.5 | 2026-12-20: Phosphor duotone icons (MIT, phosphoricons.com) replace the drawn icons, softer color gradients, small sparkle burst on press. v4.4 | 2026-12-20: soft modern look (calm color fields: Figtree, flat borders, soft tint hero and tools band; layout unchanged). v4.3 | 2026-12-19: desktop layout added above 1024px wide (top bar, color hero, tinted tools band; phone layout unchanged). v4.2 | 2026-12-14: Analyst Sprint tile and footer link removed (Sprints retired). v4.1 | 2026-11-29: Analyst Sprint tile added. v4.0 | 2026-11-27: Candy design, Blueberry default. Copy and tags carried from the previous homepage. -->
 <html lang="en"><head>
 <script>
   (function () {
@@ -465,6 +465,11 @@ html a.tool{transform-style:preserve-3d}
   html .hero .intro{font-size:17.5px}
   html .ttext b{font-size:17.5px}
 }
+/* more on this site v01 (2026-12-24): one quiet row of links above the footer */
+.morerow{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;padding:0 4px;font-size:13px}
+.morerow span{color:var(--muted)}
+.morerow a{display:inline-flex;align-items:center;min-height:44px;color:var(--tdeep);font-weight:700;text-decoration:none}
+.morerow a:hover{text-decoration:underline}
 [hidden]{display:none!important}
 </style><noscript><style>.rowbody[hidden]{display:flex!important}/* reduced motion v01 (2026-12-21): no card tilt and no 3D art hover motion when the visitor asks for less motion, even if the setting changes after the page loads. */
 @media (prefers-reduced-motion:reduce){html [data-tilt],html [data-sm-tilt],html a.tool[style*="perspective"],html .art3d{transform:none!important}}
@@ -486,6 +491,7 @@ html a.tool{transform-style:preserve-3d}
 <a class="tilebtn" href="https://michaelnocito.github.io/privacy.html"><b>Privacy</b><span>Site policy</span></a>
 <a class="tilebtn wide" href="https://michaelnocito.github.io/art/" target="_blank" rel="noopener"><b>Charcoal portraits</b><span>Outside of work</span></a></div>
 <p class="ver">Learning resources are designed and tested by me and built with Claude Code.<br>Art: <a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji 3D by Microsoft</a> (MIT license). Icons: <a href="https://phosphoricons.com/">Phosphor Icons</a> (MIT license).<br>Version 4.8</p></div></div>
+<nav class="morerow" aria-label="More on this site"><span>More on this site</span><a href="https://michaelnocito.github.io/prep-companion-apps/">Practice games</a><a href="https://michaelnocito.github.io/references/">Guide references</a><a href="https://michaelnocito.github.io/garden/">Garden</a></nav>
 <div data-site-footer></div>
 </main>
 <div class="dock"><a class="go gloss" href="mailto:hello.michaelnocito@gmail.com"><span>Email me</span></a><a class="soft" href="https://michaelnocito.github.io/michael-nocito-resume.pdf" target="_blank" rel="noopener">View resume</a></div>
