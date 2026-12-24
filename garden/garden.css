@@ -138,7 +138,7 @@ tr:last-child td{border-bottom:none}
    and the figure appears on the next load, with no code edit.
 
    The filename each slot wants is recorded in an HTML comment right above its
-   <img>, and the full list with shooting notes is in garden/img/PHOTOS.md.    */
+   <img>, and the full list with shooting notes is in the private garden notes.    */
 .shot{display:none; margin:26px 0}
 .shot.has-img{display:block}
 .shot img{display:block; width:100%; border:1px solid var(--line); border-radius:12px}
