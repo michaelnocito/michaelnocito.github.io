@@ -3,7 +3,7 @@
   <!-- Personal site -->
   <url>
     <loc>https://michaelnocito.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,37 +15,37 @@
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/learning/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/excel/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/sql/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/references/by-guide/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -59,7 +59,7 @@
   <!-- The Garden -->
   <url>
     <loc>https://michaelnocito.github.io/garden/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -77,20 +77,20 @@
   </url>
   <url>
     <loc>https://michaelnocito.github.io/garden/bee-balm-seeds/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/garden/pepper-seeds/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://michaelnocito.github.io/migration-toolkit/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -168,19 +168,19 @@
   <!-- Analyst portfolio -->
   <url>
     <loc>https://michaelnocito.github.io/portfolio/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/portfolio/telco-churn/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/portfolio/steam-hidden-gems/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -198,13 +198,13 @@
   </url>
   <url>
     <loc>https://michaelnocito.github.io/portfolio/data-migration-toolkit/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://michaelnocito.github.io/portfolio/analyst-prep-kit/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
