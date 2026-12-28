@@ -32,7 +32,7 @@
 <title>Desk Tension Relief: example 5 minute sequence</title>
 <!--
   File: desk-tension-relief/index.html
-  Page: Desk Tension Relief, version 1.0 (2026-12-28). Copyright 2026 Michael Nocito.
+  Page: Desk Tension Relief, version 1.1 (2026-12-28). Copyright 2026 Michael Nocito.
   Page brief
     1. Job: someone at a desk with a tight neck, jaw or shoulders wants to loosen up now, and to know whether it is worth believing.
     2. Core action: press one button and the example 5 minute sequence starts. One tap from opening.
@@ -44,6 +44,7 @@
   Skipped: 3D pictures, because the app's drawings are the picture. Skipped: the Colors button, because the first screen is for starting; the page follows the color picked on the homepage.
   Drawings, moves and session engine: Desk Tension Relief 1.0. Type: Figtree, SIL Open Font License 1.1.
   Changelog (newest first)
+    1.1  2026-12-28  Took out the personal experience section.
     1.0  2026-12-28  First version.
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -155,7 +156,7 @@ section.s{padding:44px 0 0} .s>.w>h2,.band h2{font-size:clamp(1.7rem,4.4vw,2.3re
 .grid{margin:12px 0 0} .mv1 span{padding:10px 14px 4px} .mv1 .bdg{margin:4px 12px 14px;align-self:flex-start} .mv1 .bdg svg{margin:0} .mv1 small{padding:0 14px;color:var(--mut);font-weight:600;font-size:.86rem}
 .grp{font-size:1.15rem;color:var(--ink);margin-top:30px;scroll-margin-top:16px}
 .cards{display:grid;gap:14px;margin-top:20px} .card{border:1px solid var(--line);border-radius:24px;background:var(--card);padding:18px 20px 20px} .card h3{font-size:1.2rem;margin-bottom:8px} .card p{margin-top:10px} .card ul{padding-left:20px;display:grid;gap:7px;margin-top:10px}
-.deep{background:linear-gradient(135deg,#0c6f8b,#0a5f78);color:#fff;border-radius:28px;padding:26px 24px} .deep a{color:#fff} .deep .q{font-size:clamp(1.5rem,5vw,2.1rem);font-weight:800;line-height:1.18;letter-spacing:-.025em;margin:14px 0 12px;text-wrap:balance} .deep .bdg{background:#fff;color:#0a4a5e;box-shadow:none}
+
 .tint h2{font-size:clamp(1.7rem,4.4vw,2.3rem);margin-bottom:10px} .tint{background:var(--bg2);border-radius:28px;padding:26px 24px} .tint ul{padding-left:20px;display:grid;gap:8px;margin:14px 0 18px}
 .btns{display:grid;gap:10px} a.go,a.btn2{text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center} a.btn2{color:var(--ink)}
 .urgent{background:#fde6ec;color:#5a0f22;border-color:transparent} .urgent a{color:#5a0f22} :root[data-theme=dark] .urgent{background:#3a1d29;color:#ffd7e0} :root[data-theme=dark] .urgent a{color:#ffd7e0}
@@ -165,7 +166,7 @@ details.why{margin-top:28px;border:1px solid var(--line);border-radius:24px;padd
 @media (max-width:899px){.sp-arms{bottom:9%}}
 @media (max-height:700px) and (max-width:899px){.hero h1{font-size:1.65rem} .hero .map{min-height:200px}}
 @media (min-width:700px){.key{grid-template-columns:repeat(3,1fr);gap:22px} .cards{grid-template-columns:1fr 1fr} .btns{grid-template-columns:1fr 1fr} .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.hero{display:grid;grid-template:1fr auto auto auto auto auto 1fr/1.2fr 1fr;column-gap:56px;min-height:min(calc(100dvh - 60px),760px);padding-bottom:0} .hero .map{grid-area:1/1/8/2;margin:0;min-height:520px;border-radius:36px;background:var(--bg2)} .hero h1{grid-area:2/2;text-align:left;font-size:clamp(2.5rem,4vw,3.3rem);margin:0 0 14px} .hero .lead{grid-area:3/2;text-align:left;font-size:1.15rem;text-wrap:balance} .hero .go{grid-area:4/2;margin-top:26px} .under{grid-area:5/2} .fine{grid-area:6/2;text-align:left;padding-left:6px} section.s{padding-top:72px} .grid{grid-template-columns:repeat(4,minmax(0,1fr))} .grid.six{grid-template-columns:repeat(6,minmax(0,1fr))} .cards.three{grid-template-columns:repeat(3,1fr)} .tint,.deep{padding:40px 44px} .twocol{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}}
+@media (min-width:900px){.hero{display:grid;grid-template:1fr auto auto auto auto auto 1fr/1.2fr 1fr;column-gap:56px;min-height:min(calc(100dvh - 60px),760px);padding-bottom:0} .hero .map{grid-area:1/1/8/2;margin:0;min-height:520px;border-radius:36px;background:var(--bg2)} .hero h1{grid-area:2/2;text-align:left;font-size:clamp(2.5rem,4vw,3.3rem);margin:0 0 14px} .hero .lead{grid-area:3/2;text-align:left;font-size:1.15rem;text-wrap:balance} .hero .go{grid-area:4/2;margin-top:26px} .under{grid-area:5/2} .fine{grid-area:6/2;text-align:left;padding-left:6px} section.s{padding-top:72px} .grid{grid-template-columns:repeat(4,minmax(0,1fr))} .grid.six{grid-template-columns:repeat(6,minmax(0,1fr))} .cards.three{grid-template-columns:repeat(3,1fr)} .tint,.twocol{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}}
 @media (max-width:1040px) and (min-width:900px){.grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-height:480px) and (min-width:560px) and (max-width:899px){.hero{display:grid;grid-template:1fr auto auto auto auto auto 1fr/1fr 1fr;column-gap:24px;min-height:calc(100dvh - 56px);padding-bottom:0} .hero .map{grid-area:1/1/8/2;margin:0;min-height:0} .hero h1{grid-area:2/2;font-size:1.5rem} .hero .lead{grid-area:3/2} .hero .go{grid-area:4/2;margin-top:10px;min-height:56px} .under{grid-area:5/2;font-size:.92rem} .fine{grid-area:6/2}}
 .mv1,.spot,.go,.btn2{touch-action:manipulation}
@@ -227,13 +228,6 @@ details.why{margin-top:28px;border:1px solid var(--line);border-radius:24px;padd
  <p class="lead sm" style="margin-top:12px">The studies tested similar moves in other people. Nobody has studied this sequence or the app.</p>
  <div class="grid six"><button type="button" class="mv1" data-one="jaw"><i data-fig="jaw"></i><span>Jaw circles</span><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b></button><button type="button" class="mv1" data-one="opening"><i data-fig="opening"></i><span>Tongue up, open slowly</span><b class="bdg b-a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Research-backed</b></button><button type="button" class="mv1" data-one="temples"><i data-fig="temples"></i><span>Temple circles</span><b class="bdg b-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H11l-4 4v-4H5z"/></svg>Feedback only</b></button><button type="button" class="mv1" data-one="skull"><i data-fig="skull"></i><span>Base of the skull</span><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b></button><button type="button" class="mv1" data-one="shoulder"><i data-fig="shoulder"></i><span>Shoulder squeeze</span><small>Both sides</small><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b></button><button type="button" class="mv1" data-one="tilt"><i data-fig="tilt"></i><span>Ear to shoulder</span><small>Both sides</small><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b></button></div>
 </div></section>
-
-<section class="s" aria-labelledby="h-me"><div class="w"><div class="deep">
- <h2 class="sr" id="h-me">My own experience</h2>
- <b class="bdg b-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H11l-4 4v-4H5z"/></svg>Feedback only</b>
- <p class="q">“For me it’s helped so much with neck pain and eye strain.”</p>
- <p>That’s me, Mike. I made the app, so weigh it that way. It’s one person’s feedback, and it isn’t research.</p>
-</div></div></section>
 
 <section class="s" id="app" aria-labelledby="h-app"><div class="w"><div class="tint twocol">
  <div><h2 id="h-app">Take it further with the app</h2>
@@ -497,7 +491,7 @@ function sndBtn(){$('snd').innerHTML=ic(P.voice?'von':'voff')+(P.voice?'Voice is
 $('snd').onclick=()=>{P.voice=!P.voice;save();sndBtn()};sndBtn();
 }
 </script>
-<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Desk Tension Relief'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/by-guide/#desk-tension-relief'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.0'};</script>
+<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Desk Tension Relief'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/by-guide/#desk-tension-relief'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.1'};</script>
 <script>
 /* site-standards plain v01 (2026-12-01): breadcrumb + site nav with Privacy choices for non-Candy pages.
    Page sets window.SITE_NAV = {crumb:[label, href, current], links:[[label, href], ...], privacy:url, legal:'line'} first.
