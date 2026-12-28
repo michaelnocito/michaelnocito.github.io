@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- GA owner opt-out: load any page with ?ga=off to stop being counted, ?ga=on to undo. -->
+<script>
+  (function () {
+    var localHost = location.protocol === 'file:' ||
+      /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(location.hostname) ||
+      /^(192\.168\.|10\.)/.test(location.hostname);
+    var optedOut = false;
+    try {
+      var p = new URLSearchParams(location.search).get('ga');
+      if (p === 'off') localStorage.setItem('gaOptOut', '1');
+      else if (p === 'on') localStorage.removeItem('gaOptOut');
+      optedOut = localStorage.getItem('gaOptOut') === '1';
+    } catch (e) {}
+    if (localHost || optedOut) window['ga-disable-G-6C09BL3WH1'] = true;
+  })();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6C09BL3WH1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+  gtag('config', 'G-6C09BL3WH1', { send_page_view: false });
+</script>
+<script defer src="/assets/ga-guard_v01.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Health and movement: References — Michael Nocito</title>
+<meta name="description" content="Sources for the health and movement page on michaelnocito.github.io, in APA 7 style, each with the pages that cite it and a checked link.">
+<link rel="canonical" href="https://michaelnocito.github.io/references/health/">
+<style>
+  :root{
+    --stone-50:#FBFCFD; --stone-100:#F5F7F8; --stone-200:#E4E7EA;
+    --stone-500:#71717A; --stone-600:#52525B; --stone-900:#09090B;
+    --clay-50:#E0F5F9; --clay-500:#0E7490;
+    --bg:var(--stone-50); --panel:#FFFFFF; --line:var(--stone-200);
+    --ink:var(--stone-900); --dim:var(--stone-600); --accent:var(--clay-500);
+    --font-sans:'IBM Plex Sans',system-ui,-apple-system,Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.7 var(--font-sans),sans-serif}
+  main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+  a{color:var(--accent)}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
+  h2{font-size:19px;margin:34px 0 8px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:8px}
+  .note{background:var(--clay-50);border:1px solid var(--line);border-radius:12px;
+    padding:14px 18px;font-size:14px;color:var(--dim);margin:18px 0}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;
+    font-size:14px;color:var(--dim)}
+    /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
+    .sn-skip{position:absolute;left:12px;top:-80px;z-index:1000;min-height:44px;box-sizing:border-box;padding:12px 16px;border-radius:999px;background:#fff;color:#111;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);text-decoration:none}
+    .sn-skip:focus{position:static;display:inline-block;margin:8px 16px}
+    #main:focus{outline:none}
+    main p a:not([class]){text-decoration:underline}
+    .sn-crumb ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:14px;font-weight:700}
+    .sn-crumb a{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:inherit;text-decoration:none}
+    .sn-crumb a:hover{text-decoration:underline}
+    .sn-crumb [aria-current]{opacity:.85}
+    .sn-foot{margin:18px auto 0;padding:12px 0 0;border-top:1px solid rgba(128,128,128,.35);font-size:14px;max-width:100%}
+    .sn-foot ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px}
+    .sn-foot li a,.sn-foot li button{display:flex;align-items:center;min-height:44px;width:100%;padding:0 4px;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .sn-foot .sn-wide{grid-column:1/-1}
+    .sn-foot .sn-legal{margin:8px 4px 0;font-size:13px}
+    .sn-choices{margin:6px 0 4px;padding:14px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(128,128,128,.45);border-radius:14px;text-align:left}
+    .sn-choices[hidden]{display:none}
+    .sn-choices h3{margin:0;font-size:17px}
+    .sn-choices p{margin:0;font-size:14px;line-height:1.5}
+    .sn-choices a{color:inherit;text-decoration:underline}
+    .sn-switch{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;width:100%;padding:8px 12px;border:1px solid rgba(128,128,128,.45);border-radius:12px;background:none;color:inherit;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+    .sn-switch .sn-knob{width:46px;height:28px;flex:none;border-radius:999px;background:#6b6b6b;position:relative}
+    .sn-switch .sn-knob::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .15s}
+    .sn-switch[aria-checked="true"] .sn-knob{background:#17803a}
+    .sn-switch[aria-checked="true"] .sn-knob::after{left:21px}
+    .sn-foot a:focus-visible,.sn-foot button:focus-visible,.sn-crumb a:focus-visible,.sn-skip:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+    @media (max-width:340px){.sn-foot ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+    .sn-head,.sn-pagefoot{max-width:760px;margin:0 auto;padding:8px 22px 0}
+    .sn-pagefoot{padding-bottom:40px;font-size:14px}
+    .sn-pagefoot a{display:inline-flex;align-items:center;min-height:44px}
+  h3{font-size:17px;margin:28px 0 8px}
+  .toc{margin:18px 0 8px;padding:0;list-style:none}
+  .toc li{margin:0}
+  .toc a{display:inline-flex;align-items:center;min-height:44px}
+  .toc ul{list-style:none;margin:0;padding-left:18px}
+  ol.refs{list-style:none;margin:0;padding:0}
+  ol.refs li{padding-left:2em;text-indent:-2em;margin:0 0 12px;overflow-wrap:anywhere;font-size:15px;line-height:1.6}
+  ol.refs a{overflow-wrap:anywhere}
+  section{scroll-margin-top:12px}
+
+  .find{margin:18px 0 8px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+  .find label{display:block;font-weight:700;margin-bottom:6px}
+  .find input{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--stone-500);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+  .find input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .find .count{margin:8px 0 0;font-size:14px;color:var(--dim)}
+  .cited{display:block;margin-top:4px;font-size:14px;color:var(--dim);text-indent:0}
+  .cited a{display:inline-block;min-height:24px}
+  .steps{padding-left:22px}
+  .steps li{margin:0 0 8px}
+  .topics{list-style:none;margin:0;padding:0}
+  .topics li{margin:0 0 6px}
+  .topics a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+  .results{list-style:none;margin:12px 0 0;padding:0}
+  .results li{padding-left:2em;text-indent:-2em;margin:0 0 12px;overflow-wrap:anywhere;font-size:15px;line-height:1.6}
+  .results .open{text-indent:0;display:block;font-size:14px}
+  .results .open a{display:inline-flex;align-items:center;min-height:44px}
+  .guide-group{margin:0 0 8px}
+  .guide-group h2{font-size:18px}
+  .guide-group h2 a{display:inline-flex;align-items:center;min-height:44px}
+  .nosrc{columns:2;column-gap:20px;padding-left:18px}
+  .nosrc li{break-inside:avoid;margin:0 0 4px}
+  @media (max-width:560px){.nosrc{columns:1}}
+  [hidden]{display:none!important}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Cousine:wght@400;700&display=swap" rel="stylesheet">
+<script>/* soft-modern theme v01: paint the saved color and light/dark choice before first paint (key candy.theme.v1, same as the homepage) */(function(){var r=document.documentElement,t={};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var f=['aqua','tangerine','grape','lime','strawberry','blueberry','black','slate','matrix'];r.dataset.flavor=f.indexOf(t.flavor)>-1?t.flavor:'aqua';r.dataset.theme=(t.mode==='dark'||t.mode==='light')?t.mode:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();</script>
+<link rel="stylesheet" href="../../assets/soft-modern-skin_v01.css">
+</head>
+<body>
+<a class="sn-skip" href="#main">Skip to content</a>
+<header class="sn-head" data-sm-top><div data-site-crumb></div></header>
+<main id="main" tabindex="-1">
+  <span class="sm-heroart" aria-hidden="true"><img class="art3d" src="../../assets/art/herb_3d_v01.webp" alt="" width="82" height="82" decoding="async"></span>
+  <h1>Health and movement</h1>
+  <p class="meta">michaelnocito.github.io · Last updated December 28, 2026</p>
+  <p>Studies, clinical guidelines and health guides behind the Desk Tension Relief page. 42 sources, in APA 7th edition style. Studies were matched through PubMed, PEDro, the journal or a library record. None of these organizations reviewed the page.</p>
+  <p>To see one guide's sources together, use <a href="../by-guide/">Sources by guide</a>. To search every source on the site, use the <a href="../#search">References search</a>.</p>
+  <div class="find" role="search"><label for="find"><span class="sm-mark" aria-hidden="true"><img class="art3d" src="../../assets/art/magnifying_glass_tilted_left_3d_v01.webp" alt="" width="26" height="26" loading="lazy" decoding="async"></span>Search this page</label><input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="Author, title, year or guide"><p class="count" id="find-count" role="status" aria-live="polite"></p></div>
+  <ol class="refs"><li id="health-albulescu2022" data-find>Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., &amp; Tulbure, B. T. (2022). “Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. <em>PLOS ONE</em>, <em>17</em>(8), Article e0272460. <a href="https://doi.org/10.1371/journal.pone.0272460">https://doi.org/10.1371/journal.pone.0272460</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-aao2019" data-find>American Academy of Ophthalmology. (2019, March 11). <em>The American Academy of Ophthalmology offers tips to avoid dry, strained eyes</em> [News release]. <a href="https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time">https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-andersen2012" data-find>Andersen, C. H., Andersen, L. L., Gram, B., Pedersen, M. T., Mortensen, O. S., Zebis, M. K., &amp; Sjøgaard, G. (2012). Influence of frequency and duration of strength training for effective management of neck and shoulder pain: A randomised controlled trial. <em>British Journal of Sports Medicine</em>, <em>46</em>(14), 1004–1010. <a href="https://doi.org/10.1136/bjsports-2011-090813">https://doi.org/10.1136/bjsports-2011-090813</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-andersen2011" data-find>Andersen, L. L., Saervoll, C. A., Mortensen, O. S., Poulsen, O. M., Hannerz, H., &amp; Zebis, M. K. (2011). Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: Randomised controlled trial. <em>Pain</em>, <em>152</em>(2), 440–446. <a href="https://doi.org/10.1016/j.pain.2010.11.016">https://doi.org/10.1016/j.pain.2010.11.016</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-blanpied2017" data-find>Blanpied, P. R., Gross, A. R., Elliott, J. M., Devaney, L. L., Clewley, D., Walton, D. M., Sparks, C., &amp; Robertson, E. K. (2017). Neck pain: Revision 2017: Clinical practice guidelines linked to the International Classification of Functioning, Disability and Health from the Orthopaedic Section of the American Physical Therapy Association. <em>Journal of Orthopaedic &amp; Sports Physical Therapy</em>, <em>47</em>(7), A1–A83. <a href="https://doi.org/10.2519/jospt.2017.0302">https://doi.org/10.2519/jospt.2017.0302</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-blomgren2018" data-find>Blomgren, J., Strandell, E., Jull, G., Vikman, I., &amp; Röijezon, U. (2018). Effects of deep cervical flexor training on impaired physiological functions associated with chronic neck pain: A systematic review. <em>BMC Musculoskeletal Disorders</em>, <em>19</em>, Article 415. <a href="https://doi.org/10.1186/s12891-018-2324-z">https://doi.org/10.1186/s12891-018-2324-z</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-busse2023" data-find>Busse, J. W., Casassus, R., Carrasco-Labra, A., Durham, J., Mock, D., Zakrzewska, J. M., Palmer, C., Samer, C. F., Coen, M., Guevremont, B., Hoppe, T., Guyatt, G. H., Crandon, H. N., Yao, L., Sadeghirad, B., Vandvik, P. O., Siemieniuk, R. A. C., Lytvyn, L., Hunskaar, B. S., &amp; Agoritsas, T. (2023). Management of chronic pain associated with temporomandibular disorders: A clinical practice guideline. <em>BMJ</em>, <em>383</em>, Article e076227. <a href="https://doi.org/10.1136/bmj-2023-076227">https://doi.org/10.1136/bmj-2023-076227</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-cvt" data-find>Center for Victims of Torture. (n.d.). <em>Self-massage techniques</em> [Handout]. Retrieved December 28, 2026, from <a href="https://www.cvt.org/wp-content/uploads/3a_Self_Massage_TCI_Massage_Self_Massage_Guide.pdf">https://www.cvt.org/wp-content/uploads/3a_Self_Massage_TCI_Massage_Self_Massage_Guide.pdf</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-cdc2026" data-find>Centers for Disease Control and Prevention. (2026, December 15). <em>Signs and symptoms of stroke</em>. Retrieved December 28, 2026, from <a href="https://www.cdc.gov/stroke/signs-symptoms/">https://www.cdc.gov/stroke/signs-symptoms/</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-chen2018" data-find>Chen, X., Coombes, B. K., Sjøgaard, G., Jun, D., O’Leary, S., &amp; Johnston, V. (2018). Workplace-based interventions for neck pain in office workers: Systematic review and meta-analysis. <em>Physical Therapy</em>, <em>98</em>(1), 40–62. <a href="https://doi.org/10.1093/ptj/pzx101">https://doi.org/10.1093/ptj/pzx101</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-chen2024" data-find>Chen, Y., Yang, C., Nie, K., Huang, J., Qu, Y., &amp; Wang, T. (2024). Effects of scapular treatment on chronic neck pain: A systematic review and meta-analysis of randomized controlled trials. <em>BMC Musculoskeletal Disorders</em>, <em>25</em>, Article 252. <a href="https://doi.org/10.1186/s12891-024-07220-8">https://doi.org/10.1186/s12891-024-07220-8</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-cleveland2025" data-find>Cleveland Clinic. (2025, August 13). <em>TMJ pain? Massage and jaw exercises may help</em>. <a href="https://health.clevelandclinic.org/tmj-massage">https://health.clevelandclinic.org/tmj-massage</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-css2023" data-find>CSS. (2023, April 17). <em>Neck massage: How to relax the neck</em>. <a href="https://www.css.ch/en/private-customers/my-health/exercise/exercises/neck-massage.html">https://www.css.ch/en/private-customers/my-health/exercise/exercises/neck-massage.html</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-dezoete2021" data-find>de Zoete, R. M. J., Armfield, N. R., McAuley, J. H., Chen, K., &amp; Sterling, M. (2021). Comparative effectiveness of physical exercise interventions for chronic non-specific neck pain: A systematic review with network meta-analysis of 40 randomised controlled trials. <em>British Journal of Sports Medicine</em>, <em>55</em>(13), 730–742. <a href="https://doi.org/10.1136/bjsports-2020-102664">https://doi.org/10.1136/bjsports-2020-102664</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-field2011" data-find>Field, T., Diego, M., Delgado, J., Garcia, D., &amp; Funk, C. G. (2011). Hand pain is reduced by massage therapy. <em>Complementary Therapies in Clinical Practice</em>, <em>17</em>(4), 226–229. <a href="https://doi.org/10.1016/j.ctcp.2011.02.006">https://doi.org/10.1016/j.ctcp.2011.02.006</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-gebska2023" data-find>Gębska, M., Dalewski, B., Pałka, Ł., &amp; Kołodziej, Ł. (2023). Evaluation of the efficacy of manual soft tissue therapy and therapeutic exercises in patients with pain and limited mobility TMJ: A randomized control trial (RCT). <em>Head &amp; Face Medicine</em>, <em>19</em>, Article 42. <a href="https://doi.org/10.1186/s13005-023-00385-y">https://doi.org/10.1186/s13005-023-00385-y</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-girft2025" data-find>Getting It Right First Time &amp; Faculty of Dental Surgery, Royal College of Surgeons of England. (2025, August). <em>Management of painful temporomandibular disorder in adults</em> (Version 1.1) [Patient support document]. <a href="https://www.rcseng.ac.uk/-/media/FDS/TMD-Patient-support-document.pdf">https://www.rcseng.ac.uk/-/media/FDS/TMD-Patient-support-document.pdf</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-gross2024" data-find>Gross, A. R., Lee, H., Ezzo, J., Chacko, N., Gelley, G., Forget, M., Morien, A., Graham, N., Santaguida, P. L., Rice, M., &amp; Dixon, C. (2024). Massage for neck pain. <em>Cochrane Database of Systematic Reviews</em>, <em>2024</em>(2), Article CD004871. <a href="https://doi.org/10.1002/14651858.CD004871.pub5">https://doi.org/10.1002/14651858.CD004871.pub5</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-gross2015" data-find>Gross, A., Kay, T. M., Paquin, J. P., Blanchette, S., Lalonde, P., Christie, T., Dupont, G., Graham, N., Burnie, S. J., Gelley, G., Goldsmith, C. H., Forget, M., Hoving, J. L., Brønfort, G., Santaguida, P. L., &amp; Cervical Overview Group. (2015). Exercises for mechanical neck disorders. <em>Cochrane Database of Systematic Reviews</em>, <em>2015</em>(1), Article CD004250. <a href="https://doi.org/10.1002/14651858.CD004250.pub5">https://doi.org/10.1002/14651858.CD004250.pub5</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-harvard2024" data-find>Harvard Health Publishing. (2024, January 31). <em>When to seek immediate medical attention for neck pain</em>. <a href="https://www.health.harvard.edu/pain/when-to-seek-immediate-medical-attention-for-neck-pain">https://www.health.harvard.edu/pain/when-to-seek-immediate-medical-attention-for-neck-pain</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-johnson2023" data-find>Johnson, S., &amp; Rosenfield, M. (2023). 20-20-20 rule: Are these numbers justified? <em>Optometry and Vision Science</em>, <em>100</em>(1), 52–56. <a href="https://doi.org/10.1097/OPX.0000000000001971">https://doi.org/10.1097/OPX.0000000000001971</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-kaiser2026a" data-find>Kaiser Permanente. (2026a, September 24). <em>Healthy upper back: Exercises</em>. <a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.healthy-upper-back-exercises.zp4447">https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.healthy-upper-back-exercises.zp4447</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-kaiser2026b" data-find>Kaiser Permanente. (2026b, February 15). <em>Neck spasm: Exercises</em>. <a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.neck-spasm-exercises.zp4500">https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.neck-spasm-exercises.zp4500</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-kim2016" data-find>Kim, I. H., Kim, T. Y., &amp; Ko, Y. W. (2016). The effect of a scalp massage on stress hormone, blood pressure, and heart rate of healthy female. <em>Journal of Physical Therapy Science</em>, <em>28</em>(10), 2703–2707. <a href="https://doi.org/10.1589/jpts.28.2703">https://doi.org/10.1589/jpts.28.2703</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-mayo2024a" data-find>Mayo Clinic. (2024a, October 22). <em>Neck pain: When to see a doctor</em>. <a href="https://www.mayoclinic.org/symptoms/neck-pain/basics/when-to-see-doctor/sym-20050882">https://www.mayoclinic.org/symptoms/neck-pain/basics/when-to-see-doctor/sym-20050882</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-mayo2024b" data-find>Mayo Clinic. (2024b, September 26). <em>Upper body stretches for the workplace</em> [Video]. <a href="https://mayoclinic.org/healthy-living/adult-health/multimedia/shoulder-stretches/vid-20084699">https://mayoclinic.org/healthy-living/adult-health/multimedia/shoulder-stretches/vid-20084699</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-mayo2026" data-find>Mayo Clinic. (2026, September 16). <em>Massage therapy</em>. <a href="https://www.mayoclinic.org/tests-procedures/massage/about/pac-20384595">https://www.mayoclinic.org/tests-procedures/massage/about/pac-20384595</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-moraska2015" data-find>Moraska, A. F., Stenerson, L., Butryn, N., Krutsch, J. P., Schmiege, S. J., &amp; Mann, J. D. (2015). Myofascial trigger point-focused head and neck massage for recurrent tension-type headache: A randomized, placebo-controlled clinical trial. <em>The Clinical Journal of Pain</em>, <em>31</em>(2), 159–168. <a href="https://doi.org/10.1097/AJP.0000000000000091">https://doi.org/10.1097/AJP.0000000000000091</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-nhs2023" data-find>National Health Service. (2023, April 27). <em>Neck pain</em>. <a href="https://www.nhs.uk/conditions/neck-pain-and-stiff-neck/">https://www.nhs.uk/conditions/neck-pain-and-stiff-neck/</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-nidcr2026" data-find>National Institute of Dental and Craniofacial Research. (2026, September). <em>TMD (temporomandibular disorders)</em>. Retrieved December 28, 2026, from <a href="https://www.nidcr.nih.gov/health-info/tmj">https://www.nidcr.nih.gov/health-info/tmj</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-nemati2024" data-find>Nemati, D., Hinrichs, R., Johnson, A., Lauche, R., &amp; Munk, N. (2024). Massage therapy as a self-management strategy for musculoskeletal pain and chronic conditions: A systematic review of feasibility and scope. <em>Journal of Integrative and Complementary Medicine</em>, <em>30</em>(4), 319–335. <a href="https://doi.org/10.1089/jicm.2023.0271">https://doi.org/10.1089/jicm.2023.0271</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-niazi2025" data-find>Niazi, S., Gandomi, F., Soufivand, P., &amp; Ghazaleh, L. (2025). The effect of tissue stretching and release strategies on neck muscles fatigue and pain intensity in office workers affected by chronic neck pain: A rater-blind, semi-experimental study. <em>Health Science Reports</em>, <em>8</em>(4), Article e70748. <a href="https://doi.org/10.1002/hsr2.70748">https://doi.org/10.1002/hsr2.70748</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-ontiveros2020" data-find>Ontiveros, R. (2020, May 13). <em>9 self-massage exercises to relieve work-from-home stiffness</em>. Baylor Scott &amp; White Health. <a href="https://bswhealth.com/blog/9-self-massage-exercises-to-relieve-work-from-home-stiffness">https://bswhealth.com/blog/9-self-massage-exercises-to-relieve-work-from-home-stiffness</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-prakash2024" data-find>Prakash, N., Harikesavan, K., &amp; Cleland, J. (2024). Effects of scapular interventions on pain and disability in subjects with neck pain: A systematic review and meta-analysis of randomized controlled trials. <em>Spine Surgery and Related Research</em>, <em>8</em>(1), 1–9. <a href="https://doi.org/10.22603/ssrr.2022-0237">https://doi.org/10.22603/ssrr.2022-0237</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-rbft2023" data-find>Royal Berkshire NHS Foundation Trust. (2023, December). <em>Physiotherapy management of temporomandibular joint (TMJ) pain</em> [Leaflet]. <a href="https://www.royalberkshire.nhs.uk/media/wymglc3z/physiotherapy-management-of-temporomandibular-joint-pain_dec23.pdf">https://www.royalberkshire.nhs.uk/media/wymglc3z/physiotherapy-management-of-temporomandibular-joint-pain_dec23.pdf</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-shibata2023" data-find>Shibata, Y. (2023). Extracranial internal carotid arterial dissection with hypoglossal nerve palsy caused by cervical self-massage: A case report. <em>Cureus</em>, <em>15</em>(9), Article e45516. <a href="https://doi.org/10.7759/cureus.45516">https://doi.org/10.7759/cureus.45516</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-shimada2023" data-find>Shimada, A., Ogawa, T., Sammour, S. R., Narihara, T., Kinomura, S., Koide, R., Noma, N., &amp; Sasaki, K. (2023). Effectiveness of exercise therapy on pain relief and jaw mobility in patients with pain-related temporomandibular disorders: A systematic review. <em>Frontiers in Oral Health</em>, <em>4</em>, Article 1170966. <a href="https://doi.org/10.3389/froh.2023.1170966">https://doi.org/10.3389/froh.2023.1170966</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-singh2022" data-find>Singh, S., McGuinness, M. B., Anderson, A. J., &amp; Downie, L. E. (2022). Interventions for the management of computer vision syndrome: A systematic review and meta-analysis. <em>Ophthalmology</em>, <em>129</em>(10), 1192–1215. <a href="https://doi.org/10.1016/j.ophtha.2022.05.009">https://doi.org/10.1016/j.ophtha.2022.05.009</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-talens2023" data-find>Talens-Estarelles, C., Cerviño, A., García-Lázaro, S., Fogelton, A., Sheppard, A., &amp; Wolffsohn, J. S. (2023). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. <em>Contact Lens and Anterior Eye</em>, <em>46</em>(2), Article 101744. <a href="https://doi.org/10.1016/j.clae.2022.101744">https://doi.org/10.1016/j.clae.2022.101744</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-tunwattanapong2016" data-find>Tunwattanapong, P., Kongkasuwan, R., &amp; Kuptniratsaikul, V. (2016). The effectiveness of a neck and shoulder stretching exercise program among office workers with neck pain: A randomized controlled trial. <em>Clinical Rehabilitation</em>, <em>30</em>(1), 64–72. <a href="https://doi.org/10.1177/0269215515575747">https://doi.org/10.1177/0269215515575747</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-umass" data-find>UMass Memorial Health. (n.d.). <em>Shoulder squeeze exercise</em>. Retrieved December 28, 2026, from <a href="https://www.ummhealth.org/health-library/shoulder-squeeze-exercise">https://www.ummhealth.org/health-library/shoulder-squeeze-exercise</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li><li id="health-uhb2026" data-find>University Hospitals Birmingham NHS Foundation Trust. (2026, April). <em>Exercises to improve the function of the jaw joints and reduce pain</em> [Leaflet PI26/0870/06]. <a href="https://www.uhb.nhs.uk/media/vl4f0hxn/exercises-to-improve-the-function-of-the-jaw-joints-and-reduce-pain-dental-surgery-pi.pdf">https://www.uhb.nhs.uk/media/vl4f0hxn/exercises-to-improve-the-function-of-the-jaw-joints-and-reduce-pain-dental-surgery-pi.pdf</a><span class="cited">Cited in: <a href="https://michaelnocito.github.io/desk-tension-relief/">Desk Tension Relief</a></span></li></ol>
+</main>
+<footer class="sn-pagefoot">
+    <a href="../">← Back to References</a> · <a href="../../analyst-prep-kit/contact.html">Report a mistake</a>
+  <div data-site-nav></div>
+</footer>
+<script>window.SITE_NAV = {crumb:["References", "https://michaelnocito.github.io/references/", "Health and movement"],links:[["Home", "https://michaelnocito.github.io/"], ["References", "https://michaelnocito.github.io/references/"], ["Skill by Skill", "https://michaelnocito.github.io/analyst-prep-kit/"], ["Contact", "https://michaelnocito.github.io/analyst-prep-kit/contact.html"], ["Privacy", "https://michaelnocito.github.io/privacy.html"]]};</script>
+<script>
+(function () {
+  var box = document.getElementById('find'), out = document.getElementById('find-count');
+  if (!box) return;
+  var items = [].slice.call(document.querySelectorAll('[data-find]'));
+  var groups = [].slice.call(document.querySelectorAll('[data-find-group]'));
+  function run() {
+    var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (el) {
+      var t = el.textContent.toLowerCase();
+      var ok = words.every(function (w) { return t.indexOf(w) !== -1; });
+      el.hidden = !ok; if (ok) shown++;
+    });
+    groups.forEach(function (g) {
+      var head = g.getAttribute('data-find-group').toLowerCase();
+      var anyHead = words.length && words.every(function (w) { return head.indexOf(w) !== -1; });
+      if (anyHead) g.querySelectorAll('[data-find]').forEach(function (el) { if (el.hidden) { el.hidden = false; shown++; } });
+      g.hidden = !g.querySelector('[data-find]:not([hidden])');
+    });
+    out.textContent = words.length ? (shown === 1 ? '1 source matches.' : shown + ' sources match.') : '';
+  }
+  box.addEventListener('input', run);
+  var q = new URLSearchParams(location.search).get('q'); if (q) { box.value = q; run(); }
+})();
+</script>
+<script>
+/* site-standards plain v01 (2026-12-01): breadcrumb + site nav with Privacy choices for non-Candy pages.
+   Page sets window.SITE_NAV = {crumb:[label, href, current], links:[[label, href], ...], privacy:url, legal:'line'} first.
+   Placeholders: <div data-site-crumb></div> and <div data-site-nav></div> (inside the page's <footer>). */
+(function () {
+  var HOME = 'https://michaelnocito.github.io/';
+  var cfg = window.SITE_NAV || {};
+  var open = false;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function gaOff() { try { return localStorage.getItem('gaOptOut') === '1'; } catch (e) { return false; } }
+  var PRIV = cfg.privacy || HOME + 'privacy.html';
+  function crumb() {
+    var c = cfg.crumb || ['Michael Nocito', HOME, document.title];
+    return '<nav class="sn-crumb" aria-label="Breadcrumb"><ol><li><a href="' + esc(c[1]) + '"><span aria-hidden="true">‹</span> ' + esc(c[0]) + '</a></li><li aria-hidden="true">/</li><li aria-current="page">' + esc(c[2]) + '</li></ol></nav>';
+  }
+  function nav() {
+    var links = cfg.links || [['Home', HOME], ['Privacy', PRIV], ['Contact', 'https://michaelnocito.github.io/analyst-prep-kit/contact.html']];
+    return '<div class="sn-foot"><nav aria-label="Site"><ul>' +
+      links.map(function (l) { return '<li><a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a></li>'; }).join('') +
+      '<li class="sn-wide"><button type="button" data-sn="choices" aria-expanded="false" aria-controls="sn-choices">Privacy choices</button></li></ul></nav>' +
+      '<div class="sn-choices" id="sn-choices" hidden><h3>Privacy choices</h3>' +
+      '<p>This site counts visits with Google Analytics so I can see which pages help. It never sees what you type, and anything you save stays on this device.</p>' +
+      '<button type="button" class="sn-switch" role="switch" data-sn="ga" aria-checked="' + !gaOff() + '"><span>Count my visits</span><span class="sn-knob" aria-hidden="true"></span></button>' +
+      '<p>This choice applies on this device to every page of the site, starting with the next page you open. See the <a href="' + esc(PRIV) + '">privacy policy</a>.</p>' +
+      '<p class="sn-live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p></div>' +
+      '<p class="sn-legal">' + esc(cfg.legal || '© 2026 Michael Nocito') + '</p></div>';
+  }
+  window.snCrumb = crumb; window.snNav = nav;
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-sn]'); if (!b) return;
+    if (b.dataset.sn === 'choices') {
+      open = !open; var p = document.getElementById('sn-choices'); if (p) p.hidden = !open; b.setAttribute('aria-expanded', String(open));
+    } else if (b.dataset.sn === 'ga') {
+      var on = b.getAttribute('aria-checked') !== 'true';
+      try { if (on) localStorage.removeItem('gaOptOut'); else localStorage.setItem('gaOptOut', '1'); } catch (err) {}
+      b.setAttribute('aria-checked', String(on));
+      var l = document.querySelector('.sn-live'); if (l) l.textContent = on ? 'Visits will be counted' : 'Visits will not be counted';
+    }
+  });
+  function scrollers() {
+    document.querySelectorAll('pre,table,div,section').forEach(function (el) {
+      if (el.scrollWidth <= el.clientWidth + 1 || el.hasAttribute('tabindex')) return;
+      var o = getComputedStyle(el).overflowX; if (o !== 'auto' && o !== 'scroll') return;
+      el.tabIndex = 0; if (!el.hasAttribute('role') && el.tagName !== 'TABLE' && el.tagName !== 'PRE') { el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Scrollable content'); }
+    });
+  }
+  function fill() {
+    document.querySelectorAll('[data-site-crumb]').forEach(function (el) { el.outerHTML = crumb(); });
+    document.querySelectorAll('[data-site-nav]').forEach(function (el) { el.outerHTML = nav(); });
+    scrollers();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
+})();
+</script>
+<script src="../../assets/soft-modern_v01.js"></script>
+</body>
+</html>
