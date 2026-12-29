@@ -82,6 +82,13 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Wellness for Tech -->
+  <url>
+    <loc>https://michaelnocito.github.io/wellness/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Tai Chi and Qigong -->
   <url>
     <loc>https://michaelnocito.github.io/tai-chi-qigong/</loc>
