@@ -97,6 +97,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Hold and Recover -->
+  <url>
+    <loc>https://michaelnocito.github.io/hold-and-recover/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- The Garden -->
   <url>
     <loc>https://michaelnocito.github.io/garden/</loc>

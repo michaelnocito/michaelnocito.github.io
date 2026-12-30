@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- GA owner opt-out: load any page with ?ga=off to stop being counted, ?ga=on to undo. -->
+  <script>
+    (function () {
+      var localHost = location.protocol === 'file:' ||
+        /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(location.hostname) ||
+        /^(192\.168\.|10\.)/.test(location.hostname);
+      var optedOut = false;
+      try {
+        var p = new URLSearchParams(location.search).get('ga');
+        if (p === 'off') localStorage.setItem('gaOptOut', '1');
+        else if (p === 'on') localStorage.removeItem('gaOptOut');
+        optedOut = localStorage.getItem('gaOptOut') === '1';
+      } catch (e) {}
+      if (localHost || optedOut) window['ga-disable-G-6C09BL3WH1'] = true;
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6C09BL3WH1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    gtag('config', 'G-6C09BL3WH1', { send_page_view: false });
+  </script>
+  <script defer src="../assets/ga-guard_v01.js"></script>
+<meta charset="UTF-8">
+<title>Hold and Recover: follow an example 5 minute breathing session</title>
+<!--
+  File: hold-and-recover/index.html
+  Page: Hold and Recover, version 1.0 (2026-12-29). Copyright 2026 Michael Nocito.
+  Page brief
+    1. Job: someone needs a break and wants to be led through a few minutes of breathing, and to see whether the app is for them.
+    2. Core action: press one button and the example 5 minute session starts. The first run with a breath hold shows the safety note once.
+    3. Always in view while doing it: what to do now, the count, pause, the way out of a hold, "I feel dizzy".
+    4. Keep: all three breaths of the app with its own timing, pictures, words, voice and bowl sounds. One session with all three, and 5 minutes of each one alone.
+    5. In the way: anything between opening and starting, apart from the safety note.
+    6. Not a lesson.
+  On: accessibility, words and files, look, hosted page, facts and references, voice. Off: sign-in, lessons, write-it, guides.
+  Skipped: the Colors button, because the first screen is for starting; the page follows the color picked on the homepage.
+  Saved on this device only: hold-recover-page.v1 (voice, sounds, safety note read).
+  Breath code: Hold and Recover app 1.2.3. Page shell: Tai Chi and Qigong 1.1. Type: Figtree, SIL Open Font License 1.1.
+  Changelog (newest first)
+    1.0  2026-12-29  First version.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://michaelnocito.github.io/hold-and-recover/">
+<meta name="description" content="Follow an example 5 minute breathing session: 4-7-8, a spiral of shorter breaths, and a timed hold with a recovery breath. A circle and a voice lead you. See what the research says, and who should skip the holds.">
+<meta property="og:title" content="Hold and Recover: an example 5 minute breathing session">
+<meta property="og:description" content="Follow an example 5 minute breathing session: 4-7-8, a spiral of shorter breaths, and a timed hold with a recovery breath. A circle and a voice lead you. See what the research says, and who should skip the holds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://michaelnocito.github.io/hold-and-recover/">
+<meta property="og:image" content="https://michaelnocito.github.io/hold-and-recover/share_v01.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A soft blue circle that grows with the breath, beside the words Hold and Recover">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%226%22%20fill%3D%22%230a5f78%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%228%22%20fill%3D%22%236fd3ee%22%20opacity%3D%22.4%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224.4%22%20fill%3D%22%23dff3fa%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ---- Colors, buttons, session ---- */
+:root{--fa:#6fd3ee;--fb:#1aa3c7;--fsoft:#dff3fa;--fdeep:#0a5f78;
+ --bg:#fff;--card:#fff;--ink:#203040;--mut:#536473;--line:#dbe5ea;--act:var(--fdeep);--act2:color-mix(in srgb,var(--fdeep) 78%,var(--fb));--on:#fff;
+ --bg2:color-mix(in srgb,var(--fsoft) 55%,#fff);--soft:#fff3dc;--soft-ink:#5f3d00;--track:#dfe7ec;
+ --k1:color-mix(in srgb,var(--fa) 24%,#f1f5f7);--k2:color-mix(in srgb,var(--fa) 46%,#d3dde3);--k3:color-mix(in srgb,var(--fa) 40%,#c6d3da);--k4:color-mix(in srgb,var(--fdeep) 62%,#8ba0ac);
+ --h1:#fff;--h1b:color-mix(in srgb,var(--fa) 20%,#fff);--h2:color-mix(in srgb,var(--fdeep) 88%,#203040);--nail:color-mix(in srgb,var(--fa) 38%,#fff);--shade:#123a4a;
+ --hot:#ff7d5c;--hot2:#d9482b;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color-scheme:light}
+:root[data-theme=dark]{--bg:#111319;--card:#1a1d26;--ink:#f1f3fb;--mut:#aab4c4;--line:#2f3542;--act:var(--fa);--act2:color-mix(in srgb,var(--fa) 80%,#fff);--on:#101820;
+ --bg2:color-mix(in srgb,var(--fb) 13%,#1a1d26);--soft:#3a3020;--soft-ink:#ffe2ad;--track:#333a49;
+ --k1:color-mix(in srgb,var(--fa) 34%,#5a6674);--k2:color-mix(in srgb,var(--fb) 34%,#404b59);--k3:color-mix(in srgb,var(--fb) 28%,#3a4452);--k4:color-mix(in srgb,var(--fa) 26%,#1c2530);
+ --h1:#f6fbfd;--h1b:color-mix(in srgb,var(--fa) 34%,#e4edf1);--h2:#14303c;--nail:color-mix(in srgb,var(--fa) 45%,#fff);--shade:#000;--hot:#ff8a68;--hot2:#ff9d80;color-scheme:dark}
+:root[data-theme=dark][data-flavor=black]{--act:#e4e4e8;--act2:#fff} :root[data-theme=dark][data-flavor=slate]{--act:#c9d4df;--act2:#dfe7ee}
+:root[data-flavor=matrix]{--bg:#020a04;--card:#07140b;--ink:#b8ffcc;--mut:#5fd98a;--line:#14542a;--bg2:#0b2414;--track:#0f3a1d;--on:#001a08}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent} html{background:var(--bg);-webkit-text-size-adjust:100%} body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--sans)}
+h1,h2,h3,p,ul{margin:0;padding:0} h1,h2{font-weight:800;line-height:1.1;letter-spacing:-.03em;text-wrap:balance} h3{font-weight:700;letter-spacing:-.01em} button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0} a{color:inherit}
+:focus{outline:none} :focus-visible{outline:3px solid var(--act);outline-offset:3px} h1:focus-visible,h2:focus-visible{outline:none}
+.mut{color:var(--mut)} .sm{font-size:.88rem} .ic{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50%} .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round} .ic:hover{background:var(--bg2)}
+.go{width:100%;min-height:64px;border-radius:999px;background:linear-gradient(135deg,var(--act2),var(--act));color:var(--on);font-size:1.2rem;font-weight:700;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 20px} .go svg{width:20px;height:20px;fill:currentColor;flex:none} .go:hover{filter:brightness(1.06)} .go:active{transform:scale(.985)}
+.moves{padding-top:26px} .moves h2{font-size:1.6rem;margin-bottom:4px} .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 26px} .mv1{border-radius:24px;background:var(--card);border:1px solid var(--line);overflow:hidden;text-align:left;display:flex;flex-direction:column;transition:transform .15s,border-color .15s} .mv1:hover{border-color:var(--act);transform:translateY(-2px)} .mv1 i{display:block;aspect-ratio:1.1;background:var(--bg2);overflow:hidden;padding:10px 0 0} .mv1 span{padding:10px 14px 13px;font-weight:700;line-height:1.2} .grp{font-size:1rem;color:var(--mut);margin-top:16px}
+@media (max-height:700px){.go{min-height:58px}}
+
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+details summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+/* ---- Voice sheet and set row ---- */
+/* Voice sheet from the site-speak pack, in this app's colors. */
+.speak-lv{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--bg2)} .speak-lv button{flex:1;min-height:44px;border:1.5px solid transparent;border-radius:999px;background:none;color:var(--ink);font:600 16px var(--sans);cursor:pointer} .speak-lv [aria-checked=true]{background:var(--card);border-color:var(--act)}
+.speak p{margin:8px 0 0;color:var(--mut);font-size:15px} .speak .speak-h{margin:18px 0 8px;color:var(--ink);font-weight:700}
+.speak-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .speak-g button{min-width:0;min-height:58px;padding:8px 16px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font-family:var(--sans);text-align:left;cursor:pointer} .speak-g button:hover{border-color:var(--act)} .speak-g [aria-checked=true]{border-color:var(--act);box-shadow:inset 0 0 0 1px var(--act);background:var(--bg2)}
+.speak-g b,.speak-g small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .speak-g b{font-size:16px} .speak-g small{color:var(--mut);font-size:14px;font-weight:600} .speak summary{min-height:46px;display:flex;align-items:center;color:var(--act);font-weight:700;cursor:pointer}
+.speak button:focus-visible,.speak summary:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.vb{min-width:46px;min-height:46px;display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:999px;color:inherit;flex:none} .vb:hover{background:var(--bg2)} .vb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round} .vb small{font-size:.88rem;font-weight:700} .sh .vb{margin-right:-11px} .under small{font-size:1rem}
+#vP{margin:10px 0 14px} #vN{margin:0 0 14px}
+.set{padding-top:30px} .set p{color:var(--mut)} .set p b{color:var(--ink)} .set ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px} .set li>*{display:flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 18px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none} .set a:hover{border-color:var(--act)} .set small{color:var(--mut);font-weight:600;font-size:.82rem} .set [aria-current]{background:var(--bg2);border-color:var(--act)}
+@media (min-width:700px){.set ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+
+
+
+@media (min-width:1041px){.grid.g5{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+
+/* ---- This page ---- */
+html{scroll-padding-top:16px} body{overflow-x:clip} .w{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--act);text-underline-offset:3px} .spot{color:var(--ink);text-decoration:none;display:grid;place-items:center}
+.skip{position:absolute;left:12px;top:-80px;z-index:9;min-height:44px;padding:12px 16px;border-radius:999px;background:var(--card);color:var(--ink);font-weight:700} .skip:focus{position:static;display:inline-block;margin:8px 16px}
+main:focus{outline:none}
+.hero{display:flex;flex-direction:column;min-height:calc(100dvh - 52px);padding-bottom:14px}
+.hero h1{font-size:clamp(1.75rem,7.6vw,2.5rem);text-align:center;margin:4px 0 6px} .hero .lead{text-align:center;color:var(--mut);text-wrap:balance}
+.hero .map{min-height:230px;margin-top:6px}
+.hero .go small{display:block;font-size:.86rem;font-weight:600;opacity:.92}
+.hero .go span{line-height:1.2;text-align:left}
+.under{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px} .under>*{min-height:44px;display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:0 6px} .under svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.fine{font-size:.88rem;color:var(--mut);text-align:center;margin-top:2px}
+section.s{padding:44px 0 0} .s>.w>h2,.band h2{font-size:clamp(1.7rem,4.4vw,2.3rem);margin-bottom:8px} .s .lead{color:var(--mut);max-width:62ch}
+.bdg{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:3px 10px 3px 7px;font-size:.8rem;font-weight:700;line-height:1.25;letter-spacing:0} .bdg svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.b-a{background:#e4f5d3;color:#1f3d0c} .b-b{background:var(--soft);color:var(--soft-ink)} .b-c{background:var(--bg2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+:root[data-theme=dark] .b-a{background:#24401a;color:#d9f5bf}
+.key{list-style:none;display:grid;gap:10px;margin:18px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:24px} .key li{display:grid;gap:4px;align-content:start;justify-items:start}
+.grid{margin:12px 0 0} .mv1 span{padding:10px 14px 4px} .mv1 .bdg{margin:4px 12px 14px;align-self:flex-start} .mv1 .bdg svg{margin:0} .mv1 small{padding:0 14px;color:var(--mut);font-weight:600;font-size:.86rem}
+.grp{font-size:1.15rem;color:var(--ink);margin-top:30px;scroll-margin-top:16px}
+.cards{display:grid;gap:14px;margin-top:20px} .card{border:1px solid var(--line);border-radius:24px;background:var(--card);padding:18px 20px 20px} .card h3{font-size:1.2rem;margin-bottom:8px} .card p{margin-top:10px} .card ul{padding-left:20px;display:grid;gap:7px;margin-top:10px}
+
+
+
+
+.btns{display:grid;gap:10px} a.go,a.btn2{text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center} a.btn2{color:var(--ink)}
+.urgent{background:#fde6ec;color:#5a0f22;border-color:transparent} .urgent a{color:#5a0f22} :root[data-theme=dark] .urgent{background:#3a1d29;color:#ffd7e0} :root[data-theme=dark] .urgent a{color:#ffd7e0}
+details.why{margin-top:28px;border:1px solid var(--line);border-radius:24px;padding:6px 20px} details.why summary{font-size:1.1rem} .why dl{margin:0 0 12px} .why dt{font-weight:700;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px} .why dd{margin:5px 0 0}
+.refs{list-style:none;padding:0;margin:12px 0 0;font-size:.94rem} .refs li{padding-left:1.8em;text-indent:-1.8em;margin:0 0 12px;overflow-wrap:anywhere;scroll-margin-top:16px} .refs li:target{background:var(--soft);color:var(--soft-ink);border-radius:8px} .refs li:target a{color:inherit} .s h3.rh{margin-top:26px;font-size:1.1rem}
+.promo{border:1px solid var(--line);border-radius:22px;padding:14px 16px;text-align:left;background:var(--bg2)} .promo a{display:inline-flex;align-items:center;min-height:44px;font-weight:700} .end{overflow:auto}
+
+@media (max-height:700px) and (max-width:899px){.hero h1{font-size:1.65rem} .hero .map{min-height:200px}}
+@media (min-width:700px){.key{grid-template-columns:repeat(3,1fr);gap:22px} .cards{grid-template-columns:1fr 1fr} .btns{grid-template-columns:1fr 1fr} .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.hero{display:grid;grid-template:1fr auto auto auto auto auto 1fr/1.2fr 1fr;column-gap:56px;min-height:min(calc(100dvh - 60px),760px);padding-bottom:0} .hero .map{grid-area:1/1/8/2;margin:0;min-height:520px;border-radius:36px;background:var(--bg2)} .hero h1{grid-area:2/2;text-align:left;font-size:clamp(2.5rem,4vw,3.3rem);margin:0 0 14px} .hero .lead{grid-area:3/2;text-align:left;font-size:1.15rem;text-wrap:balance} .hero .go{grid-area:4/2;margin-top:26px} .under{grid-area:5/2} .fine{grid-area:6/2;text-align:left;padding-left:6px} section.s{padding-top:72px} .grid{grid-template-columns:repeat(4,minmax(0,1fr))} .grid.six{grid-template-columns:repeat(6,minmax(0,1fr))} .cards.three{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1040px) and (min-width:900px){.grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-height:480px) and (min-width:560px) and (max-width:899px){.hero{display:grid;grid-template:1fr auto auto auto auto auto 1fr/1fr 1fr;column-gap:24px;min-height:calc(100dvh - 56px);padding-bottom:0} .hero .map{grid-area:1/1/8/2;margin:0;min-height:0} .hero h1{grid-area:2/2;font-size:1.5rem} .hero .lead{grid-area:3/2} .hero .go{grid-area:4/2;margin-top:10px;min-height:56px} .under{grid-area:5/2;font-size:.92rem} .fine{grid-area:6/2}}
+.mv1,.spot,.go,.btn2{touch-action:manipulation}
+    /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
+    .sn-skip{position:absolute;left:12px;top:-80px;z-index:1000;min-height:44px;box-sizing:border-box;padding:12px 16px;border-radius:999px;background:#fff;color:#111;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);text-decoration:none}
+    .sn-skip:focus{position:static;display:inline-block;margin:8px 16px}
+    #main:focus{outline:none}
+    main p a:not([class]){text-decoration:underline}
+    .sn-crumb ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:14px;font-weight:700}
+    .sn-crumb a{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:inherit;text-decoration:none}
+    .sn-crumb a:hover{text-decoration:underline}
+    .sn-crumb [aria-current]{opacity:.85}
+    .sn-foot{margin:18px auto 0;padding:12px 0 0;border-top:1px solid rgba(128,128,128,.35);font-size:14px;max-width:100%}
+    .sn-foot ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px}
+    .sn-foot li a,.sn-foot li button{display:flex;align-items:center;min-height:44px;width:100%;padding:0 4px;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .sn-foot .sn-wide{grid-column:1/-1}
+    .sn-foot .sn-legal{margin:8px 4px 0;font-size:13px}
+    .sn-choices{margin:6px 0 4px;padding:14px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(128,128,128,.45);border-radius:14px;text-align:left}
+    .sn-choices[hidden]{display:none}
+    .sn-choices h3{margin:0;font-size:17px}
+    .sn-choices p{margin:0;font-size:14px;line-height:1.5}
+    .sn-choices a{color:inherit;text-decoration:underline}
+    .sn-switch{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;width:100%;padding:8px 12px;border:1px solid rgba(128,128,128,.45);border-radius:12px;background:none;color:inherit;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+    .sn-switch .sn-knob{width:46px;height:28px;flex:none;border-radius:999px;background:#6b6b6b;position:relative}
+    .sn-switch .sn-knob::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .15s}
+    .sn-switch[aria-checked="true"] .sn-knob{background:#17803a}
+    .sn-switch[aria-checked="true"] .sn-knob::after{left:21px}
+    .sn-foot a:focus-visible,.sn-foot button:focus-visible,.sn-crumb a:focus-visible,.sn-skip:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+    @media (max-width:340px){.sn-foot ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.sn-head{max-width:1120px;margin:0 auto;padding:4px 20px 0}.sn-pagefoot{max-width:1120px;margin:56px auto 0;padding:0 20px 40px}.sn-pagefoot p a{display:inline-flex;align-items:center;min-height:32px}
+/* Cards that start a move carry a play mark. The others are for looking at, so they stay flat. */
+.mv1 .run{display:flex;align-items:center;gap:8px;padding:2px 14px 14px;color:var(--act);font-weight:700;font-size:.92rem} .mv1 .run svg{width:15px;height:15px;fill:currentColor;flex:none} div.mv1:hover{border-color:var(--line);transform:none} .mv1 .inapp{padding:2px 14px 14px;color:var(--mut);font-weight:600;font-size:.92rem} .mv1 small{padding:0 14px 4px;font-size:.92rem;line-height:1.3}
+.mv1 span:not(.run):not(.inapp){padding-bottom:4px} .mv1{height:100%} .mv1 .run,.mv1 .inapp{margin-top:auto}
+/* ---- Breathing pictures and session, from the Hold and Recover app ---- */
+/* ---- Pictures ---- */
+
+.sq rect{fill:var(--card);stroke:color-mix(in srgb,var(--act) 38%,var(--line));stroke-width:.07} .sq text{fill:var(--mut);font-weight:700;text-anchor:middle;dominant-baseline:central} .sq.on rect{fill:color-mix(in srgb,var(--fa) 34%,var(--card))} .sq.on text{fill:var(--ink)} .live .sq{cursor:pointer} .sq:focus-visible{outline:none} .sq:focus-visible rect{stroke:var(--act);stroke-width:.3}
+.arc{fill:none;stroke:color-mix(in srgb,var(--act) 34%,var(--line));stroke-width:.26;stroke-linecap:round} .arcd{fill:none;stroke:var(--act);stroke-width:.42;stroke-linecap:round} .hm{fill:var(--card);stroke:var(--act);stroke-width:.13} .bead{fill:var(--act);stroke:var(--card);stroke-width:.18} .mid{fill:var(--warm)}
+.seg{fill:none;stroke-width:26} .seg.a{stroke:color-mix(in srgb,var(--fa) 70%,var(--card))} .seg.b{stroke:var(--act)} .seg.d{stroke:var(--warm)} .seg.c{stroke:color-mix(in srgb,var(--fb) 55%,var(--card))} .big{fill:var(--ink);font-weight:800;font-size:34px;text-anchor:middle} .lb{fill:var(--mut);font-weight:700;font-size:14.5px;text-anchor:middle}
+.halo{fill:var(--fa);transform-origin:200px 200px;transition:fill .5s} .h1{opacity:.2} .h2{opacity:.3} .h3{opacity:.5} .core{fill:var(--act)} .cd{fill:none;stroke:var(--act);stroke-width:9;stroke-linecap:round} .ct{fill:none;stroke:var(--track);stroke-width:9}
+.warm .halo{fill:var(--warm)} .warm .cd{stroke:var(--warm)} :root[data-theme=dark] .h1{opacity:.14} :root[data-theme=dark] .h2{opacity:.22} :root[data-theme=dark] .h3{opacity:.36}
+.nt{fill:var(--on);font-weight:800;font-size:62px;text-anchor:middle;dominant-baseline:central;font-variant-numeric:tabular-nums;letter-spacing:-.03em} .nt.wide{font-size:52px} .ns{fill:var(--on);font-weight:700;font-size:18px;text-anchor:middle}
+
+/* ---- The practice ---- */
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink)} #ses{width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden} #ses::backdrop{background:var(--bg)} html:has(dialog[open]){overflow:hidden}
+.ses{height:100%;max-width:560px;margin:0 auto;padding:calc(6px + env(safe-area-inset-top)) 20px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.sh{display:flex;align-items:center} .sh .ic{margin-left:-11px} .sh .vb{margin-right:-11px} .bars{display:flex;gap:4px;flex:1;min-width:0;margin:0 10px} .bars i{flex:1;height:5px;border-radius:5px;background:var(--track);overflow:hidden} .bars b{display:block;height:100%;width:0;background:var(--act);border-radius:5px}
+.stage{flex:1;min-height:0;margin:0 -20px;position:relative;overflow:hidden;width:calc(100% + 40px)} .stage svg{position:absolute;inset:0;width:100%;height:100%;font-family:var(--sans)}
+.num{font-weight:800;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.03em} .stage .num{text-align:center;font-size:clamp(2.6rem,12vw,3.6rem);pointer-events:none}
+.stage.vor{display:flex;flex-direction:column;justify-content:center;padding:0 14px;gap:14px} .vor svg{position:static;flex:0 1 auto;height:auto;max-height:70%;aspect-ratio:21.6/13.6}
+.txt{text-align:center;min-height:8.4em;display:flex;flex-direction:column;gap:6px} .rd{font-size:1.05rem;color:var(--mut);font-weight:700} .ph{font-size:clamp(1.9rem,8.6vw,2.5rem)} .cue{font-size:1.12rem;line-height:1.35;color:var(--ink);text-wrap:balance}
+.ctl{display:flex;align-items:center;justify-content:center;gap:12px} .pz{width:72px;height:72px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;flex:none} .pz svg{width:30px;height:30px;fill:currentColor} .ctl .act{flex:1;min-width:0;min-height:72px;border-radius:999px;font-weight:700;font-size:1.12rem;background:var(--bg2);padding:8px 14px;line-height:1.2} .ctl .act.now{background:linear-gradient(135deg,var(--act2),var(--act));color:var(--on)} .pz:hover,.act:hover{filter:brightness(1.04)}
+.dz{align-self:center;min-height:46px;margin-top:8px;padding:0 18px;font-weight:700;color:var(--mut);text-decoration:underline;text-underline-offset:3px}
+.end{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;text-align:center} .end h2{font-size:clamp(2rem,9vw,2.6rem)} .holds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:8px 0 12px} .holds li{background:var(--bg2);border-radius:20px;padding:12px 18px;font-weight:800;font-size:1.35rem;font-variant-numeric:tabular-nums} .holds small{display:block;font-size:.88rem;font-weight:600;color:var(--mut)}
+
+/* ---- Sheets ---- */
+.sheet{width:min(560px,100vw);max-width:none;max-height:88dvh;margin:auto auto 0;border-radius:28px 28px 0 0;overflow:auto;padding:24px 22px calc(24px + env(safe-area-inset-bottom))} .sheet::backdrop{background:rgba(12,32,42,.5)} .sheet h2{font-size:1.6rem} .stk>*+*{margin-top:14px} .sheet h3{font-size:1.05rem;margin-top:24px} .sheet ul{padding-left:20px;display:grid;gap:7px} .stack{display:grid;gap:10px}
+.now2{background:var(--soft);color:var(--soft-ink);border-radius:18px;padding:16px 18px;display:grid;gap:8px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;font-weight:700;cursor:pointer} .sw input{position:absolute;opacity:0} .sw i{width:54px;height:32px;flex:none;border-radius:32px;background:#7a8894;position:relative;transition:background .15s} .sw i::after{content:"";position:absolute;left:4px;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s} .sw input:checked+i{background:var(--act)} .sw input:checked+i::after{transform:translateX(22px);background:var(--on)} .sw input:focus-visible+i{outline:3px solid var(--act);outline-offset:3px}
+details summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer} details>*+*{margin-top:12px} details>summary::after{content:"";width:9px;height:9px;flex:none;margin:-4px 6px 0 auto;border:solid var(--mut);border-width:0 2.4px 2.4px 0;transform:rotate(45deg)} details[open]>summary::after{transform:rotate(225deg);margin-top:6px} .two2{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+@media (max-height:700px){.txt{min-height:7.4em} .ph{font-size:1.8rem} .cue{font-size:1.02rem} .pz{width:62px;height:62px} .ctl .act{min-height:62px} .dz{margin-top:4px}}
+@media (min-width:900px){.ses{max-width:1080px;display:grid;grid-template:auto 1fr auto auto auto 1fr/1.25fr 1fr;column-gap:56px} .sh{grid-area:1/1/2/3} .stage{grid-area:2/1/7/2;margin:10px 0 20px;width:auto;border-radius:36px;background:var(--bg2)} .stage .num{font-size:4.6rem} .txt{grid-area:3/2;text-align:left;min-height:10em} .ph{font-size:3.1rem} .cue{font-size:1.25rem} .ctl{grid-area:4/2;margin-top:10px} .dz{grid-area:5/2;justify-self:start;margin-left:-18px} .end{grid-area:2/1/7/3;width:100%;max-width:460px;margin:auto} .sheet{margin:auto;border-radius:28px}}
+@media (max-height:480px) and (min-width:560px) and (max-width:899px){.ses{max-width:none;display:grid;grid-template:auto 1fr auto auto/1fr 1fr;column-gap:24px} .sh{grid-area:1/1/2/3} .stage{grid-area:2/1/5/2;margin:0;width:auto} .stage .num{font-size:2.6rem} .txt{grid-area:2/2;min-height:0;justify-content:center} .ph{font-size:1.6rem} .ctl{grid-area:3/2} .pz{width:56px;height:56px} .ctl .act{min-height:56px} .dz{grid-area:4/2;justify-self:center;margin-top:0} .end{grid-area:2/1/5/3;gap:8px;overflow:auto;justify-content:flex-start} .end h2{font-size:1.5rem} .end .go,.end .btn2{min-height:46px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* ---- This page's own parts ---- */
+.map{position:relative;flex:1;min-height:230px;margin:6px -20px 10px;overflow:hidden} .map svg{position:absolute;inset:0;width:100%;height:100%} .map .cd,.map .ct{visibility:hidden}
+.under>*{white-space:nowrap} @media (max-width:374px){.under>*{font-size:.95rem;padding:0 2px}}
+.mv1 i{aspect-ratio:1.25;padding:10px;font-style:normal} .mv1 i svg{display:block;width:100%;height:100%;font-family:var(--sans)}
+.grid.trio{grid-template-columns:minmax(0,1fr)} .grid.trio .mv1{display:grid;grid-template-columns:148px 1fr;grid-template-rows:auto auto 1fr;column-gap:4px;align-items:start} .grid.trio .mv1 i{grid-row:1/4;aspect-ratio:auto;height:100%;min-height:132px} .grid.trio .mv1 .run{margin-top:0;align-self:end}
+@media (min-width:700px){.grid.trio{grid-template-columns:repeat(3,minmax(0,1fr))} .grid.trio .mv1{display:flex;align-items:stretch} .grid.trio .mv1 i{height:auto;min-height:0;aspect-ratio:1.4;padding:18px} .grid.trio .mv1 .run{margin-top:auto;align-self:auto} .key.two{grid-template-columns:repeat(2,minmax(0,1fr))} .set ul.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){.hero .map{overflow:hidden} .hero .map svg{inset:8%;width:84%;height:84%}}
+@media (max-height:700px) and (max-width:899px){.hero .map{min-height:190px}}
+[hidden]{display:none!important}
+</style>
+<script>/* The color and light or dark choice from the homepage (key candy.theme.v1), read only. */(function(){var r=document.documentElement,t={},F={aqua:['#6fd3ee','#1aa3c7','#dff3fa','#0a5f78'],tangerine:['#ffc27a','#ff9a2e','#ffefdc','#9a4a00'],grape:['#c3a4ea','#8b5cc4','#efe6fa','#4d2a80'],lime:['#b5e58a','#7cc242','#eaf7dc','#2f6b0f'],strawberry:['#f7a0b3','#e44a6c','#fde6ec','#8f1d36'],blueberry:['#94b8f5','#3f7be0','#e3ecfc','#1d4590'],black:['#5c5c66','#2b2b31','#ececef','#18181b'],slate:['#a3b1bf','#5f6f80','#e8edf2','#2f3b48'],matrix:['#4dff88','#00c853','#0b2414','#4dff88']};try{t=JSON.parse(localStorage.getItem('candy.theme.v1')||'{}')||{}}catch(e){}var k=Object.prototype.hasOwnProperty.call(F,t.flavor)?t.flavor:'aqua';r.dataset.flavor=k;['--fa','--fb','--fsoft','--fdeep'].forEach(function(v,i){r.style.setProperty(v,F[k][i])});if(k==='matrix')r.dataset.theme='dark';else if(t.mode==='dark'||t.mode==='light')r.dataset.theme=t.mode;else if(!r.dataset.theme)r.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sn-head"><div data-site-crumb></div></header>
+<main id="main" tabindex="-1">
+<div class="w hero">
+ <h1>Breathe, hold and recover in five minutes</h1>
+ <p class="lead">An example breathing session. A circle shows each breath, and a voice tells you when to breathe in, hold and let go.</p>
+ <div class="map" id="map"></div>
+ <button class="go" id="go" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg><span>Start<small>Example 5 minute session</small></span></button>
+ <div class="under"><button type="button" id="snd" aria-haspopup="dialog"></button><a href="#safety">Is it right for you?</a></div>
+ <p class="fine">Seated or lying down. Never in water or driving. Not medical advice.</p>
+ <noscript><p class="fine">The session needs JavaScript. The steps, safety notes and sources are listed below.</p></noscript>
+</div>
+
+<section class="s first" aria-labelledby="h-seq"><div class="w">
+ <h2 id="h-seq">What’s in the example 5 minute session</h2>
+ <p class="lead">Three cycles of 4-7-8, one Spiral, and one round of Timed Holds with a 30 second hold. Tap any of them to do just that one for five minutes.</p>
+ <div class="grid trio"><button type="button" class="mv1" data-run="calm"><i data-pic="calm"></i><span>4-7-8 Breath</span><small>In for 4, hold for 7, out for 8</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button><button type="button" class="mv1" data-run="spiral"><i data-pic="spiral"></i><span>Spiral Breath</span><small>Even breaths that get shorter, then a rest</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button><button type="button" class="mv1" data-run="holds"><i data-pic="holds"></i><span>Timed Holds</span><small>Thirty deep breaths, a hold, then a recovery breath</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button></div>
+</div></section>
+
+<section class="s" aria-labelledby="h-res"><div class="w">
+ <h2 id="h-res">What the research says</h2>
+ <p class="lead">These studies tested breathing practices like these in other people. Nobody has studied this session or the app.</p>
+ <div class="cards three">
+  <div class="card"><h3>Timed Holds</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>A trial compared fast breathing and holds with plain paced breathing. Stress went down in both groups, with no clear difference between them (<a href="#r-fincham2024">Fincham et al., 2024</a>). A review rated the studies of this style as very low quality (<a href="#r-almahayni2024">Almahayni &amp; Hammond, 2024</a>).</p></div>
+  <div class="card"><h3>4-7-8 Breath</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>In a study of 43 young adults, heart rate and the top blood pressure number were lower right after a session. It was small, and nobody was compared with a group that skipped the breathing (<a href="#r-vierra2022">Vierra et al., 2022</a>). The steps here follow <a href="#r-cleveland2022">Cleveland Clinic (2022)</a>, which suggests four cycles.</p></div>
+  <div class="card"><h3>Spiral Breath</h3><b class="bdg b-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H11l-4 4v-4H5z"/></svg>Feedback only</b><p>Its counts run down the Fibonacci numbers: 13, 8, 5, 3, 2, 1. It’s here because people like how it feels. If you feel calmer afterward, that’s your own feedback.</p></div>
+ </div>
+ <ul class="key two">
+  <li><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><span>Studies are small, or disagree, or tested something close to it.</span></li>
+  <li><b class="bdg b-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H11l-4 4v-4H5z"/></svg>Feedback only</b><span>No study of it. Any benefit is what people say they feel.</span></li>
+ </ul>
+</div></section>
+
+<section class="s" id="safety" aria-labelledby="h-safe"><div class="w">
+ <h2 id="h-safe">Is it right for you?</h2>
+ <p class="lead">This is a timer and a guide for a breathing break. It doesn’t diagnose or treat anything, and no doctor has reviewed it.</p>
+ <div class="cards">
+  <div class="card urgent"><h3>Get emergency care right away (911 in the US)</h3><ul>
+   <li>Chest pain or pressure that lasts more than a few minutes, or trouble breathing that doesn’t settle (<a href="#r-aha">American Heart Association, n.d.</a>)</li>
+   <li>Someone passes out and doesn’t respond (<a href="#r-aha">American Heart Association, n.d.</a>)</li></ul></div>
+  <div class="card"><h3>Skip the holds</h3><ul>
+   <li>If you’re pregnant, or have had seizures, fainting, a stroke or an aneurysm (<a href="#r-fincham2023">Fincham et al., 2023</a>, <a href="#r-whm">Wim Hof Method, n.d.</a>)</li>
+   <li>The first time you press Start, you can choose a session without them. It has 4-7-8 and the Spiral.</li></ul></div>
+  <div class="card"><h3>Ask your doctor before you start</h3><ul>
+   <li>If you have heart, blood pressure or lung trouble, panic attacks, a history of psychosis, or another medical condition (<a href="#r-fincham2023">Fincham et al., 2023</a>)</li></ul></div>
+  <div class="card"><h3>While you’re doing it</h3><ul>
+   <li>Sit back or lie down, somewhere soft, with nothing hard to fall on.</li>
+   <li>Never do this in or near water. People have drowned after fast breathing and long breath holds (<a href="#r-boyd2015">Boyd et al., 2015</a>). Never do it while driving or standing.</li>
+   <li>Breathe in as soon as you need to. The time on screen is never a goal.</li>
+   <li>Light-headed or tingling? Stop, and breathe normally.</li></ul></div>
+ </div>
+</div></section>
+
+<nav class="set" aria-labelledby="h-set"><div class="w"><p id="h-set">Tight from sitting? <b>Follow another 5 minute example</b></p><ul class="four"><li><a href="https://michaelnocito.github.io/desk-tension-relief/"><small>Desk Tension Relief</small>Head, Neck and Shoulders</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/low-back-hips/"><small>Desk Tension Relief</small>Low Back and Hips</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/wrists-forearms/"><small>Desk Tension Relief</small>Wrists and Forearms</a></li><li><a href="https://michaelnocito.github.io/tai-chi-qigong/"><small>Standing practice</small>Tai Chi and Qigong</a></li></ul><p style="margin-top:18px">Somewhere else feels tight? <b>Wellness for Tech</b></p><ul><li><a href="https://michaelnocito.github.io/wellness/"><small>All 76 exercises</small>Find it by body part</a></li></ul></div></nav>
+
+<section class="s" id="sources" aria-labelledby="h-src"><div class="w">
+ <h2 id="h-src">References</h2>
+ <p class="lead">Every source here was opened in December 2026 and checked against what this page says. None of these organizations or authors made, reviewed or endorsed this page or the app.</p>
+ <ul class="refs">
+  <li id="r-almahayni2024">Almahayni, O., &amp; Hammond, L. (2024). Does the Wim Hof Method have a beneficial impact on physiological and psychological outcomes in healthy and non-healthy participants? A systematic review. <em>PLOS ONE</em>, <em>19</em>(3), Article e0286933. <a href="https://doi.org/10.1371/journal.pone.0286933">https://doi.org/10.1371/journal.pone.0286933</a></li>
+  <li id="r-aha">American Heart Association. (n.d.). <em>Heart attack, stroke and cardiac arrest symptoms</em>. Retrieved December 29, 2026, from <a href="https://www.heart.org/en/about-us/heart-attack-and-stroke-symptoms">https://www.heart.org/en/about-us/heart-attack-and-stroke-symptoms</a></li>
+  <li id="r-boyd2015">Boyd, C., Levy, A., McProud, T., Huang, L., Raneses, E., &amp; Olson, C. (2015). Fatal and nonfatal drowning outcomes related to dangerous underwater breath-holding behaviors: New York State, 1988–2011. <em>Morbidity and Mortality Weekly Report</em>, <em>64</em>(19), 518. <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm">https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm</a></li>
+  <li id="r-cleveland2022">Cleveland Clinic. (2022, September 6). <em>How to do the 4-7-8 breathing exercise</em>. <a href="https://health.clevelandclinic.org/4-7-8-breathing">https://health.clevelandclinic.org/4-7-8-breathing</a></li>
+  <li id="r-fincham2024">Fincham, G. W., Epel, E., Colasanti, A., Strauss, C., &amp; Cavanagh, K. (2024). Effects of brief remote high ventilation breathwork with retention on mental health and wellbeing: A randomised placebo-controlled trial. <em>Scientific Reports</em>, <em>14</em>, Article 16893. <a href="https://doi.org/10.1038/s41598-024-64254-7">https://doi.org/10.1038/s41598-024-64254-7</a></li>
+  <li id="r-fincham2023">Fincham, G. W., Kartar, A., Uthaug, M. V., Anderson, B., Hall, L., Nagai, Y., Critchley, H., &amp; Colasanti, A. (2023). High ventilation breathwork practices: An overview of their effects, mechanisms, and considerations for clinical applications. <em>Neuroscience &amp; Biobehavioral Reviews</em>, <em>155</em>, Article 105453. <a href="https://doi.org/10.1016/j.neubiorev.2023.105453">https://doi.org/10.1016/j.neubiorev.2023.105453</a></li>
+  <li id="r-vierra2022">Vierra, J., Boonla, O., &amp; Prasertsri, P. (2022). Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults. <em>Physiological Reports</em>, <em>10</em>(13), Article e15389. <a href="https://doi.org/10.14814/phy2.15389">https://doi.org/10.14814/phy2.15389</a></li>
+  <li id="r-whm">Wim Hof Method. (n.d.). <em>Safety warnings</em>. Retrieved December 29, 2026, from <a href="https://wimhofmethod.com/safety-warnings">https://wimhofmethod.com/safety-warnings</a></li>
+ </ul>
+</div></section>
+</main>
+<footer class="sn-pagefoot"><p class="sm mut">Content design by Michael Nocito · Drafted with Claude (AI) · <a href="https://michaelnocito.github.io/analyst-prep-kit/how-this-is-made.html">How this is made</a> · <a href="https://michaelnocito.github.io/analyst-prep-kit/contact.html">Report an error</a></p><div data-site-nav></div></footer>
+<dialog id="ses" aria-label="Breathing session"><div class="ses" id="sesIn"></div></dialog>
+<dialog class="sheet" id="sheet" aria-labelledby="sheetH"><div id="sheetIn"></div></dialog>
+<div class="sr" id="live" aria-live="polite"></div>
+<script>
+'use strict';
+{
+/* ---------- The practices ----------
+   Each practice is a plain list of steps. One step: a = in, out or hold; t = seconds; r = round; k = what kind of step;
+   say and few = the line in the Full and Short voice; ev = lines later in the step, as [second, full, short].
+   Lines are short enough to finish before the next one starts, so the breath keeps its own time (tests/plan.cjs checks this). */
+const NUM=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen'],numW=n=>NUM[n]||String(n);
+const HOLDS={short:[15,30,45],medium:[30,60,60],full:[60,90,90]},PACES={quick:[1.8,1.5,'Quick'],easy:[2.5,2.5,'Easy'],slow:[4,4,'Slow']};
+/* Adaptive holds, the same rule as Inner Lab: finish a hold and the next one is STEP seconds longer, with no upper limit. Breathe in early and the next one is STEP shorter, never under LEAST. */
+const STEP=10,LEAST=10,STARTS=[10,20,30,40,50,60,70,80,90,100,110,120,150,180,240,300];
+/* def = how many cycles or rounds at first, max = the most that can be saved. The picker stops at about an hour. */
+const BUILT=['calm','spiral','holds'],MODES={
+ calm:{n:'4-7-8',h:'4-7-8 Breath',u:'Cycle',sub:'In for 4, hold for 7, out for 8.',def:4,max:189},
+ spiral:{n:'Spiral',h:'Spiral Breath',u:'Cycle',sub:'Even breaths that shorten toward the middle, then a 15 second rest.',def:3,max:46},
+ holds:{n:'Holds',h:'Timed Holds',u:'Round',sub:'Thirty deep breaths, a timed hold, then a recovery breath.',def:3,max:30},
+ mine:{n:'Mine',h:'',u:'Cycle',sub:'',def:10,max:900}};
+const okN=(m,a)=>{const n=Math.round(Number(a));return n>=1&&n<=MODES[m].max?n:MODES[m].def};
+const LENGTHS=[['short','Short','15 to 45'],['medium','Medium','30 to 60'],['full','Long','60 to 90'],['adapt','Adaptive','adjusts']];
+/* What the picked hold length means, in a sentence right under the buttons. */
+const ADAPTS='Finish a hold and the next one is 10 seconds longer. Breathe in early and it\u2019s 10 seconds shorter.';
+const holdText=hl=>{if(hl==='adapt')return'Holds adjust to you. '+ADAPTS;const h=HOLDS[hl];return`Round 1 is a ${h[0]} second hold, ${h[1]===h[2]?`then ${h[1]} seconds each round after`:`round 2 is ${h[1]}, then ${h[2]} each round after`}.`};
+const SPIRAL=[13,8,5,3,2,1];
+/* What a practice is made of. o = {hl: hold length for Holds, start: first adaptive hold, mine: a practice of your own}. */
+const spec=(m,o={})=>m==='mine'?o.mine:m==='holds'?{shape:'hold',breath_count:30,pace:'quick',recovery:15,adaptive:o.hl==='adapt',first_hold:o.hl==='adapt'?o.start||30:HOLDS[o.hl||'full'][0],lens:HOLDS[o.hl||'full']}:{shape:'flow',in:4,hold:7,out:8,rest:0};
+const adapts=(m,o)=>{if(m==='spiral')return false;const s=spec(m,o);return s.shape==='hold'&&!!s.adaptive};
+const unit=(m,o)=>m==='mine'?(o.mine.shape==='hold'?'Round':'Cycle'):MODES[m].u;
+const holdAt=(s,r)=>s.adaptive?s.first_hold+STEP*(r-1):s.lens?s.lens[Math.min(r,s.lens.length)-1]:s.first_hold;
+const spoken=h=>{const m=Math.floor(h/60),s=h%60;return h<=90?`${h} seconds`:`${m} minute${m>1?'s':''}${s?` ${s}`:''}`};
+const holdEv=(r,h)=>{const ev=[];if(h>=30)ev.push([5,r===1?'Rest here. Breathe in early if you need to.':'Rest here.','']);if(h>=60)ev.push([h/2,'Halfway.','']);if(h>=30)ev.push([h-10,'Ten seconds.','']);return ev};
+/* After a recovery breath, an adaptive practice says how long the next hold is. */
+function link(L){const E=L.filter(p=>p.k==='empty');L.filter(p=>p.k==='full').forEach((p,i)=>{p.next=E[i+1]?E[i+1].t:0;p.ev=[];if(p.next)p.ev.push([p.t<10?1.5:3,`Next hold, ${spoken(p.next)}.`,`Next, ${p.next}.`]);if(p.t>=15)p.ev.push([p.t-5,'Five seconds.',''])});return L}
+/* Round r's hold just ended: set the holds after it. */
+function follow(L,r,early){const E=L.filter(p=>p.k==='empty');let h=early?Math.max(LEAST,E[r-1].t-STEP):E[r-1].t+STEP;for(let i=r;i<E.length;i++,h+=STEP){E[i].t=h;E[i].ev=holdEv(i+1,h)}return link(L)}
+/* From cycle four of a long practice, the Full voice says only the short words. */
+function plan(m,n,o){const L=[],add=x=>L.push(x),s=m==='spiral'?null:spec(m,o);n=Math.max(1,Math.min(MODES[m].max,+n||1));
+ if(m==='spiral')for(let r=1;r<=n;r++){SPIRAL.forEach((n,q)=>{const w=n>2?`, ${numW(n)}`:'';
+   add({a:'in',t:n,r,k:'slow',q,say:n>2?`${r>1&&!q?'Again. ':''}In${w}.`:'',few:n>2?'In.':'',l0:.1,l1:1});add({a:'out',t:n,r,k:'slow',q,say:n>2?`Out${w}.`:'',few:n>2?'Out.':'',l0:1,l1:.1})});
+  add({a:'hold',t:15,r,k:'rest',say:'Rest in the middle.',few:'Rest.',l0:.1,l1:.1})}
+ else if(s.shape==='hold'){const B=s.breath_count,[ti,to]=PACES[s.pace];for(let r=1;r<=n;r++){const h=holdAt(s,r);
+  for(let b=1;b<=B;b++){
+   const say=b===1?(r>1?`Round ${numW(r)}. Breathe in.`:'Breathe in.'):b===B?'Last one.':b===B-4&&B>=15?'Five more.':b===10?'Ten.':b===20?'Twenty.':b===30?'Thirty.':'';
+   add({a:'in',t:ti,r,k:'breath',b,of:B,say,few:b===1?(r>1?`Round ${numW(r)}.`:'Breathe.'):'',l0:.1,l1:1});
+   add({a:'out',t:to,r,k:'breath',b,of:B,say:b===1&&r===1?'Let go.':b===B?'Let it go, and hold.':'',few:b===B?'Hold.':'',l0:1,l1:b===B?0:.1})}
+  add({a:'hold',t:h,r,k:'empty',ev:holdEv(r,h),l0:0,l1:0});
+  add({a:'in',t:3,r,k:'recover',say:'Breathe all the way in.',few:'Breathe in.',l0:0,l1:1});
+  add({a:'hold',t:s.recovery,r,k:'full',say:'And hold.',few:'Hold.',ev:s.recovery>=15?[[s.recovery-5,'Five seconds.','']]:[],l0:1,l1:1});
+  add({a:'out',t:3,r,k:'release',say:'Let it go.',few:'Let go.',l0:1,l1:.1})}
+  if(s.adaptive)link(L)}
+ else for(let r=1;r<=n;r++){add({a:'in',t:s.in,r,k:'slow',say:`In, ${numW(s.in)}.`,few:'In.',l0:0,l1:1});if(s.hold)add({a:'hold',t:s.hold,r,k:'mid',say:`Hold, ${numW(s.hold)}.`,few:'Hold.',l0:1,l1:1});add({a:'out',t:s.out,r,k:'slow',say:`Out, ${numW(s.out)}.`,few:'Out.',l0:1,l1:0});if(s.rest)add({a:'hold',t:s.rest,r,k:'gap',say:`Rest, ${numW(s.rest)}.`,few:'Rest.',l0:0,l1:0})}
+ L.forEach(p=>{if((p.k==='slow'||p.k==='mid'||p.k==='gap')&&p.r>3)p.say=p.few});return L}
+const total=L=>L.reduce((a,p)=>a+p.t,0),mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+/* The same total without building the list. */
+function secs(m,n,o){if(m==='spiral')return n*79;const s=spec(m,o);if(s.shape==='flow')return n*(s.in+s.hold+s.out+s.rest);let t=0;for(let r=1;r<=n;r++)t+=s.breath_count*(PACES[s.pace][0]+PACES[s.pace][1])+holdAt(s,r)+s.recovery+6;return t}
+/* The count that comes nearest to so many seconds. */
+const nearest=(m,o,t)=>{let n=1;while(n<MODES[m].max&&Math.abs(secs(m,n+1,o)-t)<=Math.abs(secs(m,n,o)-t))n++;return n};
+/* The lengths on offer: a few small counts, then the count nearest to each of these many minutes, up to an hour. */
+function lengths(m,o,cur){const most=nearest(m,o,3600),s=new Set([1,2,3,4,...(m==='calm'?[8]:[]),cur].filter(n=>n>=1&&n<=most));for(const min of[3,5,10,15,20,30,45,60])s.add(nearest(m,o,min*60));return[...s].sort((a,b)=>a-b).map(n=>[n,secs(m,n,o)])}
+const amountText=(m,n,o)=>`${n} ${unit(m,o).toLowerCase()}${n===1?'':'s'}`;
+const long=s=>s<300?mmss(s)+' min':Math.round(s/60)+' min';
+/* An adaptive practice gets shorter when a hold ends early, so its time is the most it takes. */
+const timeText=(m,n,o)=>{const t=long(secs(m,n,o));return`${adapts(m,o)?'Up to '+t:t} \u00b7 ${amountText(m,n,o)}`};
+const LEAD={holds:'Sit back, or lie down. Breathe in deep, then let it fall out.',spiral:'Sit back, or lie down. Breathe softly, through your nose.',calm:'Sit back, or lie down. In through your nose, out through your mouth.'},leadOf=(m,o)=>m==='mine'?LEAD[o.mine.shape==='hold'?'holds':'spiral']:LEAD[m];
+/* The words on screen for a step: a big line, and one short cue that stays put while the breaths go by. */
+function words(p,m){return{breath:[p.a==='in'?'Breathe in':'Let go','A deep breath in, then let it fall out.'],empty:['Hold, lungs empty','Stay soft. Breathe in as soon as you need to.'],recover:['Recovery breath','All the way in.'],full:['Hold it in',p.next?`Next hold: ${spoken(p.next)}.`:"Shoulders soft. Let go early if you'd like."],release:['Let it go','Slow and easy.'],rest:['Rest','Stay in the middle of the spiral.'],mid:['Hold','Soft jaw, soft shoulders.'],gap:['Rest','Lungs empty, shoulders soft.'],
+ slow:[p.a==='in'?'Breathe in':'Breathe out',m==='calm'?(p.a==='in'?'Quietly, through your nose.':'All of it, through your mouth.'):'Light and even, through your nose.']}[p.k]}
+/* The one button beside Pause: what it does now, or nothing. */
+const skipWord=p=>({breath:'Skip to the hold',empty:'Breathe in now',full:'Let it go now',rest:'Go on',mid:p.t>=10?'Let it go now':'',gap:p.t>=10?'Breathe in now':''})[p.k]||'';
+/* ---------- Pictures: all drawn from the same numbers the practice uses ---------- */
+const arcP=(cx,cy,r,a,b)=>{const p=t=>[(cx+r*Math.cos(t)).toFixed(1),(cy+r*Math.sin(t)).toFixed(1)],[x,y]=p(a),[u,v]=p(b);return`M${x} ${y}A${r} ${r} 0 ${b-a>Math.PI?1:0} 1 ${u} ${v}`};
+/* The spiral: six squares, and one curve that runs through them to the middle. x, y, size, curve center, start angle in quarter turns. */
+const SQ=[[0,0,13,13,13,2],[13,0,8,13,8,3],[16,8,5,16,8,0],[13,10,3,16,10,1],[13,8,2,15,10,2],[15,8,1,15,9,3]],MID=[15.5,9.5];
+const beadAt=(q,f)=>{const[, ,n,cx,cy,a]=SQ[q],t=(a+f)*Math.PI/2;return[cx+n*Math.cos(t),cy+n*Math.sin(t)]};
+const CURVE='M'+beadAt(0,0).map(v=>+v.toFixed(3)).join(' ')+SQ.map((s,q)=>{const[x,y]=beadAt(q,1);return`A${s[2]} ${s[2]} 0 0 1 ${+x.toFixed(3)} ${+y.toFixed(3)}`}).join('');
+function spiral(live){return`<svg viewBox="-.3 -.3 21.6 13.6" ${live?'class="live" role="group" aria-label="The spiral. Pick a square to go to it."':'role="img" aria-label="A spiral of squares: breaths of 13, 8, 5, 3, 2 and 1 seconds, then a rest in the middle."'}>${SQ.map(([x,y,n],q)=>`<g class="sq" data-q="${q}"${live?` role="button" tabindex="0" aria-label="Go to the ${n} second breath"`:''}><rect x="${x}" y="${y}" width="${n}" height="${n}"/><text x="${x+n/(n>1?2:3)}" y="${y+n/(n>1?2:1.6)}" font-size="${n>2?Math.min(2.6,n*.36):n*.5}">${n}</text></g>`).join('')}<path class="arc" d="${CURVE}" pointer-events="none"/><path class="arcd" d="${CURVE}" pathLength="32" stroke-dasharray="0 40" pointer-events="none"/>${SQ.map((s,q)=>{const[x,y]=beadAt(q,.5);return`<circle class="hm" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${(.14+s[2]*.02).toFixed(2)}" pointer-events="none"/>`}).join('')}<circle class="mid" cx="${MID[0]}" cy="${MID[1]}" r=".3" pointer-events="none"/><circle class="bead" cx="0" cy="13" r=".62" pointer-events="none"/></svg>`}
+/* One turn of the ring is one cycle, each part as long as it takes, with a least size so its label fits. parts: [seconds, class, big, small] */
+function ring(parts,label){const all=parts.reduce((a,p)=>a+p[0],0);parts=parts.map(([n,...x])=>[Math.max(n,all*.17),...x]);const N=parts.reduce((a,p)=>a+p[0],0),T=Math.PI*2/N,g=.07,o=-Math.PI/2;let at=0,s='',l='';
+ for(const[n,c,big,small]of parts){s+=`<path class="seg ${c}" d="${arcP(180,125,84,o+at*T+g,o+(at+n)*T-g)}"/>`;const t=o+(at+n/2)*T,c1=Math.cos(t),s1=Math.sin(t),x=(180+c1*150).toFixed(0),y=122+s1*126;l+=`<text class="big" x="${x}" y="${(y+4).toFixed(0)}">${big}</text><text class="lb" x="${x}" y="${(y+22).toFixed(0)}">${small}</text>`;at+=n}
+ return`<svg viewBox="0 -20 360 290" role="img" aria-label="${label}">${s}${l}<circle cx="180" cy="125" r="44" fill="var(--fa)" opacity=".28"/><circle cx="180" cy="125" r="28" fill="var(--fa)" opacity=".5"/></svg>`}
+function picOf(m,o){const s=spec(m,o);if(s.shape==='flow')return ring([['in','a','in'],['hold','b','hold'],['out','c','out'],['rest','d','rest']].filter(x=>s[x[0]]).map(([k,c,t])=>[s[k],c,s[k],t]),`One cycle: ${about(s)} seconds.`);
+ return ring([[s.breath_count*(PACES[s.pace][0]+PACES[s.pace][1]),'a',s.breath_count,'breaths'],[s.first_hold,'b',s.first_hold>90?mmss(s.first_hold):s.first_hold,s.adaptive?'first hold':'hold'],[s.recovery+6,'d',s.recovery,'recover']],`One round: ${s.breath_count} breaths, an empty hold of ${spoken(s.first_hold)} at first, then a recovery breath held for ${s.recovery} seconds.`)}
+const RC=2*Math.PI*188;
+const orb=()=>`<svg viewBox="0 0 400 400" aria-hidden="true"><circle class="halo h1" cx="200" cy="200" r="176"/><circle class="halo h2" cx="200" cy="200" r="146"/><circle class="halo h3" cx="200" cy="200" r="114"/><circle class="core" cx="200" cy="200" r="84"/><circle class="ct" cx="200" cy="200" r="188"/><circle class="cd" cx="200" cy="200" r="188" transform="rotate(-90 200 200)" stroke-dasharray="${RC}" stroke-dashoffset="${RC}"/><text class="nt" x="200" y="201"></text><text class="ns" x="200" y="238"></text></svg>`;
+/* The voice. One voice for every cue, and a picker. A line replaces the one before, or waits for it. The next step is held while a line is being said.
+   Order: the voice you picked, a natural woman's voice on this device, another natural voice, another plain one. Robotic voices speak only when picked.
+   With no voice, a chime marks each step. A voice that fails, such as a natural one with no internet, hands its line to the next. */
+function SiteSpeak(opt){
+  const SS = window.speechSynthesis, KEY = opt.key, LEVELS = opt.levels || {full:'Full', names:'Names', off:'Off'};
+  const NATURAL = [/Ava.*(Premium|Enhanced)/i, /(Zoe|Samantha|Allison|Susan|Joelle|Nicky|Noelle).*(Premium|Enhanced)/i, /(Aria|Jenny|Ava|Emma|Michelle).*Natural/i, /Samantha/i, /Google US English/i], ANY = /Premium|Enhanced|Natural/i;
+  const ROBOT = /^Microsoft (?!.*Natural)|eSpeak|^(Fred|Albert|Zarvox|Ralph|Junior|Kathy|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i, lost = new Set();
+  const PLACE = {US:'American',GB:'British',AU:'Australian',CA:'Canadian',IN:'Indian',IE:'Irish',NZ:'New Zealand',ZA:'South African'};
+  const GOOGLE = {'Google US English':['Google US','American'],'Google UK English Female':['Google UK','British, woman'],'Google UK English Male':['Google UK','British, man']};
+  let P = {level:'full', voice:''}, talking = null, n = 0, ac = null; const now = () => performance.now(), tell = () => { try { opt.onChange && opt.onChange(); } catch(e){} };
+  const load = () => { let o = null; try { o = opt.store ? opt.store.get() : JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){} if (o){ if (LEVELS[o.level]) P.level = o.level; if (typeof o.voice === 'string') P.voice = o.voice.slice(0,120); } };
+  load(); const save = () => { try { opt.store ? opt.store.set({...P}) : localStorage.setItem(KEY, JSON.stringify(P)); } catch(e){} };
+  const device = () => { try { return SS ? SS.getVoices().filter(x => /^en/i.test(x.lang)) : []; } catch(e){ return []; } };
+  const best = (v,r) => v.find(x => r.test(x.name) && /US/i.test(x.lang)) || v.find(x => r.test(x.name));
+  function use(pick = P.voice){ const v = device().filter(x => !lost.has(x.name));
+    if (pick){ const m = v.find(x => x.name === pick); if (m) return {dev:m}; }
+    for (const r of NATURAL){ const f = best(v,r); if (f) return {dev:f}; } const g = best(v,ANY); if (g) return {dev:g};
+    const ok = v.filter(x => !ROBOT.test(x.name)), o = ok.find(x => /US/i.test(x.lang)) || ok[0]; return o ? {dev:o} : null; }
+  if (SS && SS.addEventListener) SS.addEventListener('voiceschanged', tell);
+  function chime(){ try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); const t = ac.currentTime; [396,594].forEach((f,i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = f; o.connect(g).connect(ac.destination); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(i ? .03 : .09,t+.02); g.gain.exponentialRampToValueAtTime(.0001,t+1.5); o.start(t); o.stop(t+1.6); }); } catch(e){} }
+  /* Words a voice gets wrong, respelled for the ear only. The page keeps the right spelling. */
+  const ear = t => Object.entries(opt.say || {}).reduce((s,[a,b]) => s.replace(new RegExp('\\b'+a+'\\b','gi'),b), t), seconds = t => .5+t.length/13.2;
+  function stop(){ talking = null; try { SS && SS.cancel(); } catch(e){} }
+  function say(text, o = {}){ if (P.level === 'off' && !o.sample) return; const w = use(), t = ear(text); if (!w){ chime(); return; }
+    const me = {id:++n, until:now()+(seconds(t)*1.6+1.5)*1000}, end = () => { if (talking === me) talking = null; };
+    try { if (!o.after) SS.cancel(); const u = new SpeechSynthesisUtterance(t); u.voice = w.dev; u.lang = w.dev.lang || 'en-US'; u.rate = opt.rate || .9; u.pitch = .96; talking = me; me.u = u; u.onend = end; u.onerror = e => { const mine = talking === me; end(); if (mine && !/interrupted|canceled/.test(e.error || '')){ lost.add(w.dev.name); tell(); say(text,o); } }; SS.speak(u); } catch(e){ talking = null; } }
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';'), short = x => (GOOGLE[x.name] || [])[0] || x.name.replace(/^(Microsoft|Google)\s+/,'').replace(/\s+-\s+English.*$/,'').replace(/\s*Online\b/,'').replace(/\s*\((Natural|Enhanced|Premium)\)/,'').replace('Multilingual','').trim() || x.name;
+  const place = x => (GOOGLE[x.name] || [])[1] || PLACE[((/[-_]([A-Za-z]{2})\b/.exec(x.lang) || [])[1] || '').toUpperCase()] || 'English';
+  function list(){ const v = device(), nat = v.filter(x => !ROBOT.test(x.name)), rk = x => (NATURAL.some(r => r.test(x.name)) ? 0 : ANY.test(x.name) ? 1 : 2)+(/US/i.test(x.lang) ? 0 : 3), row = x => ({id:x.name, n:short(x), d:place(x)}); nat.sort((a,b) => rk(a)-rk(b)); const w = use(''), who = w ? short(w.dev) : '';
+    return {main:[{id:'', n:'Automatic', d:who ? 'Now '+who : 'Chime only'}, ...nat.slice(0,5).map(row)], more:[...nat.slice(5).map(row), ...v.filter(x => ROBOT.test(x.name)).map(x => ({...row(x), d:'Robotic'}))]}; }
+  function panel(el){ const {main,more} = list(), all = [...main,...more], cur = all.some(x => x.id === P.voice) ? P.voice : '', b = x => `<button type="button" role="radio" aria-checked="${x.id === cur}" tabindex="${x.id === cur ? 0 : -1}" data-vn="${esc(x.id)}"><b>${esc(x.n)}</b><small>${esc(x.d)}</small></button>`, open = el.querySelector('details') && el.querySelector('details').open;
+    el.classList.add('speak'); el.innerHTML = `<div class="speak-lv" role="radiogroup" aria-label="How much is said">${Object.keys(LEVELS).map(k => `<button type="button" role="radio" aria-checked="${P.level === k}" tabindex="${P.level === k ? 0 : -1}" data-lv="${k}">${esc(LEVELS[k])}</button>`).join('')}</div>${opt.help ? `<p>${esc(opt.help)}</p>` : ''}<p class="speak-h">Tap a voice to hear it</p><div role="radiogroup" aria-label="Voices"><div class="speak-g">${main.map(b).join('')}</div>${more.length ? `<details${open || more.some(x => x.id === cur) ? ' open' : ''}><summary>More voices (${more.length})</summary><div class="speak-g">${more.map(b).join('')}</div></details>` : ''}</div>`;
+    const pick = t => { const lv = t.dataset.lv; if (lv){ P.level = lv; if (lv === 'off') stop(); } else { P.voice = t.dataset.vn; lost.clear(); if (P.level === 'off') P.level = Object.keys(LEVELS)[0]; } save(); panel(el); el.querySelector((lv ? '[data-lv]' : '[data-vn]')+'[aria-checked=true]').focus(); if (!lv) say(opt.sample || 'This is how I sound.', {sample:true}); tell(); };
+    el.onclick = e => { const t = e.target.closest('[role=radio]'); if (t) pick(t); };
+    el.onkeydown = e => { const t = e.target.closest('[role=radio]'), d = {ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key]; if (!t || !d) return; e.preventDefault(); const a = [...t.closest('[role=radiogroup]').querySelectorAll('[role=radio]')].filter(x => x.offsetParent); pick(a[(a.indexOf(t)+d+a.length)%a.length]); }; }
+  const kind = () => use() ? 'voice' : 'chime';
+  return {say, stop, seconds, panel, kind, load, use, fresh:() => lost.clear(), busy:() => !!talking && now() < talking.until, level:() => P.level, label:() => P.level === 'off' ? LEVELS.off : kind() === 'chime' ? 'Chime' : LEVELS[P.level]};
+}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const I={x:'<path d="M6 6l12 12M18 6L6 18"/>',von:'<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',voff:'<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5"/>'},ic=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.4"/><rect x="13.5" y="5" width="4" height="14" rx="1.4"/></svg>';
+const RM=matchMedia('(prefers-reduced-motion:reduce)'),now=()=>performance.now();
+/* ---------- What each button runs ---------- [practice, cycles or rounds, which holds] */
+Object.assign(HOLDS,{one:[30],two:[20,40]});
+const RUNS={all:[['calm',3],['spiral',1],['holds',1,'one']],soft:[['calm',7],['spiral',2]],calm:[['calm',16]],spiral:[['spiral',4]],holds:[['holds',2,'two']]};
+const NEXT={spiral:['Next, the Spiral. Breaths that get shorter.','Next, the Spiral.'],holds:['Next, Timed Holds. Thirty deep breaths, then a hold.','Next, Timed Holds.']};
+/* One flat list of steps. Between two practices there are 9 seconds of normal breathing. */
+function steps(run){const L=[];RUNS[run].forEach(([m,n,h],i)=>{if(i)L.push({a:'hold',t:9,k:'next',m,part:i,r:1,n,say:NEXT[m][0],few:NEXT[m][1],l0:.1,l1:.1});plan(m,n,{hl:h}).forEach(p=>L.push({...p,m,part:i,n}))});return L}
+/* ---------- What this page keeps: the voice, the sounds, and that the safety note was read ---------- */
+const KEY='hold-recover-page.v1';let P={level:'full',voice:'',snd:true,safe:0};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&typeof o==='object')P={level:['full','names','off'].includes(o.level)?o.level:'full',voice:typeof o.voice==='string'?o.voice.slice(0,120):'',snd:o.snd!==false,safe:o.safe===1?1:0}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+/* ---------- Voice and breath sounds ---------- */
+const V=SiteSpeak({levels:{full:'Full',names:'Short',off:'Off'},store:{get:()=>({level:P.level,voice:P.voice}),set:o=>{P.level=o.level;P.voice=o.voice;save()}},rate:.92,sample:'Breathe all the way in. And hold.',help:'Full guides you with your eyes closed. Short says only what changes. The words always stay on screen.',onChange:()=>voiceUI(),onStop:()=>{if(S&&S.run)pause(true)}});
+const canTalk=()=>V.level()!=='off'&&V.kind()==='voice',speak=(full,few)=>{const t=V.level()==='full'?full:few;if(t&&canTalk())V.say(t)};
+function voiceUI(){for(const id of['snd','vBtn']){const b=$(id);if(b){const t=V.level()==='off'?'Off':V.kind()==='voice'?V.label():'Sounds';b.innerHTML=ic(V.level()==='off'&&!P.snd?'voff':'von')+`<small>${id==='snd'?'Voice: ':''}${t}</small>`;b.setAttribute('aria-label','Voice and sound: '+t)}}drawVoice()}
+function drawVoice(){const el=$('vP');if(!el)return;const a=document.activeElement,k=el.contains(a)&&(a.dataset.lv!==undefined?`[data-lv="${a.dataset.lv}"]`:a.dataset.vn!==undefined?'[data-vn][aria-checked=true]':'summary');V.panel(el);$('vN').hidden=!(V.level()!=='off'&&V.kind()==='chime');if(k)el.querySelector(k)?.focus()}
+function voiceSheet(){const was=S&&S.run;if(was)pause(true);V.fresh();sheet('Voice and sound',`<div id="vP"></div><p class="mut sm" id="vN" hidden>Only robotic voices are here right now, so the breath sounds lead. Microsoft Edge has natural voices when you\u2019re online.</p><label class="sw"><span>Breath sounds</span><input type="checkbox" role="switch" id="sS"${P.snd?' checked':''}><i aria-hidden="true"></i></label><button class="go" data-s="x">Done</button>`,()=>$('sheet').close(),()=>{V.stop();if(was&&S&&!S.run)pause(false)});$('sS').onchange=e=>{P.snd=e.target.checked;save();voiceUI();if(P.snd)cue('in')};drawVoice()}
+/* Soft bowl notes made on the page. Rising is in, falling is out, one long note is hold. */
+let ac=null,out=null;
+function wake(){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}try{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.connect(ac.destination)}if(ac.state!=='running')ac.resume()}catch(e){}}
+function bowl(f,at,dur,g){const t=ac.currentTime+at;[[1,1],[2.76,.16],[5.4,.05]].forEach(([m,v])=>{const o=ac.createOscillator(),e=ac.createGain();o.frequency.value=f*m;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g*v,t+.04);e.gain.exponentialRampToValueAtTime(.0001,t+dur/Math.sqrt(m));o.connect(e).connect(out);o.start(t);o.stop(t+dur+.1)})}
+const CUES={in:[[220,0,1.6,.16],[329.6,.18,1.8,.18]],out:[[329.6,0,1.6,.16],[220,.18,1.8,.18]],qin:[[220,0,.7,.07],[329.6,.12,.9,.08]],qout:[[329.6,0,.7,.07],[220,.12,.9,.08]],hold:[[277.2,0,3.4,.18]],rec:[[220,0,2,.15],[277.2,.2,2,.15],[329.6,.4,2.4,.18]],end:[[329.6,0,2.4,.14],[277.2,.3,2.6,.14],[220,.6,4,.2]]};
+function cue(k){if(!P.snd)return;try{wake();CUES[k].forEach(n=>bowl(...n))}catch(e){}}
+const cueOf=p=>p.k==='recover'?'rec':p.a==='hold'?'hold':(p.t<3?'q':'')+p.a;
+let lock=null,want=false;
+async function awake(on){want=on;try{if(on&&!lock&&navigator.wakeLock&&!document.hidden){const l=await navigator.wakeLock.request('screen');if(!want){l.release();return}lock=l;l.addEventListener('release',()=>{lock=null})}else if(!on&&lock){lock.release();lock=null}}catch(e){}}
+/* ---------- The session ---------- */
+let S=null,tick=0,raf=0;
+/* The safety note comes up before the first run that has breath holds in it. */
+function begin(run){if(!P.safe&&RUNS[run].some(x=>x[0]==='holds'))return firstTime(run);start(run)}
+function start(run){wake();heroStop();V.fresh();const L=steps(run);S={run_:run,L,i:-1,N:RUNS[run].length,run:true,t0:now(),lead:true,held:[]};let c=0;S.C=L.map(p=>(c+=p.t)-p.t);S.all=c;
+ $('sesIn').innerHTML=`<div class="sh"><button class="ic" data-a="close" aria-label="End the session">${ic('x')}</button><div class="bars" aria-hidden="true">${'<i><b></b></i>'.repeat(S.N)}</div><button class="vb" id="vBtn" data-a="voice"></button></div>
+ <div class="stage" id="stage" role="timer" aria-live="off"></div>
+ <div class="txt"><p class="rd" id="rd"></p><h2 class="ph" id="ph" tabindex="-1"></h2><p class="cue" id="cue"></p></div>
+ <div class="ctl"><button class="pz" id="pz" data-a="pause"></button><button class="act" id="act" data-a="skip"></button></div><button class="dz" data-a="dizzy">I feel dizzy</button>`;
+ S.pic='';picture(L[0].m);if(!$('ses').open)$('ses').showModal();$('rd').textContent='Get ready';$('ph').textContent='Sit back';$('cue').textContent=LEAD[L[0].m].replace('Sit back, or lie down. ','Or lie down. ');$('act').textContent='Start now';
+ voiceUI();pzUI();$('ph').focus({preventScroll:true});awake(true);speak(LEAD[L[0].m],'Get ready.');clearInterval(tick);tick=setInterval(beat,50);cancelAnimationFrame(raf);raf=requestAnimationFrame(frame);draw()}
+/* The spiral has its own picture. The other two share the circle. */
+function picture(m){const k=m==='spiral'?'spiral':'orb';if(S.pic===k)return;S.pic=k;$('stage').className='stage'+(k==='spiral'?' vor':'');$('stage').innerHTML=k==='spiral'?spiral(true)+'<div class="num" id="num"></div>':orb()}
+function setNum(big,small=''){const n=$('num');if(n){if(n.textContent!==big)n.textContent=big;return}const t=$('stage').querySelector('.nt'),s=$('stage').querySelector('.ns');if(t.textContent!==big){t.textContent=big;t.classList.toggle('wide',big.length>3)}if(s.textContent!==small){s.textContent=small;t.setAttribute('y',small?190:201)}}
+const el=()=>((S.run?now():S.stop)-S.t0)/1000;
+/* Each step starts exactly when the one before it ended, so small timer delays never add up. */
+function beat(){if(!S||!S.run||S.done)return;if(S.lead){const e=el();if(e>=5&&(!V.busy()||e>=12))enter(0,now());return}
+ let p=S.L[S.i];while(el()>=p.t){note(p,p.t);if(S.i+1>=S.L.length)return finish();const late=el()-p.t;enter(S.i+1,late>1?now():S.t0+p.t*1000);p=S.L[S.i]}
+ while(p.ev&&S.e<p.ev.length&&el()>=p.ev[S.e][0]){const v=p.ev[S.e++];if(el()-v[0]<1)speak(v[1],v[2])}paint()}
+const note=(p,s)=>{if(p.k==='empty')S.held.push(Math.round(s))};
+function enter(i,t0){S.lead=false;S.i=i;S.t0=t0;S.e=0;const p=S.L[i],[a,b]=p.k==='next'?['Next: '+MODES[p.m].h,'Breathe normally until it starts.']:words(p,p.m);picture(p.k==='next'?'calm':p.m);cue(cueOf(p));speak(p.say,p.few);
+ roundText();$('ph').textContent=a;if($('cue').textContent!==b)$('cue').textContent=b;
+ const w=p.k==='next'?'Start now':skipWord(p);$('act').textContent=w;$('act').hidden=!w;$('act').classList.toggle('now',p.k==='empty');if(p.k!=='breath'&&p.k!=='slow')$('live').textContent=a;
+ $('stage').classList.toggle('warm',['recover','full','release'].includes(p.k));if(S.pic==='spiral')$('stage').querySelectorAll('.sq').forEach(g=>g.classList.toggle('on',+g.dataset.q===p.q));paint();draw()}
+const roundText=()=>{const p=S.L[S.i];$('rd').textContent=p.k==='next'?`Part ${p.part+1} of ${S.N}`:p.n>1?`${MODES[p.m].h} \u00b7 ${MODES[p.m].u.toLowerCase()} ${p.r} of ${p.n}`:MODES[p.m].h};
+function skip(){if(!S||S.done)return;if(!S.run)pause(false);wake();if(S.lead)return enter(0,now());const p=S.L[S.i];note(p,Math.min(p.t,el()));let j=S.i+1;if(p.k==='breath')while(S.L[j].k==='breath')j++;if(j>=S.L.length)return finish();enter(j,now());if(p.k==='breath')speak('Breathe out, and hold.','Hold.')}
+function jump(q){if(!S||S.done||S.i<0||S.L[S.i].m!=='spiral')return;if(!S.run)pause(false);const c=S.L[S.i];enter(S.L.findIndex(p=>p.part===c.part&&p.r===c.r&&p.q===q&&p.a==='in'),now())}
+/* After a pause a breath starts over from its breath in. A long hold goes on from where it was, with 3 seconds to settle. */
+function pause(on){if(!S||S.done||on===!S.run)return;if(on){S.stop=now();S.run=false;V.stop();awake(false);$('rd').textContent='Paused';$('ph').textContent='Breathe normally';$('cue').textContent="Go on when you're ready."}
+ else{S.run=true;awake(true);wake();if(S.lead){S.t0=now()-4000;$('ph').textContent='Sit back';$('rd').textContent='Get ready'}else{const p=S.L[S.i],e=(S.stop-S.t0)/1000;if(p.k==='next')enter(S.i,now());else if(p.a==='hold'&&p.t>=10){const back=Math.max(0,e-3),n=S.e;enter(S.i,now()-back*1000);S.e=n;speak(p.k==='empty'?'Breathe out, and hold.':p.k==='full'?'Breathe in, and hold.':'Rest.','Hold.')}else{let j=S.i;while(j>0&&S.L[j].a!=='in')j--;enter(j,now())}}}
+ $('stage').classList.toggle('still',on);pzUI()}
+function pzUI(){const b=$('pz');if(b){b.innerHTML=S.run?PAUSE:PLAY;b.setAttribute('aria-label',S.run?'Pause':'Go on')}}
+function paint(){if(!S||S.i<0||S.done)return;const p=S.L[S.i],left=Math.max(0,p.t-el()),big=p.k==='breath'?String(p.b):String(Math.max(1,Math.ceil(left-.001)));setNum(big,p.k==='breath'?'of '+p.of:'');
+ const at=S.C[S.i]+Math.min(p.t,el());$('sesIn').querySelectorAll('.bars b').forEach((b,i)=>{const a=S.C[S.L.findIndex(x=>x.part===i)],n=S.L.findIndex(x=>x.part===i+1),z=n<0?S.all:S.C[n];b.style.width=Math.min(100,Math.max(0,(at-a)/(z-a)*100))+'%'})}
+function frame(){if(!S||S.done)return;if(S.run)draw();raf=requestAnimationFrame(frame)}
+/* The rings around the circle. L is how full the lungs are, 0 to 1. */
+function rings(st,L,extra){const R=[176,146,114];st.querySelectorAll('.halo').forEach((h,i)=>{if(RM.matches){h.style.opacity=(.08+.3*L).toFixed(3);return}h.setAttribute('r',(84+(R[i]-84)*L+(L<.02?0:1.5*Math.sin(extra+i))).toFixed(1))})}
+function draw(){const st=$('stage');if(!S||!st)return;const p=S.i<0?{a:'hold',k:'lead',t:5,l0:.1,l1:.1}:S.L[S.i],f=Math.min(1,Math.max(0,el()/p.t)),e=.5-.5*Math.cos(Math.PI*f),L=p.l0+(p.l1-p.l0)*e;
+ if(S.pic==='spiral'){const[x,y]=p.q===undefined?(S.i<0?beadAt(0,0):MID):beadAt(p.q,p.a==='in'?f/2:.5+f/2),d=p.q===undefined?(S.i<0?0:32):SPIRAL.slice(0,p.q).reduce((a,b)=>a+b,0)+SPIRAL[p.q]*(p.a==='in'?f/2:.5+f/2),b=st.querySelector('.bead');b.setAttribute('cx',x.toFixed(3));b.setAttribute('cy',y.toFixed(3));b.setAttribute('r',(.5+.3*L).toFixed(3));st.querySelector('.arcd').setAttribute('stroke-dasharray',d.toFixed(2)+' 40');return}
+ rings(st,L,now()/900);const c=p.k==='lead'?0:p.k==='breath'?(p.b-1+(p.a==='in'?f*.55:.55+f*.45))/p.of:1-f,cd=st.querySelector('.cd');cd.setAttribute('stroke-dashoffset',(RC*(1-c)).toFixed(1));cd.style.visibility=c<=.001?'hidden':'visible'}
+function finish(){clearInterval(tick);cancelAnimationFrame(raf);awake(false);S.done=true;cue('end');speak('All done. Breathe normally, and stay seated for a minute.','All done.');
+ $('sesIn').innerHTML=`<div class="sh"><button class="ic" data-a="close" aria-label="Close">${ic('x')}</button></div><div class="end"><h2 id="endH" tabindex="-1">All done</h2><p class="mut">Breathe normally, and stay seated for a minute.</p>${S.held.length?`<ul class="holds" aria-label="Your holds">${S.held.map((x,i)=>`<li>${mmss(x)}<small>${S.held.length>1?`Hold ${i+1}`:'Your hold'}</small></li>`).join('')}</ul>`:''}<button class="go" data-a="close">Finish</button><button class="btn2" data-a="again">Go again</button><div class="promo"><p>Tight from sitting?</p><a href="https://michaelnocito.github.io/wellness/">Find the spot and loosen it up</a></div></div>`;$('endH').focus()}
+function close(){clearInterval(tick);cancelAnimationFrame(raf);V.stop();awake(false);S=null;if($('ses').open)$('ses').close();heroGo()}
+$('ses').addEventListener('cancel',e=>{e.preventDefault();close()});$('ses').addEventListener('close',()=>{if(S&&!$('ses').open)close()});
+$('sesIn').addEventListener('click',e=>{if(!S)return;const g=e.target.closest('.sq');if(g)return jump(+g.dataset.q);const b=e.target.closest('[data-a]');if(!b){if(e.target.closest('#stage'))pause(S.run);return}const a=b.dataset.a;a==='close'?close():a==='again'?start(S.run_):a==='voice'?voiceSheet():a==='pause'?pause(S.run):a==='skip'?skip():a==='dizzy'?dizzy():0});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&S&&S.run&&!S.done)pause(true)});
+document.addEventListener('keydown',e=>{if(!S||S.done||$('sheet').open||e.ctrlKey||e.metaKey||e.altKey)return;const g=e.target.closest?.('.sq');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();jump(+g.dataset.q);return}if(e.key===' '&&!e.target.closest?.('button')){e.preventDefault();pause(S.run)}else if(e.key==='ArrowRight'&&(S.lead||S.L[S.i].k==='next'||skipWord(S.L[S.i]))){e.preventDefault();skip()}});
+/* ---------- Sheets ---------- */
+let after=null;
+function sheet(h,html,on,done){after=done||null;$('sheetIn').innerHTML=`<h2 id="sheetH" tabindex="-1">${h}</h2>${html}`;$('sheetIn').className='stk';$('sheet').onclick=e=>{if(e.target===$('sheet'))return $('sheet').close();const b=e.target.closest('[data-s]');if(b)on(b.dataset.s,b)};if(!$('sheet').open)$('sheet').showModal();$('sheet').scrollTop=0;$('sheetH').focus()}
+$('sheet').addEventListener('close',()=>{const f=after;after=null;if(f)f()});
+function firstTime(run){sheet('Before your first hold',`<ul><li><b>Sit back or lie down,</b> somewhere soft, with nothing hard to fall on.</li><li><b>Never in or near water, driving or standing.</b> Fast breathing and long holds can make you pass out.</li><li><b>Light-headed or tingling?</b> That can happen with fast breathing. Stop, and breathe normally.</li></ul><div class="now2"><p><b>Skip the holds</b> if you\u2019re pregnant, or have had seizures, fainting, a stroke or an aneurysm.</p><p><b>Ask your doctor first</b> if you have heart, blood pressure or lung trouble, panic attacks, a history of psychosis, or another medical condition.</p></div><div class="stack"><button class="go" data-s="ok">Got it, start</button><button class="btn2" data-s="soft">Start without the holds</button></div>`,a=>{after=()=>start(a==='ok'?run:'soft');if(a==='ok'){P.safe=1;save()}wake();$('sheet').close()})}
+function dizzy(){pause(true);sheet('Stop, and breathe normally',`<p>Stay seated, or lie down, until it passes. Don\u2019t stand up or drive yet. Light-headedness and tingling can come from fast breathing.</p><p class="now2"><span><b>Call 911 or get emergency care</b> for chest pain, trouble breathing that doesn\u2019t settle, or fainting.</span></p><div class="stack"><button class="go" data-s="end">End here</button><button class="btn2" data-s="on">I tapped this by mistake</button></div>`,a=>{after=a==='end'?close:()=>pause(false);$('sheet').close()})}
+/* ---------- This page ---------- */
+$('go').onclick=()=>begin('all');$('snd').onclick=voiceSheet;document.addEventListener('click',e=>{const b=e.target.closest('[data-run]');if(b)begin(b.dataset.run)});
+document.querySelectorAll('[data-pic]').forEach(i=>{const m=i.dataset.pic;i.innerHTML=m==='spiral'?spiral():m==='calm'?ring([[4,'a',4,'in'],[7,'b',7,'hold'],[8,'c',8,'out']],'One cycle: in for 4, hold for 7, out for 8.'):ring([[99,'a',30,'breaths'],[40,'b',20,'then 40'],[21,'d',15,'recover']],'Each round: 30 breaths, a hold, then a recovery breath held for 15 seconds. The first hold is 20 seconds, the second 40.')});
+/* The circle on the first screen breathes slowly. It rests off screen, during a session and with reduced motion. */
+let hRaf=0,seen=true;$('map').innerHTML=orb();rings($('map'),.75,0);
+function heroStop(){cancelAnimationFrame(hRaf);hRaf=0}
+function heroGo(){if(hRaf||S||RM.matches||!seen)return;const f=t=>{const u=(t/1000)%10,L=u<4?.5-.5*Math.cos(Math.PI*u/4):.5+.5*Math.cos(Math.PI*(u-4)/6);rings($('map'),.12+.88*L,t/900);hRaf=requestAnimationFrame(f)};hRaf=requestAnimationFrame(f)}
+if('IntersectionObserver' in window)new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;seen?heroGo():heroStop()}).observe($('map'));else heroGo();
+voiceUI();
+}
+</script>
+<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Hold and Recover'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/by-guide/#hold-and-recover'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.0'};</script>
+<script>
+/* site-standards plain v01 (2026-12-01): breadcrumb + site nav with Privacy choices for non-Candy pages.
+   Page sets window.SITE_NAV = {crumb:[label, href, current], links:[[label, href], ...], privacy:url, legal:'line'} first.
+   Placeholders: <div data-site-crumb></div> and <div data-site-nav></div> (inside the page's <footer>). */
+(function () {
+  var HOME = 'https://michaelnocito.github.io/';
+  var cfg = window.SITE_NAV || {};
+  var open = false;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function gaOff() { try { return localStorage.getItem('gaOptOut') === '1'; } catch (e) { return false; } }
+  var PRIV = cfg.privacy || HOME + 'privacy.html';
+  function crumb() {
+    var c = cfg.crumb || ['Michael Nocito', HOME, document.title];
+    return '<nav class="sn-crumb" aria-label="Breadcrumb"><ol><li><a href="' + esc(c[1]) + '"><span aria-hidden="true">‹</span> ' + esc(c[0]) + '</a></li><li aria-hidden="true">/</li><li aria-current="page">' + esc(c[2]) + '</li></ol></nav>';
+  }
+  function nav() {
+    var links = cfg.links || [['Home', HOME], ['Privacy', PRIV], ['Contact', 'https://michaelnocito.github.io/analyst-prep-kit/contact.html']];
+    return '<div class="sn-foot"><nav aria-label="Site"><ul>' +
+      links.map(function (l) { return '<li><a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a></li>'; }).join('') +
+      '<li class="sn-wide"><button type="button" data-sn="choices" aria-expanded="false" aria-controls="sn-choices">Privacy choices</button></li></ul></nav>' +
+      '<div class="sn-choices" id="sn-choices" hidden><h3>Privacy choices</h3>' +
+      '<p>This site counts visits with Google Analytics so I can see which pages help. It never sees what you type, and anything you save stays on this device.</p>' +
+      '<button type="button" class="sn-switch" role="switch" data-sn="ga" aria-checked="' + !gaOff() + '"><span>Count my visits</span><span class="sn-knob" aria-hidden="true"></span></button>' +
+      '<p>This choice applies on this device to every page of the site, starting with the next page you open. See the <a href="' + esc(PRIV) + '">privacy policy</a>.</p>' +
+      '<p class="sn-live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p></div>' +
+      '<p class="sn-legal">' + esc(cfg.legal || '© 2026 Michael Nocito') + '</p></div>';
+  }
+  window.snCrumb = crumb; window.snNav = nav;
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-sn]'); if (!b) return;
+    if (b.dataset.sn === 'choices') {
+      open = !open; var p = document.getElementById('sn-choices'); if (p) p.hidden = !open; b.setAttribute('aria-expanded', String(open));
+    } else if (b.dataset.sn === 'ga') {
+      var on = b.getAttribute('aria-checked') !== 'true';
+      try { if (on) localStorage.removeItem('gaOptOut'); else localStorage.setItem('gaOptOut', '1'); } catch (err) {}
+      b.setAttribute('aria-checked', String(on));
+      var l = document.querySelector('.sn-live'); if (l) l.textContent = on ? 'Visits will be counted' : 'Visits will not be counted';
+    }
+  });
+  function scrollers() {
+    document.querySelectorAll('pre,table,div,section').forEach(function (el) {
+      if (el.scrollWidth <= el.clientWidth + 1 || el.hasAttribute('tabindex')) return;
+      var o = getComputedStyle(el).overflowX; if (o !== 'auto' && o !== 'scroll') return;
+      el.tabIndex = 0; if (!el.hasAttribute('role') && el.tagName !== 'TABLE' && el.tagName !== 'PRE') { el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Scrollable content'); }
+    });
+  }
+  function fill() {
+    document.querySelectorAll('[data-site-crumb]').forEach(function (el) { el.outerHTML = crumb(); });
+    document.querySelectorAll('[data-site-nav]').forEach(function (el) { el.outerHTML = nav(); });
+    scrollers();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
+})();
+</script>
+</body>
+</html>
