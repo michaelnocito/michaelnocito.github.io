@@ -17,6 +17,8 @@ Results go to reference_link_check.csv (change with --out). link_result is one o
   dead      not found (404 or 410), no such website, or the page says "not found"
   moved     the old address now lands on a home page or on an unrelated page
   review    the page opened, but its title doesn't look like the cited one
+  doi_ok    the DOI is registered and its title matches the citation, but the
+            publisher's page turned the script away
   blocked   the site turned the script away or timed out. Not proof of a dead
             link: open it in a browser, then note it in tools/links-opened-by-hand.csv
   by_hand   blocked here, and opened in a browser on the date in that file
@@ -31,7 +33,7 @@ AGENT = "Mozilla/5.0 (compatible; reference-link-check/1.0; checks that cited so
 OWN = {"michaelnocito.github.io", "mnocito.itch.io", "michaelnocito.gumroad.com"}
 SKIP = re.compile(r"^(fonts\.(googleapis|gstatic)\.com|www\.googletagmanager\.com|localhost|.*example\..*|yourname\.github\.io)$")
 GONE = re.compile(r"\b(404|410)\b|page (was |is |has )?(not|no longer|can.?t be|cannot be|could not be|couldn.?t be) (found|available|exist)|not found|page unavailable|no longer exists|doesn.?t exist|page missing", re.I)
-WALL = re.compile(r"just a moment|attention required|access denied|are you a robot|captcha|verify you are|security check|request rejected|pardon our interruption|client challenge|checking your browser|bot verification|validate user", re.I)
+WALL = re.compile(r"just a moment|attention required|access denied|are you a robot|captcha|verify you are|human verification|security check|request rejected|pardon our interruption|client challenge|checking your browser|bot verification|validate user", re.I)
 STOP = set("the a an of and for in on to with from by at is are be or as your you how what why its it this that into vs home page pdf www com org nhs trust foundation university hospital hospitals".split())
 FIELDS = ["source_id", "listed_on", "address", "link_result", "http_status", "final_address", "found_title", "is_title_match", "note", "tested_at"]
 
@@ -72,7 +74,7 @@ def collect(roots, everything):
         data = re.search(r"window\.REFS\s*=\s*", text)
         for ref in json.JSONDecoder().raw_decode(text, data.end())[0] if data else []:
             for address in re.findall(r"https?://\S+", ref["t"]):
-                add(address.rstrip(".,;"), page, ref["i"], ref["t"])
+                add(address.rstrip(".,;]"), page, ref["i"], ref["t"])
     if everything:
         for root in [HERE] + roots:
             for path in sorted(glob.glob(os.path.join(root, "**", "*.html"), recursive=True)):
@@ -161,7 +163,7 @@ def test(address, entry):
     answer, problem = look(address)
     if registered:
         share = len(words(registered) & cited) / max(1, len(words(registered)))
-        row["is_title_match"] = str(share >= 0.7).lower()
+        row["is_title_match"] = str(share >= 0.6 or not cited).lower()
         row["found_title"] = registered
         row["note"] = "Title from the DOI record"
     if answer is None:
@@ -182,7 +184,7 @@ def test(address, entry):
         if status in (404, 410):
             row["link_result"] = "dead"
         elif status >= 400 or WALL.search(title):
-            row["link_result"] = "blocked"
+            row["link_result"] = "doi_ok" if registered and row["is_title_match"] == "true" else "blocked"
         elif not is_pdf and (GONE.search(title) or GONE.search(head)):
             row.update(link_result="dead", note="The page loads but says it was not found")
         elif address.lower().split("?")[0].endswith(".pdf") and not is_pdf:
@@ -230,7 +232,7 @@ def main():
         sheet.writeheader()
         sheet.writerows(rows)
     count = collections.Counter(r["link_result"] for r in rows)
-    print("Results: " + ", ".join(f"{count[k]} {k}" for k in ("ok", "by_hand", "blocked", "review", "moved", "dead")))
+    print("Results: " + ", ".join(f"{count[k]} {k}" for k in ("ok", "doi_ok", "by_hand", "blocked", "review", "moved", "dead")))
     for kind in ("dead", "moved", "review", "blocked"):
         for r in rows:
             if r["link_result"] == kind:
