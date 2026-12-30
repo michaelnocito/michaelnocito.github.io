@@ -85,7 +85,8 @@ def collect(roots, everything):
     return found
 
 
-host_locks = collections.defaultdict(threading.Lock)
+host_slots = collections.defaultdict(lambda: threading.Semaphore(2))
+host_slots["doi.org"] = threading.Semaphore(12)
 
 
 def fetch(address, limit=600000):
@@ -96,10 +97,10 @@ def fetch(address, limit=600000):
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     ask = urllib.request.Request(safe, headers={"User-Agent": AGENT, "Accept": "text/html,application/pdf,application/json,*/*;q=0.8",
                                                 "Accept-Language": "en-US,en;q=0.9", "Cache-Control": "no-cache"})
-    with host_locks[split.hostname]:
-        time.sleep(0.4)
+    with host_slots[split.hostname]:
+        time.sleep(0.3)
         try:
-            with opener.open(ask, timeout=40) as reply:
+            with opener.open(ask, timeout=25) as reply:
                 return reply.status, reply.geturl(), reply.headers.get("Content-Type", ""), reply.read(limit)
         except urllib.error.HTTPError as error:
             body = b""
@@ -112,7 +113,7 @@ def fetch(address, limit=600000):
 
 def look(address):
     problem = ""
-    for wait in (0, 6):
+    for wait in (0, 4):
         time.sleep(wait)
         try:
             answer = fetch(address)
@@ -217,7 +218,7 @@ def main():
             by_hand[row["address"]] = row
     print(f"Opening {len(found)} outside links...", flush=True)
     rows = []
-    with cf.ThreadPoolExecutor(24) as pool:
+    with cf.ThreadPoolExecutor(32) as pool:
         for row in pool.map(lambda pair: test(*pair), found.items()):
             hand = by_hand.get(row["address"])
             if hand and row["link_result"] in ("blocked", "review"):
