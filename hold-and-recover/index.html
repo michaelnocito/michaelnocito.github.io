@@ -32,7 +32,7 @@
 <title>Hold and Recover: follow an example 5 minute breathing session</title>
 <!--
   File: hold-and-recover/index.html
-  Page: Hold and Recover, version 1.0 (2026-12-29). Copyright 2026 Michael Nocito.
+  Page: Hold and Recover, version 1.1 (2026-12-29). Copyright 2026 Michael Nocito.
   Page brief
     1. Job: someone needs a break and wants to be led through a few minutes of breathing, and to see whether the app is for them.
     2. Core action: press one button and the example 5 minute session starts. The first run with a breath hold shows the safety note once.
@@ -43,8 +43,9 @@
   On: accessibility, words and files, look, hosted page, facts and references, voice. Off: sign-in, lessons, write-it, guides.
   Skipped: the Colors button, because the first screen is for starting; the page follows the color picked on the homepage.
   Saved on this device only: hold-recover-page.v1 (voice, sounds, safety note read).
-  Breath code: Hold and Recover app 1.2.3. Page shell: Tai Chi and Qigong 1.1. Type: Figtree, SIL Open Font License 1.1.
+  Breath code: Hold and Recover app 1.2.4. Page shell: Tai Chi and Qigong 1.1. Type: Figtree, SIL Open Font License 1.1.
   Changelog (newest first)
+    1.1  2026-12-29  Links to the app on Gumroad and itch.io. The source list is on the References page.
     1.0  2026-12-29  First version.
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -99,11 +100,14 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
 #vP{margin:10px 0 14px} #vN{margin:0 0 14px}
 .set{padding-top:30px} .set p{color:var(--mut)} .set p b{color:var(--ink)} .set ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px} .set li>*{display:flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 18px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none} .set a:hover{border-color:var(--act)} .set small{color:var(--mut);font-weight:600;font-size:.82rem} .set [aria-current]{background:var(--bg2);border-color:var(--act)}
 @media (min-width:700px){.set ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
-
-
-
+.ft.f6{--t:#e44a6c;--ti:#9c1f3f} :root[data-theme=dark] .ft.f6{--ti:#ffb3c4} .rw.off2{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ti)} .rw .em{background:none;box-shadow:inset 0 0 0 2px var(--ti)}
+@media (min-width:700px){.feats.six .ft{grid-column:span 2;grid-template-columns:1fr;align-content:start;align-items:start;padding:16px 16px 20px;gap:14px} .feats.six .fv{height:136px} .feats.six .ft h3{font-size:1.4rem} .feats.six .f2 .fv{grid-template-columns:repeat(3,1fr)} .feats.six .f2 .pl{aspect-ratio:1;height:auto;max-height:92px;min-height:0;font-size:1.7rem}}
+@media (max-width:699px){.feats.six .f2 .fv{grid-template-columns:repeat(3,1fr);gap:4px} .feats.six .f2 .fv:has(.pl:nth-child(4)){grid-template-columns:1fr 1fr} .feats.six .f2 .pl{min-height:36px}}
+.rw.bub{background:var(--ti);color:var(--card);border-radius:14px 14px 14px 4px;padding:0 12px;justify-content:center}
+@media (min-width:700px){.feats.six .f2 .fv:has(.pl:nth-child(4)){grid-template-columns:repeat(4,1fr)}}
 @media (min-width:1041px){.grid.g5{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
+.show-t .sm a{color:inherit;font-weight:700;display:inline-block;padding:4px 0} .show-t .sm+.sm{margin-top:10px}
 
 /* ---- This page ---- */
 html{scroll-padding-top:16px} body{overflow-x:clip} .w{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -126,8 +130,16 @@ section.s{padding:44px 0 0} .s>.w>h2,.band h2{font-size:clamp(1.7rem,4.4vw,2.3re
 .grp{font-size:1.15rem;color:var(--ink);margin-top:30px;scroll-margin-top:16px}
 .cards{display:grid;gap:14px;margin-top:20px} .card{border:1px solid var(--line);border-radius:24px;background:var(--card);padding:18px 20px 20px} .card h3{font-size:1.2rem;margin-bottom:8px} .card p{margin-top:10px} .card ul{padding-left:20px;display:grid;gap:7px;margin-top:10px}
 
-
-
+.show{background:linear-gradient(135deg,#0c6f8b,#0a5f78);color:#fff;border-radius:28px;padding:28px 22px 26px;display:grid;gap:24px} .show h2{font-size:clamp(1.8rem,4.6vw,2.6rem);margin-bottom:10px} .show .btns{grid-template-columns:1fr;margin:18px 0 14px} .show a.go{background:#fff;color:#0a4a5e} .show a.btn2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65)}
+.lap{margin:0;min-width:0} .lid{background:#14232b;border-radius:16px 16px 4px 4px;padding:9px 9px 11px;margin:0 6%;box-shadow:0 18px 40px rgba(3,30,40,.35)} .lid img{display:block;width:100%;height:auto;border-radius:7px} .base{height:14px;border-radius:3px 3px 14px 14px;background:linear-gradient(#e6edf1,#b3c2ca);position:relative} .base::after{content:"";position:absolute;left:50%;top:0;width:16%;height:5px;margin-left:-8%;border-radius:0 0 6px 6px;background:#94a6b0}
+.feats{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:12px} .ft{--t:#1aa3c7;--ti:#0a5f78;--fg:color-mix(in srgb,var(--t) 15%,var(--card));background:var(--fg);border-radius:24px;padding:14px;display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:center;min-width:0} .ft h3{font-size:1.25rem;line-height:1.15;margin:0;color:var(--ti)} .ft p{margin:5px 0 0;color:var(--ink)}
+.f1{--t:#ff7d5c;--ti:#9c2f14} .f3{--t:#8b5cc4;--ti:#5b3391} .f4{--t:#f0a020;--ti:#7a4a00} .f5{--t:#5ea52a;--ti:#2f6210} :root[data-theme=dark] .ft{--fg:color-mix(in srgb,var(--t) 20%,var(--card));--ti:#8fdcf2} :root[data-theme=dark] .f1{--ti:#ffb8a3} :root[data-theme=dark] .f3{--ti:#d9c4f5} :root[data-theme=dark] .f4{--ti:#ffd27a} :root[data-theme=dark] .f5{--ti:#b9e58f}
+.fv{min-width:0;height:104px;border-radius:16px;overflow:hidden;display:grid;gap:6px;align-content:center} .fv img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
+.pl{display:grid;place-items:center;min-height:46px;border-radius:999px;background:var(--card);color:var(--ti);font-weight:800;font-size:1.15rem} .pl.on{background:var(--ti);color:var(--card)} .f2 .fv{grid-template-columns:1fr 1fr}
+.rw{display:flex;align-items:center;gap:7px;min-height:30px;padding:0 8px 0 5px;border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;font-size:.8rem;white-space:nowrap;overflow:hidden} .rw b,.rw i{flex:none;width:21px;height:21px;border-radius:50%;background:var(--ti);color:var(--card);display:grid;place-items:center;font-size:.76rem;font-style:normal} .ck::before{content:"";width:9px;height:5px;border:solid var(--card);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)} .mi::before{content:"";width:9px;height:2px;background:var(--card)} .rw.off{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ti);text-decoration:line-through}
+.f5 svg{width:100%;height:92px;fill:none;stroke:var(--ti);stroke-width:4;stroke-linecap:round;stroke-linejoin:round} .f5 rect{fill:var(--card)} .f5 circle{fill:var(--ti)} .f5 .sl{stroke:var(--ti)}
+@media (min-width:700px){.feats{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px} .ft{grid-column:span 2;grid-template-columns:1fr;align-content:start;padding:16px 16px 20px;gap:14px} .f1,.f2{grid-column:span 3} .fv{height:136px} .ft h3{font-size:1.4rem} .f2 .fv{grid-template-columns:repeat(4,1fr);gap:10px} .pl{min-height:0;aspect-ratio:1;max-height:92px;border-radius:24px;font-size:1.7rem} .rw{min-height:38px;font-size:.98rem;gap:9px;padding-left:8px} .f5 svg{height:124px}}
+@media (min-width:900px){.show{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:36px;align-items:center;padding:40px 28px 40px 44px} .f1,.f2{grid-template-columns:236px 1fr;gap:24px;align-items:center;align-content:center;padding:16px} .f1 .fv,.f2 .fv{height:184px} .f1 h3,.f2 h3{font-size:1.75rem} .f2 .fv{grid-template-columns:1fr 1fr;gap:10px} .f2 .pl{aspect-ratio:auto;height:87px;max-height:none}}
 
 .btns{display:grid;gap:10px} a.go,a.btn2{text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center} a.btn2{color:var(--ink)}
 .urgent{background:#fde6ec;color:#5a0f22;border-color:transparent} .urgent a{color:#5a0f22} :root[data-theme=dark] .urgent{background:#3a1d29;color:#ffd7e0} :root[data-theme=dark] .urgent a{color:#ffd7e0}
@@ -208,6 +220,7 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
 
 
 /* ---- This page's own parts ---- */
+.btn2{min-height:56px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;padding:8px 18px;width:100%} .btn2:hover{border-color:var(--act)} .show a.btn2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65)}
 .map{position:relative;flex:1;min-height:230px;margin:6px -20px 10px;overflow:hidden} .map svg{position:absolute;inset:0;width:100%;height:100%} .map .cd,.map .ct{visibility:hidden}
 .under>*{white-space:nowrap} @media (max-width:374px){.under>*{font-size:.95rem;padding:0 2px}}
 .mv1 i{aspect-ratio:1.25;padding:10px;font-style:normal} .mv1 i svg{display:block;width:100%;height:100%;font-family:var(--sans)}
@@ -230,7 +243,7 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
  <button class="go" id="go" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg><span>Start<small>Example 5 minute session</small></span></button>
  <div class="under"><button type="button" id="snd" aria-haspopup="dialog"></button><a href="#safety">Is it right for you?</a></div>
  <p class="fine">Seated or lying down. Never in water or driving. Not medical advice.</p>
- <noscript><p class="fine">The session needs JavaScript. The steps, safety notes and sources are listed below.</p></noscript>
+ <noscript><p class="fine">The session needs JavaScript. The steps and safety notes are listed below.</p></noscript>
 </div>
 
 <section class="s first" aria-labelledby="h-seq"><div class="w">
@@ -239,12 +252,30 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
  <div class="grid trio"><button type="button" class="mv1" data-run="calm"><i data-pic="calm"></i><span>4-7-8 Breath</span><small>In for 4, hold for 7, out for 8</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button><button type="button" class="mv1" data-run="spiral"><i data-pic="spiral"></i><span>Spiral Breath</span><small>Even breaths that get shorter, then a rest</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button><button type="button" class="mv1" data-run="holds"><i data-pic="holds"></i><span>Timed Holds</span><small>Thirty deep breaths, a hold, then a recovery breath</small><span class="run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>5 minutes of this</span></button></div>
 </div></section>
 
+<section class="s" id="app" aria-labelledby="h-app"><div class="w">
+ <div class="show">
+  <div class="show-t"><h2 id="h-app">Take it further with the app</h2>
+   <p>Hold and Recover has the same three breaths for as long as you like, from 1 cycle to about an hour, with the same circle and voice.</p>
+   <div class="btns"><a class="go" href="https://michaelnocito.gumroad.com/l/hold-and-recover?utm_source=hold-and-recover-page&amp;utm_medium=site&amp;utm_campaign=hold-and-recover">Get the app on Gumroad</a><a class="btn2" href="https://mnocito.itch.io/hold-and-recover">Get it on itch.io</a></div>
+   <p class="sm">The app is a download for computers. iPhone and iPad can’t open it, so on those, come back to this page.</p></div>
+  <figure class="lap"><div class="lid"><img src="app_v01.webp" width="1200" height="622" loading="lazy" decoding="async" alt="The app running on a laptop. A ring counts down a hold, with 22 seconds left, beside the words “Hold, lungs empty. Stay soft. Breathe in as soon as you need to.” and a Breathe in now button."></div><div class="base"></div></figure>
+ </div>
+ <ul class="feats six">
+  <li class="ft f1"><div class="fv" aria-hidden="true"><span class="rw">Short 15–45 s</span><span class="rw">Medium 30–60 s</span><span class="rw">Long 60–90 s</span></div><div><h3>Holds with a recovery breath</h3><p>Pick how long you hold. A recovery breath comes after each one.</p></div></li>
+  <li class="ft f2"><div class="fv" aria-hidden="true"><span class="pl">1</span><span class="pl">5</span><span class="pl on">20</span><span class="pl">60</span></div><div><h3>Any length</h3><p>From 1 cycle to about an hour, for every breath.</p></div></li>
+  <li class="ft f3"><div class="fv" aria-hidden="true"><span class="rw"><b>1</b>30 seconds</span><span class="rw"><b>2</b>40 seconds</span><span class="rw"><b>3</b>50 seconds</span></div><div><h3>Adaptive holds</h3><p>Finish a hold and the next is 10 seconds longer. Breathe in early and it’s 10 shorter.</p></div></li>
+  <li class="ft f4"><div class="fv" aria-hidden="true"><span class="rw"><i class="ck"></i>4-7-8</span><span class="rw off"><i class="mi"></i>Breath holds</span><span class="rw"><i class="ck"></i>Spiral</span></div><div><h3>Leave holds out</h3><p>One switch in Make It My Own takes breath holds out.</p></div></li>
+  <li class="ft f5"><div class="fv" aria-hidden="true"><svg viewBox="0 0 120 84"><rect x="22" y="8" width="76" height="52" rx="7"/><path d="M8 70h104"/><path d="M43 31a25 25 0 0 1 34 0M50 39a14 14 0 0 1 20 0"/><circle cx="60" cy="48" r="3.4"/><path class="sl" d="M40 14l40 40"/></svg></div><div><h3>Works offline</h3><p>In a browser on your computer, with no account.</p></div></li>
+  <li class="ft f6"><div class="fv" aria-hidden="true"><span class="rw bub">10 min, no holds</span><span class="rw"><i class="ck"></i>My practice</span></div><div><h3>Make It My Own</h3><p>Set each number yourself, or ask in your own words with your own AI chat.</p></div></li>
+ </ul>
+</div></section>
+
 <section class="s" aria-labelledby="h-res"><div class="w">
  <h2 id="h-res">What the research says</h2>
  <p class="lead">These studies tested breathing practices like these in other people. Nobody has studied this session or the app.</p>
  <div class="cards three">
-  <div class="card"><h3>Timed Holds</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>A trial compared fast breathing and holds with plain paced breathing. Stress went down in both groups, with no clear difference between them (<a href="#r-fincham2024">Fincham et al., 2024</a>). A review rated the studies of this style as very low quality (<a href="#r-almahayni2024">Almahayni &amp; Hammond, 2024</a>).</p></div>
-  <div class="card"><h3>4-7-8 Breath</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>In a study of 43 young adults, heart rate and the top blood pressure number were lower right after a session. It was small, and nobody was compared with a group that skipped the breathing (<a href="#r-vierra2022">Vierra et al., 2022</a>). The steps here follow <a href="#r-cleveland2022">Cleveland Clinic (2022)</a>, which suggests four cycles.</p></div>
+  <div class="card"><h3>Timed Holds</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>A trial compared fast breathing and holds with plain paced breathing. Stress went down in both groups, with no clear difference between them (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--fincham2024">Fincham et al., 2024</a>). A review rated the studies of this style as very low quality (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--almahayni2024">Almahayni &amp; Hammond, 2024</a>).</p></div>
+  <div class="card"><h3>4-7-8 Breath</h3><b class="bdg b-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.7-3 5.3-3 8 0s5.3 3 8 0M4 16c2.7-3 5.3-3 8 0s5.3 3 8 0"/></svg>Mixed research</b><p>In a study of 43 young adults, heart rate and the top blood pressure number were lower right after a session. It was small, and nobody was compared with a group that skipped the breathing (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--vierra2022">Vierra et al., 2022</a>). The steps here follow <a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--cleveland2022">Cleveland Clinic (2022)</a>, which suggests four cycles.</p></div>
   <div class="card"><h3>Spiral Breath</h3><b class="bdg b-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H11l-4 4v-4H5z"/></svg>Feedback only</b><p>Its counts run down the Fibonacci numbers: 13, 8, 5, 3, 2, 1. It’s here because people like how it feels. If you feel calmer afterward, that’s your own feedback.</p></div>
  </div>
  <ul class="key two">
@@ -258,16 +289,16 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
  <p class="lead">This is a timer and a guide for a breathing break. It doesn’t diagnose or treat anything, and no doctor has reviewed it.</p>
  <div class="cards">
   <div class="card urgent"><h3>Get emergency care right away (911 in the US)</h3><ul>
-   <li>Chest pain or pressure that lasts more than a few minutes, or trouble breathing that doesn’t settle (<a href="#r-aha">American Heart Association, n.d.</a>)</li>
-   <li>Someone passes out and doesn’t respond (<a href="#r-aha">American Heart Association, n.d.</a>)</li></ul></div>
+   <li>Chest pain or pressure that lasts more than a few minutes, or trouble breathing that doesn’t settle (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--aha">American Heart Association, n.d.</a>)</li>
+   <li>Someone passes out and doesn’t respond (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--aha">American Heart Association, n.d.</a>)</li></ul></div>
   <div class="card"><h3>Skip the holds</h3><ul>
-   <li>If you’re pregnant, or have had seizures, fainting, a stroke or an aneurysm (<a href="#r-fincham2023">Fincham et al., 2023</a>, <a href="#r-whm">Wim Hof Method, n.d.</a>)</li>
+   <li>If you’re pregnant, or have had seizures, fainting, a stroke or an aneurysm (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--fincham2023">Fincham et al., 2023</a>, <a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--whm">Wim Hof Method, n.d.</a>)</li>
    <li>The first time you press Start, you can choose a session without them. It has 4-7-8 and the Spiral.</li></ul></div>
   <div class="card"><h3>Ask your doctor before you start</h3><ul>
-   <li>If you have heart, blood pressure or lung trouble, panic attacks, a history of psychosis, or another medical condition (<a href="#r-fincham2023">Fincham et al., 2023</a>)</li></ul></div>
+   <li>If you have heart, blood pressure or lung trouble, panic attacks, a history of psychosis, or another medical condition (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--fincham2023">Fincham et al., 2023</a>)</li></ul></div>
   <div class="card"><h3>While you’re doing it</h3><ul>
    <li>Sit back or lie down, somewhere soft, with nothing hard to fall on.</li>
-   <li>Never do this in or near water. People have drowned after fast breathing and long breath holds (<a href="#r-boyd2015">Boyd et al., 2015</a>). Never do it while driving or standing.</li>
+   <li>Never do this in or near water. People have drowned after fast breathing and long breath holds (<a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover--boyd2015">Boyd et al., 2015</a>). Never do it while driving or standing.</li>
    <li>Breathe in as soon as you need to. The time on screen is never a goal.</li>
    <li>Light-headed or tingling? Stop, and breathe normally.</li></ul></div>
  </div>
@@ -277,17 +308,7 @@ details summary{min-height:44px;display:flex;align-items:center;font-weight:700;
 
 <section class="s" id="sources" aria-labelledby="h-src"><div class="w">
  <h2 id="h-src">References</h2>
- <p class="lead">Every source here was opened in December 2026 and checked against what this page says. None of these organizations or authors made, reviewed or endorsed this page or the app.</p>
- <ul class="refs">
-  <li id="r-almahayni2024">Almahayni, O., &amp; Hammond, L. (2024). Does the Wim Hof Method have a beneficial impact on physiological and psychological outcomes in healthy and non-healthy participants? A systematic review. <em>PLOS ONE</em>, <em>19</em>(3), Article e0286933. <a href="https://doi.org/10.1371/journal.pone.0286933">https://doi.org/10.1371/journal.pone.0286933</a></li>
-  <li id="r-aha">American Heart Association. (n.d.). <em>Heart attack, stroke and cardiac arrest symptoms</em>. Retrieved December 29, 2026, from <a href="https://www.heart.org/en/about-us/heart-attack-and-stroke-symptoms">https://www.heart.org/en/about-us/heart-attack-and-stroke-symptoms</a></li>
-  <li id="r-boyd2015">Boyd, C., Levy, A., McProud, T., Huang, L., Raneses, E., &amp; Olson, C. (2015). Fatal and nonfatal drowning outcomes related to dangerous underwater breath-holding behaviors: New York State, 1988–2011. <em>Morbidity and Mortality Weekly Report</em>, <em>64</em>(19), 518. <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm">https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm</a></li>
-  <li id="r-cleveland2022">Cleveland Clinic. (2022, September 6). <em>How to do the 4-7-8 breathing exercise</em>. <a href="https://health.clevelandclinic.org/4-7-8-breathing">https://health.clevelandclinic.org/4-7-8-breathing</a></li>
-  <li id="r-fincham2024">Fincham, G. W., Epel, E., Colasanti, A., Strauss, C., &amp; Cavanagh, K. (2024). Effects of brief remote high ventilation breathwork with retention on mental health and wellbeing: A randomised placebo-controlled trial. <em>Scientific Reports</em>, <em>14</em>, Article 16893. <a href="https://doi.org/10.1038/s41598-024-64254-7">https://doi.org/10.1038/s41598-024-64254-7</a></li>
-  <li id="r-fincham2023">Fincham, G. W., Kartar, A., Uthaug, M. V., Anderson, B., Hall, L., Nagai, Y., Critchley, H., &amp; Colasanti, A. (2023). High ventilation breathwork practices: An overview of their effects, mechanisms, and considerations for clinical applications. <em>Neuroscience &amp; Biobehavioral Reviews</em>, <em>155</em>, Article 105453. <a href="https://doi.org/10.1016/j.neubiorev.2023.105453">https://doi.org/10.1016/j.neubiorev.2023.105453</a></li>
-  <li id="r-vierra2022">Vierra, J., Boonla, O., &amp; Prasertsri, P. (2022). Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults. <em>Physiological Reports</em>, <em>10</em>(13), Article e15389. <a href="https://doi.org/10.14814/phy2.15389">https://doi.org/10.14814/phy2.15389</a></li>
-  <li id="r-whm">Wim Hof Method. (n.d.). <em>Safety warnings</em>. Retrieved December 29, 2026, from <a href="https://wimhofmethod.com/safety-warnings">https://wimhofmethod.com/safety-warnings</a></li>
- </ul>
+ <p class="lead">The 8 sources behind this page are on the <a href="https://michaelnocito.github.io/references/by-guide/#hold-and-recover">References page</a>. None of these organizations or authors made, reviewed or endorsed this page or the app.</p>
 </div></section>
 </main>
 <footer class="sn-pagefoot"><p class="sm mut">Content design by Michael Nocito · Drafted with Claude (AI) · <a href="https://michaelnocito.github.io/analyst-prep-kit/how-this-is-made.html">How this is made</a> · <a href="https://michaelnocito.github.io/analyst-prep-kit/contact.html">Report an error</a></p><div data-site-nav></div></footer>
@@ -485,7 +506,7 @@ function draw(){const st=$('stage');if(!S||!st)return;const p=S.i<0?{a:'hold',k:
  if(S.pic==='spiral'){const[x,y]=p.q===undefined?(S.i<0?beadAt(0,0):MID):beadAt(p.q,p.a==='in'?f/2:.5+f/2),d=p.q===undefined?(S.i<0?0:32):SPIRAL.slice(0,p.q).reduce((a,b)=>a+b,0)+SPIRAL[p.q]*(p.a==='in'?f/2:.5+f/2),b=st.querySelector('.bead');b.setAttribute('cx',x.toFixed(3));b.setAttribute('cy',y.toFixed(3));b.setAttribute('r',(.5+.3*L).toFixed(3));st.querySelector('.arcd').setAttribute('stroke-dasharray',d.toFixed(2)+' 40');return}
  rings(st,L,now()/900);const c=p.k==='lead'?0:p.k==='breath'?(p.b-1+(p.a==='in'?f*.55:.55+f*.45))/p.of:1-f,cd=st.querySelector('.cd');cd.setAttribute('stroke-dashoffset',(RC*(1-c)).toFixed(1));cd.style.visibility=c<=.001?'hidden':'visible'}
 function finish(){clearInterval(tick);cancelAnimationFrame(raf);awake(false);S.done=true;cue('end');speak('All done. Breathe normally, and stay seated for a minute.','All done.');
- $('sesIn').innerHTML=`<div class="sh"><button class="ic" data-a="close" aria-label="Close">${ic('x')}</button></div><div class="end"><h2 id="endH" tabindex="-1">All done</h2><p class="mut">Breathe normally, and stay seated for a minute.</p>${S.held.length?`<ul class="holds" aria-label="Your holds">${S.held.map((x,i)=>`<li>${mmss(x)}<small>${S.held.length>1?`Hold ${i+1}`:'Your hold'}</small></li>`).join('')}</ul>`:''}<button class="go" data-a="close">Finish</button><button class="btn2" data-a="again">Go again</button><div class="promo"><p>Tight from sitting?</p><a href="https://michaelnocito.github.io/wellness/">Find the spot and loosen it up</a></div></div>`;$('endH').focus()}
+ $('sesIn').innerHTML=`<div class="sh"><button class="ic" data-a="close" aria-label="Close">${ic('x')}</button></div><div class="end"><h2 id="endH" tabindex="-1">All done</h2><p class="mut">Breathe normally, and stay seated for a minute.</p>${S.held.length?`<ul class="holds" aria-label="Your holds">${S.held.map((x,i)=>`<li>${mmss(x)}<small>${S.held.length>1?`Hold ${i+1}`:'Your hold'}</small></li>`).join('')}</ul>`:''}<button class="go" data-a="close">Finish</button><button class="btn2" data-a="again">Go again</button><div class="promo"><p>Want longer sessions, or your own?</p><a href="https://michaelnocito.gumroad.com/l/hold-and-recover?utm_source=hold-and-recover-page&utm_medium=site&utm_campaign=hold-and-recover">Get the app on Gumroad</a></div></div>`;$('endH').focus()}
 function close(){clearInterval(tick);cancelAnimationFrame(raf);V.stop();awake(false);S=null;if($('ses').open)$('ses').close();heroGo()}
 $('ses').addEventListener('cancel',e=>{e.preventDefault();close()});$('ses').addEventListener('close',()=>{if(S&&!$('ses').open)close()});
 $('sesIn').addEventListener('click',e=>{if(!S)return;const g=e.target.closest('.sq');if(g)return jump(+g.dataset.q);const b=e.target.closest('[data-a]');if(!b){if(e.target.closest('#stage'))pause(S.run);return}const a=b.dataset.a;a==='close'?close():a==='again'?start(S.run_):a==='voice'?voiceSheet():a==='pause'?pause(S.run):a==='skip'?skip():a==='dizzy'?dizzy():0});
@@ -508,7 +529,7 @@ if('IntersectionObserver' in window)new IntersectionObserver(e=>{seen=e[e.length
 voiceUI();
 }
 </script>
-<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Hold and Recover'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/by-guide/#hold-and-recover'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.0'};</script>
+<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Hold and Recover'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/by-guide/#hold-and-recover'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.1'};</script>
 <script>
 /* site-standards plain v01 (2026-12-01): breadcrumb + site nav with Privacy choices for non-Candy pages.
    Page sets window.SITE_NAV = {crumb:[label, href, current], links:[[label, href], ...], privacy:url, legal:'line'} first.
