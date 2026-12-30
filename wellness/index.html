@@ -32,17 +32,18 @@
 <title>Wellness for Tech: exercises by body part, for people at a screen</title>
 <!--
   File: wellness/index.html
-  Page: Wellness for Tech, version 1.1 (2026-12-29). Copyright 2026 Michael Nocito.
+  Page: Wellness for Tech, version 1.2 (2026-12-29). Copyright 2026 Michael Nocito.
   Page brief
     1. Job: someone at a screen all day feels tight somewhere and wants the exercises for that spot.
     2. Core action: tap the spot. One tap from opening.
     3. Always in view: body parts first, then every exercise with its picture and its label.
-    4. Keep: all 68 Desk Tension moves with the name, position and evidence label their own page gives, all eight brocades, four 5 minute examples, the story, the way to each safety section.
+    4. Keep: all 68 Desk Tension moves with the name, position and evidence label their own page gives, all eight brocades, five 5 minute examples, the story, the way to each safety section.
     5. In the way: anything above the body parts.
-    6. Not a lesson. This page makes no health claim of its own; labels and sources live on the four pages.
+    6. Not a lesson. This page makes no health claim of its own; labels and sources live on the five pages.
   On: accessibility, words and files, look, hosted page. Off: voice (nothing plays here), sign-in, lessons, guides, own references.
   Built by script from the four pages. Pictures are the apps' own figures. Type: Figtree, SIL Open Font License 1.1.
   Changelog (newest first)
+    1.2  2026-12-29  Hold and Recover, a breathing session, joins the 5 minute examples.
     1.1  2026-12-29  The heading asks "Where is there tension?"
     1.0  2026-12-29  First version.
 -->
@@ -92,7 +93,7 @@ i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:10
 .safe{display:grid;gap:9px;margin-top:14px} .safe a{display:flex;align-items:center;min-height:52px;padding:8px 18px;border:1.5px solid var(--line);border-radius:18px;font-weight:700;line-height:1.25;text-decoration:none} .safe a:hover{border-color:var(--act)}
 .apps{display:grid;gap:14px;margin-top:16px} .app{border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:8px} .app h3{font-size:1.25rem} .app p{color:var(--mut)} .btns{display:grid;gap:10px;margin-top:auto;padding-top:8px} .go,.btn2{display:flex;align-items:center;justify-content:center;min-height:54px;padding:8px 20px;border-radius:999px;font-weight:700;text-decoration:none;text-align:center} .go{background:linear-gradient(135deg,var(--act2),var(--act));color:var(--on)} .go:hover{filter:brightness(1.06)} .btn2{border:1.5px solid var(--line)} .btn2:hover{border-color:var(--act)}
 @media (min-width:700px){.pick{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px} .pick a{font-size:1rem} .pick span{padding:10px 14px 14px} .grid{grid-template-columns:repeat(3,minmax(0,1fr))} .key{grid-template-columns:repeat(3,minmax(0,1fr))} .safe,.apps,.btns{grid-template-columns:repeat(2,minmax(0,1fr))} .story{padding:40px}}
-@media (min-width:1000px){.pick{grid-template-columns:repeat(6,minmax(0,1fr))} .grid{grid-template-columns:repeat(4,minmax(0,1fr))} .safe{grid-template-columns:repeat(4,minmax(0,1fr))} .hero .lead{font-size:1.15rem}}
+@media (min-width:1000px){.pick{grid-template-columns:repeat(6,minmax(0,1fr))} .grid{grid-template-columns:repeat(4,minmax(0,1fr))} .safe,.grid.ex{grid-template-columns:repeat(5,minmax(0,1fr))} .hero .lead{font-size:1.15rem}}
     /* site-standards plain v01 (2026-12-01): skip link, breadcrumb, site nav, privacy choices for non-Candy pages. Inherits the page's colors. */
     .sn-skip{position:absolute;left:12px;top:-80px;z-index:1000;min-height:44px;box-sizing:border-box;padding:12px 16px;border-radius:999px;background:#fff;color:#111;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);text-decoration:none}
     .sn-skip:focus{position:static;display:inline-block;margin:8px 16px}
@@ -135,8 +136,8 @@ i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:10
 </div>
 <section class="s" aria-labelledby="examples"><div class="w">
  <h2 id="examples" tabindex="-1">Follow a 5 minute example</h2>
- <p class="lead">Each one has a moving figure and a voice. Pick one, then press start.</p>
- <ul class="grid"><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/"><i><img src="moves/head-skull_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Head, Neck and Shoulders</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/low-back-hips/"><i><img src="moves/back-arch_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Low Back and Hips</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/wrists-forearms/"><i><img src="moves/wrist-undst_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Wrists and Forearms</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/tai-chi-qigong/"><i><img src="moves/tai-1_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Tai Chi and Qigong</span><small>Example 5 minute practice</small></a></li></ul>
+ <p class="lead">Each one has a moving picture and a voice. Pick one, then press start.</p>
+ <ul class="grid ex"><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/"><i><img src="moves/head-skull_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Head, Neck and Shoulders</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/low-back-hips/"><i><img src="moves/back-arch_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Low Back and Hips</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/desk-tension-relief/wrists-forearms/"><i><img src="moves/wrist-undst_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Wrists and Forearms</span><small>Example 5 minute sequence</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/tai-chi-qigong/"><i><img src="moves/tai-1_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Tai Chi and Qigong</span><small>Example 5 minute practice</small></a></li><li><a class="mv1" href="https://michaelnocito.github.io/hold-and-recover/"><i><img src="moves/breath-orb_v01.webp" alt="" width="400" height="320" loading="lazy"></i><span>Hold and Recover: breathing</span><small>Example 5 minute session</small></a></li></ul>
 </div></section>
 <section class="s" aria-labelledby="h-all"><div class="w">
  <h2 id="h-all" tabindex="-1">All 76 exercises, by body part</h2>
@@ -166,7 +167,7 @@ i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:10
 <section class="s" id="safety" aria-labelledby="h-safe"><div class="w">
  <h2 id="h-safe">Is it right for you?</h2>
  <p class="lead">These are for everyday tightness from sitting. They don’t diagnose or treat anything, and no doctor, physical therapist or tai chi teacher has checked them. If you have an injury or a health condition, ask your doctor first. Each page says when to get help and what to skip:</p>
- <ul class="safe"><li><a href="https://michaelnocito.github.io/desk-tension-relief/#safety">Head, Neck and Shoulders</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/low-back-hips/#safety">Low Back and Hips</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/wrists-forearms/#safety">Wrists and Forearms</a></li><li><a href="https://michaelnocito.github.io/tai-chi-qigong/#safety">Tai Chi and Qigong</a></li></ul>
+ <ul class="safe"><li><a href="https://michaelnocito.github.io/desk-tension-relief/#safety">Head, Neck and Shoulders</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/low-back-hips/#safety">Low Back and Hips</a></li><li><a href="https://michaelnocito.github.io/desk-tension-relief/wrists-forearms/#safety">Wrists and Forearms</a></li><li><a href="https://michaelnocito.github.io/tai-chi-qigong/#safety">Tai Chi and Qigong</a></li><li><a href="https://michaelnocito.github.io/hold-and-recover/#safety">Hold and Recover: breathing</a></li></ul>
 </div></section>
 <section class="s" id="apps" aria-labelledby="h-apps"><div class="w">
  <h2 id="h-apps">Take it further with the apps</h2>
@@ -175,7 +176,7 @@ i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:10
 </div></section>
 </main>
 <footer class="sn-pagefoot"><p class="sm mut">Content design by Michael Nocito · Drafted with Claude (AI) · <a href="https://michaelnocito.github.io/analyst-prep-kit/how-this-is-made.html">How this is made</a> · <a href="https://michaelnocito.github.io/analyst-prep-kit/contact.html">Report an error</a></p><div data-site-nav></div></footer>
-<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Wellness for Tech'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/health/'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.1'};</script>
+<script>window.SITE_NAV = {crumb:['Michael Nocito','https://michaelnocito.github.io/','Wellness for Tech'],links:[['Home','https://michaelnocito.github.io/'],['References','https://michaelnocito.github.io/references/health/'],['Contact','https://michaelnocito.github.io/analyst-prep-kit/contact.html'],['Privacy','https://michaelnocito.github.io/privacy.html']],legal:'© 2026 Michael Nocito · v1.2'};</script>
 <script>
 /* site-standards plain v01 (2026-12-01): breadcrumb + site nav with Privacy choices for non-Candy pages.
    Page sets window.SITE_NAV = {crumb:[label, href, current], links:[[label, href], ...], privacy:url, legal:'line'} first.
