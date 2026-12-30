@@ -43,7 +43,7 @@
   On: accessibility, words and files, look, hosted page. Off: voice (nothing plays here), sign-in, lessons, guides, own references.
   Built by script from the four pages. Pictures are the apps' own figures. Type: Figtree, SIL Open Font License 1.1.
   Changelog (newest first)
-    1.4  2026-12-29  The page is now named Wellness at Your Desk.
+    1.4  2026-12-29  The page is now named Wellness at Your Desk, and the name leads the page.
     1.3  2026-12-29  Hold and Recover joins the apps.
     1.2  2026-12-29  Hold and Recover, a breathing session, joins the 5 minute examples.
     1.1  2026-12-29  The heading asks "Where is there tension?"
@@ -83,7 +83,7 @@ h1,h2,h3,p,ul{margin:0;padding:0} ul{list-style:none} h1,h2{font-weight:800;line
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap} .sm{font-size:.88rem} .mut{color:var(--mut)}
 .skip{position:absolute;left:12px;top:-80px;z-index:9;min-height:44px;padding:12px 16px;border-radius:999px;background:var(--card);color:var(--ink);font-weight:700} .skip:focus{position:static;display:inline-block;margin:8px 16px}
 .w{max-width:1120px;margin:0 auto;padding:0 20px} .lead{color:var(--mut);max-width:62ch} section.s{padding:52px 0 0} .s>.w>h2{font-size:clamp(1.7rem,4.4vw,2.3rem);margin-bottom:8px}
-.hero h1{font-size:clamp(2rem,8vw,3.3rem);margin:6px 0 8px} .hero .lead a{color:var(--act);font-weight:700;display:inline-block;padding:3px 0}
+.hero h1{font-size:clamp(2rem,8vw,3.3rem);margin:6px 0 8px} .hero .ask{font-size:clamp(1.3rem,4.6vw,1.75rem);font-weight:700;letter-spacing:-.02em;margin:0 0 6px} .hero .lead a{color:var(--act);font-weight:700;display:inline-block;padding:3px 0}
 .pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:16px} .pick a{display:flex;flex-direction:column;height:100%;border:1.5px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden;text-decoration:none;font-weight:700;font-size:.9rem;line-height:1.18;transition:transform .15s,border-color .15s} .pick span{padding:8px 9px 11px;hyphens:manual;overflow-wrap:break-word} .pick a:hover,a.mv1:hover{border-color:var(--act);transform:translateY(-2px)} .pick a:active,a.mv1:active{transform:scale(.98)}
 i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:100%;height:auto;aspect-ratio:1.25} .pick li:last-child a{background:var(--bg2);border-color:var(--act)}
 .mv1{display:flex;flex-direction:column;height:100%;border-radius:22px;background:var(--card);border:1px solid var(--line);overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s} .mv1 span{padding:10px 14px 4px;font-weight:700;line-height:1.2} .mv1 small{padding:0 14px 6px;color:var(--mut);font-weight:600;font-size:.86rem;line-height:1.3} .mv1 .bdg{margin:auto 12px 14px;align-self:flex-start} .mv1 span+.bdg,.mv1 small+.bdg{margin-top:4px} .mv1>:last-child{margin-bottom:14px}
@@ -132,7 +132,8 @@ i{display:block;background:#eaf6fb;overflow:hidden} i img{display:block;width:10
 <header class="sn-head"><div data-site-crumb></div></header>
 <main id="main" tabindex="-1">
 <div class="w hero">
- <h1>Where is there tension?</h1>
+ <h1>Wellness at Your Desk</h1>
+ <h2 class="ask">Where is there tension?</h2>
  <p class="lead">Exercises for people who sit at a screen all day. Tap a spot, or scroll down for <a href="#h-all">all 76</a>.</p>
  <nav aria-label="Body parts" id="pick" tabindex="-1"><ul class="pick"><li><a href="#jaw"><i><img src="moves/head-glide_v01.webp" alt="" width="400" height="320"></i><span>Jaw and cheeks</span></a></li><li><a href="#head"><i><img src="moves/head-temples_v01.webp" alt="" width="400" height="320"></i><span>Head and face</span></a></li><li><a href="#neck"><i><img src="moves/head-tilt_v01.webp" alt="" width="400" height="320"></i><span>Neck</span></a></li><li><a href="#shoulders"><i><img src="moves/head-shrug_v01.webp" alt="" width="400" height="320"></i><span>Shoulders and upper back</span></a></li><li><a href="#low-back"><i><img src="moves/back-rock_v01.webp" alt="" width="400" height="320"></i><span>Low back</span></a></li><li><a href="#hips"><i><img src="moves/back-hipfront_v01.webp" alt="" width="400" height="320"></i><span>Front of hips</span></a></li><li><a href="#outer-hips"><i><img src="moves/back-bridge_v01.webp" alt="" width="400" height="320"></i><span>Buttocks and outer hips</span></a></li><li><a href="#wrists"><i><img src="moves/wrist-updown_v01.webp" alt="" width="400" height="320"></i><span>Wrists</span></a></li><li><a href="#forearms"><i><img src="moves/head-forearm_v01.webp" alt="" width="400" height="320"></i><span>Forearms and elbows</span></a></li><li><a href="#hands"><i><img src="moves/wrist-fan_v01.webp" alt="" width="400" height="320"></i><span>Hands, fingers and thumbs</span></a></li><li><a href="#standing"><i><img src="moves/tai-b2_v01.webp" alt="" width="400" height="320"></i><span>Whole body, standing</span></a></li><li><a href="#examples"><i><img src="moves/tai-0_v01.webp" alt="" width="400" height="320"></i><span>Not sure? Follow a 5 minute example</span></a></li></ul></nav>
 </div>
