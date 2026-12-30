@@ -141,12 +141,16 @@ def doi_record(address):
         return None
     for api, dig in (("https://api.crossref.org/works/", lambda d: d["message"]["title"][0]),
                      ("https://api.datacite.org/dois/", lambda d: d["data"]["attributes"]["titles"][0]["title"])):
-        try:
-            status, _, _, body = fetch(api + urllib.parse.quote(doi, safe=""), 3000000)
-            if status == 200:
-                return plain(dig(json.loads(body)))
-        except Exception:
-            pass
+        for wait in (0, 3, 8):
+            time.sleep(wait)
+            try:
+                status, _, _, body = fetch(api + urllib.parse.quote(doi, safe=""), 3000000)
+                if status == 200:
+                    return plain(dig(json.loads(body)))
+                if status == 404:
+                    break
+            except Exception:
+                pass
     return None
 
 
