@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""check-links.py  v1  2026-12-29
+"""check-links.py  v1.1  2027-01-01
 Opens every outside source on the References pages and says which ones are dead.
 
 Why it exists: the first check of the References pages used saved copies of some
@@ -14,7 +14,8 @@ Run it (Python 3.9 or later, nothing to install):
 
 Results go to reference_link_check.csv (change with --out). link_result is one of:
   ok        the page opened
-  dead      not found (404 or 410), no such website, or the page says "not found"
+  dead      not found (404 or 410) three times in a row, no such website, or
+            the page says "not found"
   moved     the old address now lands on a home page or on an unrelated page
   review    the page opened, but its title doesn't look like the cited one
   doi_ok    the DOI is registered and its title matches the citation, but the
@@ -114,12 +115,14 @@ def fetch(address, limit=600000):
 
 
 def look(address):
+    """Some sites (Apple's guides, Jan 1, 2027) now and then say 404 for a page that is there, so a
+    404 or 410 only counts when three tries agree. A page that is really gone still fails."""
     problem = ""
-    for wait in (0, 4):
+    for wait in (0, 4, 12):
         time.sleep(wait)
         try:
             answer = fetch(address)
-            if answer[0] in (429, 500, 502, 503, 504) and not wait:
+            if (answer[0] in (429, 500, 502, 503, 504) and not wait) or (answer[0] in (404, 410) and wait < 12):
                 continue
             return answer, ""
         except Exception as error:
